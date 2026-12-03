@@ -1,0 +1,80 @@
+Found 39 files in events_pages/ (audit expects 39)
+[CHECK] AI_Blockchain_2025.html: title=None date='4th August & 5th August 2020'
+       - no <h1> title found
+[CHECK] AgenticAI26.html: title=None date='5th and 6th March 2026'
+       - no <h1> title found
+[CHECK] Bootstrap and Tailwind 2025.html: title=None date='15th October 2025'
+       - no <h1> title found
+[CHECK] Brainwave Roulette.html: title=None date='17th September 2025'
+       - no <h1> title found
+[CHECK] Canva_25-26.html: title=None date='1st October 2025'
+       - no <h1> title found
+[CHECK] Canva_Bootcamp_2025.html: title=None date='12th March 2025'
+       - no <h1> title found
+[CHECK] Gen_AI_2025.html: title=None date='12th Feburary 2025'
+       - no <h1> title found
+[CHECK] Gen_AI_25-26.html: title=None date='13th August 2025'
+       - no <h1> title found
+[CHECK] Prompt_Engineering_2025.html: title=None date='8th October 2025'
+       - no <h1> title found
+[CHECK] Version Control System.html: title=None date='14th august 2026'
+       - no <h1> title found
+[CHECK] codepremier.html: title=None date='9th September 2019'
+       - no <h1> title found
+[CHECK] csi-flix.html: title=None date='30th August 2022'
+       - no <h1> title found
+[CHECK] cyber&hacking.html: title=None date='10th July 2018'
+       - no <h1> title found
+[CHECK] cybersecurity.html: title=None date='5-6th September 2018'
+       - no <h1> title found
+[CHECK] dalle2_workshop.html: title=None date='23rd February 2023'
+       - no <h1> title found
+[CHECK] dataanalytics.html: title=None date='18th July 2020'
+       - no <h1> title found
+[CHECK] easycode.html: title=None date='9th September 2019'
+       - no <h1> title found
+[CHECK] eng-day.html: title=None date='15th September 2020'
+       - no <h1> title found
+[CHECK] ethicalhacking.html: title=None date='10th September 2018'
+       - no <h1> title found
+[CHECK] gamedev.html: title=None date='Begins 14th September 2018'
+       - no <h1> title found
+[CHECK] gameofcodes.html: title=None date='6th October'
+       - no <h1> title found
+       - placeholder text present: 'lorem'
+[CHECK] genAI.html: title=None date='27th - 28th Feburary 2024'
+       - no <h1> title found
+[CHECK] git.html: title=None date='4th August & 5th August 2020'
+       - no <h1> title found
+[CHECK] git23.html: title=None date='4th August 2023'
+       - no <h1> title found
+[CHECK] git24.html: title=None date='7th August 2024'
+       - no <h1> title found
+[CHECK] git25.html: title=None date='23rd July 2025'
+       - no <h1> title found
+[CHECK] goc.html: title=None date='28th September, 2019'
+       - no <h1> title found
+[CHECK] joomla.html: title=None date='30th August & 31st August 2020'
+       - no <h1> title found
+[CHECK] linuxworkshop.html: title=None date='19th January 2019'
+       - no <h1> title found
+[CHECK] mathforAI.html: title=None date='25th June 2020'
+       - no <h1> title found
+[CHECK] mic-check.html: title=None date='22nd July 2022'
+       - no <h1> title found
+[CHECK] nextcloud.html: title=None date='29th August 2024'
+       - no <h1> title found
+[CHECK] paging_for_csi.html: title=None date='27th January 2023'
+       - no <h1> title found
+[CHECK] photoshop.html: title=None date='31st August 2019'
+       - no <h1> title found
+[CHECK] sparkAR.html: title=None date='13th - 14th March 2023'
+       - no <h1> title found
+[CHECK] sqlxjdbc.html: title=None date='6th August 2025'
+       - no <h1> title found
+[CHECK] talkbyjatin.html: title=None date='9th September 2018'
+       - no <h1> title found
+[CHECK] webdesignandhosting25.html: title=None date='30th July 2025'
+       - no <h1> title found
+[CHECK] webdev.html: title=None date='4h September 2024'
+       - no <h1> title found

@@ -1,0 +1,16 @@
+{
+  "name": "CSI DBIT",
+  "fullName": "Computer Society of India, DBIT Student Chapter",
+  "tagline": "Largest Student Chapter in DBIT",
+  "address": "Don Bosco Institute of Technology, Premier Automobiles Road, Opp. HDIL Premier Exotica, Kurla, Mumbai, Maharashtra",
+  "email": "csidbit@gmail.com",
+  "socials": {},
+  "stats": [
+    { "value": 200, "suffix": "+", "label": "Workshops", "source": "legacy" },
+    { "value": 2000, "suffix": "+", "label": "Members", "source": "legacy" },
+    { "value": 50, "suffix": "+", "label": "Competitions", "source": "legacy" },
+    { "value": 15, "suffix": "+", "label": "Years of Work", "source": "legacy" }
+  ],
+  "facultyCoordinator": { "name": "Prof. / Dr. Udaychandra Nayak", "title": "Student Branch Counselor" },
+  "needsReview": ["socials: copy exact URLs from legacy footers", "stats: 'since 2006' vs '15+ years' unresolved (H1)"]
+}
