@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "mumbai-hackathon",
+    "name": "Mumbai Hackathon",
+    "status": "past",
+    "page": "mumbaiHackathon.html",
+    "summary": "Annual open-source hackathon run with FOSS United. Participants code their project during the event. Prize money Rs 1,00,000.",
+    "facts": ["No problem statement", "No external APIs", "Individuals or teams of up to 5"],
+    "links": ["mumbaihackathon.in"],
+    "sponsors": ["FOSS United", "Frappe", "Zerodha"],
+    "editions": [],
+    "needsReview": ["discontinued: owner decision, no new editions", "legacy hidden rule allowed open-source APIs; current rule kept"]
+  },
+  {
+    "id": "game-of-codes",
+    "name": "Game of Codes",
+    "status": "unknown",
+    "page": "gameOfCodes.html",
+    "summary": "CSI TechNext India intercollegiate online coding competition. Registration in August, event in October. Languages: C, C++, Java. All rounds online in one day.",
+    "facts": ["GoC 2019 held 28 Sep 2019, powered by Hackerearth", "Three levels; problem statements based on movies, series or themes"],
+    "links": [],
+    "sponsors": [],
+    "editions": [],
+    "needsReview": ["years held after 2019 unknown", "legacy page goc.html is the real text; gameofcodes.html is placeholder and dropped"]
+  },
+  {
+    "id": "encore",
+    "name": "Encore",
+    "status": "unknown",
+    "page": "encore.html",
+    "summary": "Paper presentation contest run by the IT department. Described as the first online national-level contest for Mumbai University B.E. students (EXTC, Computer, IT). IEEE format, free registration.",
+    "facts": [],
+    "links": ["encore.dbit.in"],
+    "sponsors": [],
+    "editions": [],
+    "needsReview": ["year held unknown", "encore.dbit.in link is http in legacy; check if live"]
+  }
+]

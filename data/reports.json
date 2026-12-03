@@ -1,1 +1,218 @@
-[]
+[
+  {
+    "id": "agentic-ai-workshop-2026",
+    "title": "AgenticAI_Workshop_Report_CSI_2026",
+    "year": 2026,
+    "eventId": "agentic-ai-2026",
+    "file": "reports/2026/agentic-ai-workshop-2026.pdf",
+    "sourceFile": "assets/report/AgenticAI_Workshop_Report_CSI_2026.pdf",
+    "note": null
+  },
+  {
+    "id": "bootstrap-tailwind-2025",
+    "title": "Bootstrap Tailwind 2025- CSI - Report",
+    "year": 2025,
+    "eventId": "bootstrap-tailwind-2025",
+    "file": "reports/2025/bootstrap-tailwind-2025.pdf",
+    "sourceFile": "assets/report/Bootstrap Tailwind 2025- CSI - Report.pdf",
+    "note": null
+  },
+  {
+    "id": "brainwave-roulette-2025",
+    "title": "Brainwave_Roulette_Report_CSI_2025",
+    "year": 2025,
+    "eventId": "brainwave-roulette-2025",
+    "file": "reports/2025/brainwave-roulette-2025.pdf",
+    "sourceFile": "assets/report/Brainwave_Roulette_Report_CSI_2025.pdf",
+    "note": null
+  },
+  {
+    "id": "paging-for-csi-2023",
+    "title": "CSI_FE_Orientation_2023_report",
+    "year": 2023,
+    "eventId": "paging-for-csi-2023",
+    "file": "reports/2023/paging-for-csi-2023.pdf",
+    "sourceFile": "assets/report/CSI_FE_Orientation_2023_report.pdf",
+    "note": null
+  },
+  {
+    "id": "canva-2025",
+    "title": "Canva_Event_Workshop_Report_CSI_2025",
+    "year": 2025,
+    "eventId": "canva-2025",
+    "file": "reports/2025/canva-2025.pdf",
+    "sourceFile": "assets/report/Canva_Event_Workshop_Report_CSI_2025.pdf",
+    "note": null
+  },
+  {
+    "id": "community-learning-bootcamp",
+    "title": "Community_Learning_Bootcamp_Report",
+    "year": null,
+    "eventId": null,
+    "file": "reports/other/community-learning-bootcamp.pdf",
+    "sourceFile": "assets/report/Community_Learning_Bootcamp_Report.pdf",
+    "note": "no event known; listed under Other reports"
+  },
+  {
+    "id": "generative-ai-automation-tools-2025",
+    "title": "Gen_AI_2025",
+    "year": 2025,
+    "eventId": "generative-ai-automation-tools-2025",
+    "file": "reports/2025/generative-ai-automation-tools-2025.pdf",
+    "sourceFile": "assets/report/Gen_AI_2025.pdf",
+    "note": null
+  },
+  {
+    "id": "generative-ai-2024",
+    "title": "GenerativeAIReport",
+    "year": 2024,
+    "eventId": "generative-ai-2024",
+    "file": "reports/2024/generative-ai-2024.pdf",
+    "sourceFile": "assets/report/GenerativeAIReport.pdf",
+    "note": "shared by 3 pages in legacy; attached to 2024 by decision"
+  },
+  {
+    "id": "git-github-2024",
+    "title": "Git & GitHub Workshop Report 2024",
+    "year": 2024,
+    "eventId": "git-github-2024",
+    "file": "reports/2024/git-github-2024.pdf",
+    "sourceFile": "assets/report/Git & GitHub Workshop Report 2024.pdf",
+    "note": null
+  },
+  {
+    "id": "git-github-2023",
+    "title": "Git_&_Github_Workshop_report_2023",
+    "year": 2023,
+    "eventId": "git-github-2023",
+    "file": "reports/2023/git-github-2023.pdf",
+    "sourceFile": "assets/report/Git_&_Github_Workshop_report_2023.pdf",
+    "note": null
+  },
+  {
+    "id": "git-github-2025",
+    "title": "Git_GitHub_Workshop_Report_CSI_2025",
+    "year": 2025,
+    "eventId": "git-github-2025",
+    "file": "reports/2025/git-github-2025.pdf",
+    "sourceFile": "assets/report/Git_GitHub_Workshop_Report_CSI_2025.pdf",
+    "note": null
+  },
+  {
+    "id": "sql-jdbc-2025",
+    "title": "JDBC_Report_CSI_2025",
+    "year": 2025,
+    "eventId": "sql-jdbc-2025",
+    "file": "reports/2025/sql-jdbc-2025.pdf",
+    "sourceFile": "assets/report/JDBC_Report_CSI_2025.pdf",
+    "note": null
+  },
+  {
+    "id": "nextcloud-2024",
+    "title": "Nextcloud Seminar Report 2024",
+    "year": 2024,
+    "eventId": "nextcloud-2024",
+    "file": "reports/2024/nextcloud-2024.pdf",
+    "sourceFile": "assets/report/Nextcloud Seminar Report 2024.pdf",
+    "note": null
+  },
+  {
+    "id": "dall-e-2-workshop-2023",
+    "title": "Node_AI_Workshop_Report",
+    "year": 2023,
+    "eventId": "dall-e-2-workshop-2023",
+    "file": "reports/2023/dall-e-2-workshop-2023.pdf",
+    "sourceFile": "assets/report/Node_AI_Workshop_Report.pdf",
+    "note": null
+  },
+  {
+    "id": "prompt-engineering-2025",
+    "title": "Prompt Engineering Workshop Report 2025",
+    "year": 2025,
+    "eventId": "prompt-engineering-2025",
+    "file": "reports/2025/prompt-engineering-2025.pdf",
+    "sourceFile": "assets/report/Prompt Engineering Workshop Report 2025.pdf",
+    "note": null
+  },
+  {
+    "id": "spark-ar-2023",
+    "title": "Spark_AR_Report",
+    "year": 2023,
+    "eventId": "spark-ar-2023",
+    "file": "reports/2023/spark-ar-2023.pdf",
+    "sourceFile": "assets/report/Spark_AR_Report.pdf",
+    "note": null
+  },
+  {
+    "id": "version-control-system-2026",
+    "title": "Version_Control_Workshop_Report_CSI_2026",
+    "year": 2026,
+    "eventId": "version-control-system-2026",
+    "file": "reports/2026/version-control-system-2026.pdf",
+    "sourceFile": "assets/report/Version_Control_Workshop_Report_CSI_2026.pdf",
+    "note": null
+  },
+  {
+    "id": "web-development-series-2024",
+    "title": "Web Development Workshop Report",
+    "year": 2024,
+    "eventId": "web-development-series-2024",
+    "file": "reports/2024/web-development-series-2024.pdf",
+    "sourceFile": "assets/report/Web Development Workshop Report.pdf",
+    "note": null
+  },
+  {
+    "id": "web-design-hosting-2025",
+    "title": "WebDev_Reoprt_CSI_2025",
+    "year": 2025,
+    "eventId": "web-design-hosting-2025",
+    "file": "reports/2025/web-design-hosting-2025.pdf",
+    "sourceFile": "assets/report/WebDev_Reoprt_CSI_2025.pdf",
+    "note": null
+  },
+  {
+    "id": "csi-flix-2022",
+    "title": "csi-flix",
+    "year": 2022,
+    "eventId": "csi-flix-2022",
+    "file": "reports/2022/csi-flix-2022.pdf",
+    "sourceFile": "assets/report/csi-flix.pdf",
+    "note": null
+  },
+  {
+    "id": "engineers-day-2022",
+    "title": "engineer's-day",
+    "year": 2022,
+    "eventId": "engineers-day-2022",
+    "file": "reports/2022/engineers-day-2022.pdf",
+    "sourceFile": "assets/report/engineer's-day.pdf",
+    "note": null
+  },
+  {
+    "id": "git-github-2022",
+    "title": "github-workshop",
+    "year": 2022,
+    "eventId": "git-github-2022",
+    "file": "reports/2022/git-github-2022.pdf",
+    "sourceFile": "assets/report/github-workshop.pdf",
+    "note": "legacy AI x Blockchain link dropped; file title is Git & GitHub"
+  },
+  {
+    "id": "mic-check-2022",
+    "title": "mic-check",
+    "year": 2022,
+    "eventId": "mic-check-2022",
+    "file": "reports/2022/mic-check-2022.pdf",
+    "sourceFile": "assets/report/mic-check.pdf",
+    "note": null
+  },
+  {
+    "id": "100-days-coding-challenge",
+    "title": "100_days_coding_challenge",
+    "year": null,
+    "eventId": null,
+    "file": "reports/other/100-days-coding-challenge.pdf",
+    "sourceFile": "assets/report/100_days_coding_challenge.pdf",
+    "note": "not linked in legacy; listed under Other reports"
+  }
+]
