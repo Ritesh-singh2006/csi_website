@@ -1,0 +1,51 @@
+37 live cards found (commented-out cards skipped)
+
+[MATCH] 2026 | 'Version Control System' -> Version Control System.html | visible: AUG 14 2026
+[NO LINK] 2026 | 'Bootstrap and Tailwind' -> None | visible: None
+[NO LINK] 2025 | 'Bootstrap and Tailwind' -> None | visible: OCT 15 2025
+[NO LINK] 2025 | 'Prompt Engineering' -> None | visible: OCT 08 2025
+[NO LINK] 2025 | 'Canva' -> None | visible: OCT 01 2025
+[NO LINK] 2025 | 'Brainwave Roulette' -> None | visible: SEP 17 2025
+[NO LINK] 2025 | 'Generative AI Automation Tools Workshop' -> None | visible: AUG 13 2025
+[NO LINK] 2025 | 'SQLxJDBC' -> None | visible: AUG 06 2025
+[NO LINK] 2025 | 'Web Design and Hosting' -> None | visible: JUL 30 2025
+[MATCH] 2025 | 'Git and Git Hub' -> git25.html | visible: JUL 23 2025
+[MATCH] 2025 | 'Canva' -> Canva_Bootcamp_2025.html | visible: MAR 12 2025
+[MATCH] 2025 | 'AI x Blockchain' -> AI_Blockchain_2025.html | visible: MAR 4 2025
+[MATCH] 2025 | 'Web Development Series' -> Gen_AI_2025.html | visible: FEB 12 2025
+[MATCH] 2024 | 'Web Development Series' -> webdev.html | visible: SEP 4 2024
+[MATCH] 2024 | 'NextCloud' -> nextcloud.html | visible: Aug 29 2024
+[MATCH] 2024 | 'Git & Github Workshop' -> git24.html | visible: AUG 7 2024
+[MATCH] 2024 | 'Generative AI' -> genAI.html | visible: None
+[MATCH] 2023 | 'Spark AR' -> git23.html | visible: AUG 4 2023
+[MATCH] 2023 | 'Spark AR' -> sparkAR.html | visible: None
+[MATCH] 2023 | 'Node up your creativity' -> dalle2_workshop.html | visible: FEB 23 2023
+[MATCH] 2023 | 'Paging for CSI' -> paging_for_csi.html | visible: JAN 27 2023
+[MATCH] 2022 | 'engineer day' -> eng-day.html | visible: SEP 15 2022
+[MATCH] 2022 | 'CSI FLIX' -> csi-flix.html | visible: AUG 30 2022
+[MATCH] 2022 | 'Git and Github Workshop' -> git.html | visible: None
+[MATCH] 2022 | 'Mic Check' -> mic-check.html | visible: JUL 29 2022
+[MATCH] 2019 | 'Easy Code' -> easycode.html | visible: SEP 11 2019
+[MATCH] 2019 | 'Cyber Security & Ethical Hacking' -> cyber&hacking.html | visible: JUL 10 2019
+[MATCH] 2019 | 'Coding Premier League' -> codepremier.html | visible: SEP 9 2019
+[MATCH] 2018 | 'Cyber Security' -> cybersecurity.html | visible: None
+[MATCH] 2018 | 'Ethical Hacking' -> ethicalhacking.html | visible: SEP 10 2018
+[MATCH] 2018 | 'Game Development' -> gamedev.html | visible: SEP 14 2018
+[MATCH] 2020 | 'Data Analytics in IOT' -> dataanalytics.html | visible: JUL 18 2020
+[MATCH] 2018 | 'Talk by Jatin' -> talkbyjatin.html | visible: JUL 5 2018
+[MATCH] 2020 | 'Joomla' -> joomla.html | visible: None
+[MATCH] 2019 | 'PC Assembly and Linux Workshop' -> linuxworkshop.html | visible: JAN 19 2019
+[MATCH] 2019 | 'Photoshop Workshop and Battle' -> photoshop.html | visible: AUG 31 2019
+[MATCH] 2020 | 'Mathematics for Artificial Intelligence' -> mathforAI.html | visible: JUN 25 2020
+
+10 draft pages not linked from any live card:
+  - AgenticAI26.html
+  - Bootstrap and Tailwind 2025.html
+  - Brainwave Roulette.html
+  - Canva_25-26.html
+  - Gen_AI_25-26.html
+  - Prompt_Engineering_2025.html
+  - gameofcodes.html
+  - goc.html
+  - sqlxjdbc.html
+  - webdesignandhosting25.html

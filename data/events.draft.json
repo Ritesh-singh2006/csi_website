@@ -1,7 +1,7 @@
 [
   {
     "id": "ai-blockchain-2025",
-    "title": null,
+    "title": "AI x Blockchain workshop",
     "dateText": "4th August & 5th August 2020",
     "start": null,
     "end": null,
@@ -23,13 +23,12 @@
     "legacy": "events_pages/AI_Blockchain_2025.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "agenticai26",
-    "title": null,
+    "title": "Agentic AI Workshop",
     "dateText": "5th and 6th March 2026",
     "start": null,
     "end": null,
@@ -51,13 +50,12 @@
     "legacy": "events_pages/AgenticAI26.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "bootstrap-and-tailwind-2025",
-    "title": null,
+    "title": "Bootstrap and Tailwind Workshop",
     "dateText": "15th October 2025",
     "start": null,
     "end": null,
@@ -79,13 +77,12 @@
     "legacy": "events_pages/Bootstrap and Tailwind 2025.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "brainwave-roulette",
-    "title": null,
+    "title": "Brainwave Roulette",
     "dateText": "17th September 2025",
     "start": null,
     "end": null,
@@ -107,13 +104,12 @@
     "legacy": "events_pages/Brainwave Roulette.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "canva-25-26",
-    "title": null,
+    "title": "Canva",
     "dateText": "1st October 2025",
     "start": null,
     "end": null,
@@ -135,13 +131,12 @@
     "legacy": "events_pages/Canva_25-26.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "canva-bootcamp-2025",
-    "title": null,
+    "title": "Canva Bootcamp",
     "dateText": "12th March 2025",
     "start": null,
     "end": null,
@@ -163,13 +158,12 @@
     "legacy": "events_pages/Canva_Bootcamp_2025.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "gen-ai-2025",
-    "title": null,
+    "title": "Generative AI workshop",
     "dateText": "12th Feburary 2025",
     "start": null,
     "end": null,
@@ -191,13 +185,12 @@
     "legacy": "events_pages/Gen_AI_2025.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "gen-ai-25-26",
-    "title": null,
+    "title": "Generative AI Automation Tools Workshop",
     "dateText": "13th August 2025",
     "start": null,
     "end": null,
@@ -219,13 +212,12 @@
     "legacy": "events_pages/Gen_AI_25-26.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "prompt-engineering-2025",
-    "title": null,
+    "title": "Prompt Engineering",
     "dateText": "8th October 2025",
     "start": null,
     "end": null,
@@ -247,13 +239,12 @@
     "legacy": "events_pages/Prompt_Engineering_2025.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "version-control-system",
-    "title": null,
+    "title": "Version Control System Workshop",
     "dateText": "14th august 2026",
     "start": null,
     "end": null,
@@ -275,13 +266,12 @@
     "legacy": "events_pages/Version Control System.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "codepremier",
-    "title": null,
+    "title": "Code Premier League",
     "dateText": "9th September 2019",
     "start": null,
     "end": null,
@@ -303,13 +293,12 @@
     "legacy": "events_pages/codepremier.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "csi-flix",
-    "title": null,
+    "title": "CSI-FLIX",
     "dateText": "30th August 2022",
     "start": null,
     "end": null,
@@ -331,13 +320,12 @@
     "legacy": "events_pages/csi-flix.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "cyber-hacking",
-    "title": null,
+    "title": "Cyber Security and Ethical Hacking",
     "dateText": "10th July 2018",
     "start": null,
     "end": null,
@@ -359,13 +347,12 @@
     "legacy": "events_pages/cyber&hacking.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "cybersecurity",
-    "title": null,
+    "title": "Cyber Security",
     "dateText": "5-6th September 2018",
     "start": null,
     "end": null,
@@ -387,13 +374,12 @@
     "legacy": "events_pages/cybersecurity.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "dalle2-workshop",
-    "title": null,
+    "title": "DALL-E 2 Workshop",
     "dateText": "23rd February 2023",
     "start": null,
     "end": null,
@@ -415,13 +401,12 @@
     "legacy": "events_pages/dalle2_workshop.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "dataanalytics",
-    "title": null,
+    "title": "Data Analytics in IOT",
     "dateText": "18th July 2020",
     "start": null,
     "end": null,
@@ -443,13 +428,12 @@
     "legacy": "events_pages/dataanalytics.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "easycode",
-    "title": null,
+    "title": "EasyCode",
     "dateText": "9th September 2019",
     "start": null,
     "end": null,
@@ -471,13 +455,12 @@
     "legacy": "events_pages/easycode.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "eng-day",
-    "title": null,
+    "title": "Engineer's Day",
     "dateText": "15th September 2020",
     "start": null,
     "end": null,
@@ -499,13 +482,12 @@
     "legacy": "events_pages/eng-day.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "ethicalhacking",
-    "title": null,
+    "title": "Ethical Hacking",
     "dateText": "10th September 2018",
     "start": null,
     "end": null,
@@ -527,13 +509,12 @@
     "legacy": "events_pages/ethicalhacking.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "gamedev",
-    "title": null,
+    "title": "Game Development",
     "dateText": "Begins 14th September 2018",
     "start": null,
     "end": null,
@@ -555,13 +536,12 @@
     "legacy": "events_pages/gamedev.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "gameofcodes",
-    "title": null,
+    "title": "Game of Codes",
     "dateText": "6th October",
     "start": null,
     "end": null,
@@ -584,13 +564,12 @@
     "needsReview": [
       "copy listing date and category from events.html card",
       "set start/end as ISO dates",
-      "no <h1> title found",
       "placeholder text present: 'lorem'"
     ]
   },
   {
     "id": "genai",
-    "title": null,
+    "title": "Generative AI workshop",
     "dateText": "27th - 28th Feburary 2024",
     "start": null,
     "end": null,
@@ -612,13 +591,12 @@
     "legacy": "events_pages/genAI.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "git",
-    "title": null,
+    "title": "Git & Github Workshop",
     "dateText": "4th August & 5th August 2020",
     "start": null,
     "end": null,
@@ -640,13 +618,12 @@
     "legacy": "events_pages/git.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "git23",
-    "title": null,
+    "title": "Git & Github Workshop",
     "dateText": "4th August 2023",
     "start": null,
     "end": null,
@@ -668,13 +645,12 @@
     "legacy": "events_pages/git23.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "git24",
-    "title": null,
+    "title": "Git & Github Workshop",
     "dateText": "7th August 2024",
     "start": null,
     "end": null,
@@ -696,13 +672,12 @@
     "legacy": "events_pages/git24.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "git25",
-    "title": null,
+    "title": "Git & Github Workshop",
     "dateText": "23rd July 2025",
     "start": null,
     "end": null,
@@ -724,13 +699,12 @@
     "legacy": "events_pages/git25.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "goc",
-    "title": null,
+    "title": "Game of Codes",
     "dateText": "28th September, 2019",
     "start": null,
     "end": null,
@@ -752,13 +726,12 @@
     "legacy": "events_pages/goc.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "joomla",
-    "title": null,
+    "title": "",
     "dateText": "30th August & 31st August 2020",
     "start": null,
     "end": null,
@@ -781,12 +754,12 @@
     "needsReview": [
       "copy listing date and category from events.html card",
       "set start/end as ISO dates",
-      "no <h1> title found"
+      "no title (first <h3>) found"
     ]
   },
   {
     "id": "linuxworkshop",
-    "title": null,
+    "title": "PC Assembly and Linux Workshop",
     "dateText": "19th January 2019",
     "start": null,
     "end": null,
@@ -808,13 +781,12 @@
     "legacy": "events_pages/linuxworkshop.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "mathforai",
-    "title": null,
+    "title": "Mathematics for Artificial Intelligence",
     "dateText": "25th June 2020",
     "start": null,
     "end": null,
@@ -836,13 +808,12 @@
     "legacy": "events_pages/mathforAI.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "mic-check",
-    "title": null,
+    "title": "Mic Check",
     "dateText": "22nd July 2022",
     "start": null,
     "end": null,
@@ -864,13 +835,12 @@
     "legacy": "events_pages/mic-check.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "nextcloud",
-    "title": null,
+    "title": "NextCloud",
     "dateText": "29th August 2024",
     "start": null,
     "end": null,
@@ -892,13 +862,12 @@
     "legacy": "events_pages/nextcloud.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "paging-for-csi",
-    "title": null,
+    "title": "Paging for CSI",
     "dateText": "27th January 2023",
     "start": null,
     "end": null,
@@ -920,13 +889,12 @@
     "legacy": "events_pages/paging_for_csi.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "photoshop",
-    "title": null,
+    "title": "Photoshop Workshop and Battle",
     "dateText": "31st August 2019",
     "start": null,
     "end": null,
@@ -948,13 +916,12 @@
     "legacy": "events_pages/photoshop.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "sparkar",
-    "title": null,
+    "title": "Spark AR workshop",
     "dateText": "13th - 14th March 2023",
     "start": null,
     "end": null,
@@ -976,13 +943,12 @@
     "legacy": "events_pages/sparkAR.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "sqlxjdbc",
-    "title": null,
+    "title": "SQLxJDBC Workshop",
     "dateText": "6th August 2025",
     "start": null,
     "end": null,
@@ -1004,13 +970,12 @@
     "legacy": "events_pages/sqlxjdbc.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "talkbyjatin",
-    "title": null,
+    "title": "Talk by Jatin Malhotra",
     "dateText": "9th September 2018",
     "start": null,
     "end": null,
@@ -1032,13 +997,12 @@
     "legacy": "events_pages/talkbyjatin.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "webdesignandhosting25",
-    "title": null,
+    "title": "Web Design & Hosting Workshop",
     "dateText": "30th July 2025",
     "start": null,
     "end": null,
@@ -1060,13 +1024,12 @@
     "legacy": "events_pages/webdesignandhosting25.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   },
   {
     "id": "webdev",
-    "title": null,
+    "title": "Web Development Series",
     "dateText": "4h September 2024",
     "start": null,
     "end": null,
@@ -1088,8 +1051,7 @@
     "legacy": "events_pages/webdev.html",
     "needsReview": [
       "copy listing date and category from events.html card",
-      "set start/end as ISO dates",
-      "no <h1> title found"
+      "set start/end as ISO dates"
     ]
   }
 ]

@@ -1,0 +1,378 @@
+[
+  {
+    "listingTitle": "Version Control System Workshop",
+    "dataTitle": "Version Control System",
+    "year": "2026",
+    "groups": [
+      "Workshop"
+    ],
+    "page": "Version Control System.html",
+    "visibleDate": "AUG 14 2026"
+  },
+  {
+    "listingTitle": "Agentic AI",
+    "dataTitle": "Bootstrap and Tailwind",
+    "year": "2026",
+    "groups": [
+      "Workshop"
+    ],
+    "page": null,
+    "visibleDate": null
+  },
+  {
+    "listingTitle": "Bootstrap and Tailwind",
+    "dataTitle": "Bootstrap and Tailwind",
+    "year": "2025",
+    "groups": [
+      "Workshop"
+    ],
+    "page": null,
+    "visibleDate": "OCT 15 2025"
+  },
+  {
+    "listingTitle": "Prompt Engineering",
+    "dataTitle": "Prompt Engineering",
+    "year": "2025",
+    "groups": [
+      "Workshop"
+    ],
+    "page": null,
+    "visibleDate": "OCT 08 2025"
+  },
+  {
+    "listingTitle": "Canva",
+    "dataTitle": "Canva",
+    "year": "2025",
+    "groups": [
+      "Workshop"
+    ],
+    "page": null,
+    "visibleDate": "OCT 01 2025"
+  },
+  {
+    "listingTitle": "Brainwave Roulette",
+    "dataTitle": "Brainwave Roulette",
+    "year": "2025",
+    "groups": [
+      "Workshop"
+    ],
+    "page": null,
+    "visibleDate": "SEP 17 2025"
+  },
+  {
+    "listingTitle": "Generative AI Automation Tools Workshop",
+    "dataTitle": "Generative AI Automation Tools Workshop",
+    "year": "2025",
+    "groups": [
+      "Workshop"
+    ],
+    "page": null,
+    "visibleDate": "AUG 13 2025"
+  },
+  {
+    "listingTitle": "SQL x JDBC Workshop",
+    "dataTitle": "SQLxJDBC",
+    "year": "2025",
+    "groups": [
+      "Workshop"
+    ],
+    "page": null,
+    "visibleDate": "AUG 06 2025"
+  },
+  {
+    "listingTitle": "Website Designing and Hosting Workshop",
+    "dataTitle": "Web Design and Hosting",
+    "year": "2025",
+    "groups": [
+      "Workshop"
+    ],
+    "page": null,
+    "visibleDate": "JUL 30 2025"
+  },
+  {
+    "listingTitle": "Git & Github Workshop",
+    "dataTitle": "Git and Git Hub",
+    "year": "2025",
+    "groups": [
+      "Workshop"
+    ],
+    "page": "git25.html",
+    "visibleDate": "JUL 23 2025"
+  },
+  {
+    "listingTitle": "Canva Bootcamp",
+    "dataTitle": "Canva",
+    "year": "2025",
+    "groups": [
+      "Workshop"
+    ],
+    "page": "Canva_Bootcamp_2025.html",
+    "visibleDate": "MAR 12 2025"
+  },
+  {
+    "listingTitle": "AI x Blockchain",
+    "dataTitle": "AI x Blockchain",
+    "year": "2025",
+    "groups": [
+      "Workshop"
+    ],
+    "page": "AI_Blockchain_2025.html",
+    "visibleDate": "MAR 4 2025"
+  },
+  {
+    "listingTitle": "Gen AI & LLM",
+    "dataTitle": "Web Development Series",
+    "year": "2025",
+    "groups": [
+      "Talks"
+    ],
+    "page": "Gen_AI_2025.html",
+    "visibleDate": "FEB 12 2025"
+  },
+  {
+    "listingTitle": "Web Dev Series",
+    "dataTitle": "Web Development Series",
+    "year": "2024",
+    "groups": [
+      "Workshop"
+    ],
+    "page": "webdev.html",
+    "visibleDate": "SEP 4 2024"
+  },
+  {
+    "listingTitle": "NextCloud",
+    "dataTitle": "NextCloud",
+    "year": "2024",
+    "groups": [
+      "Talks"
+    ],
+    "page": "nextcloud.html",
+    "visibleDate": "Aug 29 2024"
+  },
+  {
+    "listingTitle": "Git & Github Workshop",
+    "dataTitle": "Git & Github Workshop",
+    "year": "2024",
+    "groups": [
+      "Workshop"
+    ],
+    "page": "git24.html",
+    "visibleDate": "AUG 7 2024"
+  },
+  {
+    "listingTitle": "Generative AI Workshop",
+    "dataTitle": "Generative AI",
+    "year": "2024",
+    "groups": [
+      "Workshop"
+    ],
+    "page": "genAI.html",
+    "visibleDate": null
+  },
+  {
+    "listingTitle": "Git & Github Workshop",
+    "dataTitle": "Spark AR",
+    "year": "2023",
+    "groups": [
+      "Workshop"
+    ],
+    "page": "git23.html",
+    "visibleDate": "AUG 4 2023"
+  },
+  {
+    "listingTitle": "Spark AR workshop",
+    "dataTitle": "Spark AR",
+    "year": "2023",
+    "groups": [
+      "Workshop"
+    ],
+    "page": "sparkAR.html",
+    "visibleDate": null
+  },
+  {
+    "listingTitle": "Node up your creativity",
+    "dataTitle": "Node up your creativity",
+    "year": "2023",
+    "groups": [
+      "Workshop"
+    ],
+    "page": "dalle2_workshop.html",
+    "visibleDate": "FEB 23 2023"
+  },
+  {
+    "listingTitle": "Paging for CSI",
+    "dataTitle": "Paging for CSI",
+    "year": "2023",
+    "groups": [
+      "Talks",
+      "Events"
+    ],
+    "page": "paging_for_csi.html",
+    "visibleDate": "JAN 27 2023"
+  },
+  {
+    "listingTitle": "Engineer's Day",
+    "dataTitle": "engineer day",
+    "year": "2022",
+    "groups": [
+      "Talks"
+    ],
+    "page": "eng-day.html",
+    "visibleDate": "SEP 15 2022"
+  },
+  {
+    "listingTitle": "CSI-FLIX",
+    "dataTitle": "CSI FLIX",
+    "year": "2022",
+    "groups": [
+      "Talks",
+      "Events"
+    ],
+    "page": "csi-flix.html",
+    "visibleDate": "AUG 30 2022"
+  },
+  {
+    "listingTitle": "Git & Github Workshop",
+    "dataTitle": "Git and Github Workshop",
+    "year": "2022",
+    "groups": [
+      "Workshop"
+    ],
+    "page": "git.html",
+    "visibleDate": null
+  },
+  {
+    "listingTitle": "Mic Check",
+    "dataTitle": "Mic Check",
+    "year": "2022",
+    "groups": [
+      "Events",
+      "Talks"
+    ],
+    "page": "mic-check.html",
+    "visibleDate": "JUL 29 2022"
+  },
+  {
+    "listingTitle": "Easy Code",
+    "dataTitle": "Easy Code",
+    "year": "2019",
+    "groups": [
+      "Competition"
+    ],
+    "page": "easycode.html",
+    "visibleDate": "SEP 11 2019"
+  },
+  {
+    "listingTitle": "Cyber Security & Ethical Hacking",
+    "dataTitle": "Cyber Security & Ethical Hacking",
+    "year": "2019",
+    "groups": [
+      "Talks"
+    ],
+    "page": "cyber&hacking.html",
+    "visibleDate": "JUL 10 2019"
+  },
+  {
+    "listingTitle": "Coding Premier League",
+    "dataTitle": "Coding Premier League",
+    "year": "2019",
+    "groups": [
+      "Competition"
+    ],
+    "page": "codepremier.html",
+    "visibleDate": "SEP 9 2019"
+  },
+  {
+    "listingTitle": "Cyber Security",
+    "dataTitle": "Cyber Security",
+    "year": "2018",
+    "groups": [
+      "Workshop",
+      "Talks"
+    ],
+    "page": "cybersecurity.html",
+    "visibleDate": null
+  },
+  {
+    "listingTitle": "Ethical Hacking",
+    "dataTitle": "Ethical Hacking",
+    "year": "2018",
+    "groups": [
+      "Talks"
+    ],
+    "page": "ethicalhacking.html",
+    "visibleDate": "SEP 10 2018"
+  },
+  {
+    "listingTitle": "Game Development",
+    "dataTitle": "Game Development",
+    "year": "2018",
+    "groups": [
+      "Workshop",
+      "Competition"
+    ],
+    "page": "gamedev.html",
+    "visibleDate": "SEP 14 2018"
+  },
+  {
+    "listingTitle": "Data Analytics in IOT",
+    "dataTitle": "Data Analytics in IOT",
+    "year": "2020",
+    "groups": [
+      "Talks"
+    ],
+    "page": "dataanalytics.html",
+    "visibleDate": "JUL 18 2020"
+  },
+  {
+    "listingTitle": "Talk by Jatin",
+    "dataTitle": "Talk by Jatin",
+    "year": "2018",
+    "groups": [
+      "Talks"
+    ],
+    "page": "talkbyjatin.html",
+    "visibleDate": "JUL 5 2018"
+  },
+  {
+    "listingTitle": "Joomla",
+    "dataTitle": "Joomla",
+    "year": "2020",
+    "groups": [
+      "Workshop"
+    ],
+    "page": "joomla.html",
+    "visibleDate": null
+  },
+  {
+    "listingTitle": "PC Assembly and Linux Workshop",
+    "dataTitle": "PC Assembly and Linux Workshop",
+    "year": "2019",
+    "groups": [
+      "Workshop"
+    ],
+    "page": "linuxworkshop.html",
+    "visibleDate": "JAN 19 2019"
+  },
+  {
+    "listingTitle": "Photoshop Workshop and Battle",
+    "dataTitle": "Photoshop Workshop and Battle",
+    "year": "2019",
+    "groups": [
+      "Workshop",
+      "Competition"
+    ],
+    "page": "photoshop.html",
+    "visibleDate": "AUG 31 2019"
+  },
+  {
+    "listingTitle": "Mathematics for Artificial Intelligence",
+    "dataTitle": "Mathematics for Artificial Intelligence",
+    "year": "2020",
+    "groups": [
+      "Talks"
+    ],
+    "page": "mathforAI.html",
+    "visibleDate": "JUN 25 2020"
+  }
+]
