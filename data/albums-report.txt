@@ -1,0 +1,22 @@
+Images found: 158 (audit expects 158); repeated paths removed: 2; unique images: 156; albums: 19
+2026 | Agentic AI Workshop (folder): 13 images
+2025 | Git & GitHub Workshop (folder): 7 images
+2025 | Web Design & Hosting Workshop (folder): 7 images
+2025 | SQLxJDBC Workshop (folder): 8 images
+2025 | Generative AI Automation Tools (folder): 4 images
+2025 | Brainwave Roulette (folder): 7 images
+2025 | Canva (folder): 11 images
+2025 | Prompt Engineering (folder): 6 images
+2025 | Bootstrap and Tailwind Workshop (folder): 10 images
+2024 | Git & GitHub Workshop (folder): 14 images
+2024 | NextCloud (folder): 7 images
+2024 | Web Development Series (folder): 3 images
+2024 | Generative AI Workshop (folder): 9 images
+2023 | DALL-E 2 Workshop (file name): 5 images
+2023 | Paging for CSI (file name): 7 images
+2023 | Spark AR Workshop (file name): 3 images
+2022 | Mic Check (file name): 11 images
+2022 | Mumbai Hackathon (file name): 21 images
+2022 | Engineer's Day (file name): 3 images
+repeated path removed: assets/img/gallery/2022/mum-hack8-2022.webp
+repeated path removed: assets/img/gallery/engday_2022.webp

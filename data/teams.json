@@ -1,1 +1,1176 @@
-{}
+{
+  "2026-27": {
+    "label": "2026-27",
+    "core": [
+      {
+        "name": "Rutvij Kimmatkar",
+        "role": "Chairperson",
+        "photo": "assets/img/team/2026/Rutvij Kimmatkar.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/rutvij-kimmatkar-7b5352222",
+        "github": "https://github.com/RutvijKimmatkar",
+        "needsReview": []
+      },
+      {
+        "name": "Jigyasa Rathi",
+        "role": "Vice-Chairperson",
+        "photo": "assets/img/team/2025/Jigyasa Rathi.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Dhanesh Mhase",
+        "role": "Technical Head",
+        "photo": "assets/img/team/2026/Dhanesh Mhase.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/dhanesh-mhase-452a9a3a9/",
+        "github": "https://github.com/Dhanesh-Mhase",
+        "needsReview": []
+      },
+      {
+        "name": "Kalanidhi Namboothiri",
+        "role": "Event Head",
+        "photo": "assets/img/team/2025/Kalanidhi Murali.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/kalanidhi-n/",
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Ritesh Singh",
+        "role": "Web Development Head",
+        "photo": "assets/img/team/2026/Ritesh Singh.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/ritesh-singh-704386380/",
+        "github": "https://github.com/Ritesh-singh2006",
+        "needsReview": []
+      },
+      {
+        "name": "Riya Paul",
+        "role": "PR Head",
+        "photo": "assets/img/team/2025/Riya Paul.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Roshell Miranda",
+        "role": "PR Head",
+        "photo": "assets/img/team/2026/Roshell Miranda.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Atharva Mahajan",
+        "role": "Creative Head",
+        "photo": "assets/img/team/2026/Atharva Mahajan.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Deviprasad Shetty",
+        "role": "Editorial Head",
+        "photo": "assets/img/team/2026/Deviprasad Shetty.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Kaustubh Gund",
+        "role": "Sponsor Head",
+        "photo": "assets/img/team/2026/Kaustubh Gund.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Yash Manore",
+        "role": "Media Head",
+        "photo": "assets/img/team/2026/Yash Manore.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Vidisha Mankar",
+        "role": "Content Developer Head",
+        "photo": "assets/img/team/2026/Vidisha Mankar.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Harsh Singh",
+        "role": "Treasurer",
+        "photo": "assets/img/team/2026/Harsh Singh.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      }
+    ],
+    "junior": []
+  },
+  "2025-26": {
+    "label": "2025-26",
+    "core": [
+      {
+        "name": "Sebastian Karia",
+        "role": "Chairperson",
+        "photo": "assets/img/team/2025/Sebastian Karia.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/sebastiankaria/",
+        "github": "https://github.com/sebastiankaria14",
+        "needsReview": []
+      },
+      {
+        "name": "Varad Sonandkar",
+        "role": "Vice-Chairperson",
+        "photo": "assets/img/team/2025/Varad Sonandkar.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/varad-sonandkar-5b9b97376",
+        "github": "https://github.com/Varad-Sonandkar",
+        "needsReview": []
+      },
+      {
+        "name": "Vedant Ghuge",
+        "role": "Technical Head",
+        "photo": "assets/img/team/2025/Vedant Ghuge.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/vedant-ghuge-a4b679293/",
+        "github": "https://github.com/Ved03G",
+        "needsReview": []
+      },
+      {
+        "name": "Chetan Chaudhari",
+        "role": "Technical Head",
+        "photo": "assets/img/team/2025/Chetan Chaudhari.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/chaudharichetan1729/",
+        "github": "https://github.com/Ai-Chetan",
+        "needsReview": []
+      },
+      {
+        "name": "Jaden Fernandes",
+        "role": "Event Head",
+        "photo": "assets/img/team/2025/Jaden Fernandes.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/jaden-fernandes-1059342a8",
+        "github": "https://github.com/Jadeyydbit",
+        "needsReview": []
+      },
+      {
+        "name": "Ansari Fauzan",
+        "role": "Event Head",
+        "photo": "assets/img/team/2025/Ansari Fauzan.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Yashraj Patil",
+        "role": "Web Development Head",
+        "photo": "assets/img/team/2025/Yashraj Patil.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/yashraj-patil-/",
+        "github": "https://github.com/Yashrajpatil22",
+        "needsReview": []
+      },
+      {
+        "name": "Aarya Khatate",
+        "role": "Editorial Head",
+        "photo": "assets/img/team/2025/Aarya Khatate.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/aarya-khatate-08499a34a/",
+        "github": "https://github.com/AaryaKhatate",
+        "needsReview": []
+      },
+      {
+        "name": "Mrudula Sonawane",
+        "role": "PR Head",
+        "photo": "assets/img/team/2025/Mrudula Sonawane.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/mrudula-sonawane-7697a427a/",
+        "github": "https://github.com/Mru-preeti",
+        "needsReview": []
+      },
+      {
+        "name": "Glynis D'Mello",
+        "role": "PR Head",
+        "photo": "assets/img/team/2025/Glynis D'Mello.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/glynis-dmello-a95548318/",
+        "github": "https://github.com/Glynis1314",
+        "needsReview": []
+      },
+      {
+        "name": "Bhumi Kadam",
+        "role": "Creative Head",
+        "photo": "assets/img/team/2025/Bhumi Kadam.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/bhumikadam/",
+        "github": "https://github.com/BhumiK31",
+        "needsReview": []
+      },
+      {
+        "name": "Bhumika Patil",
+        "role": "Creative Head",
+        "photo": "assets/img/team/2025/Bhumika Patil.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/bhumika-patil-3545622b9",
+        "github": "https://github.com/bhumi1620",
+        "needsReview": []
+      },
+      {
+        "name": "Atharva Avhad",
+        "role": "Treasurer",
+        "photo": "assets/img/team/2025/Atharva Avhad.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/atharva-avhad-755aa32a3/",
+        "github": "https://github.com/atharvavhad23",
+        "needsReview": []
+      }
+    ],
+    "junior": [
+      {
+        "name": "Sampada Kaginkar",
+        "role": "Asst. Technical Head",
+        "photo": "assets/img/team/2025/Sampada Kaginkar.webp",
+        "placeholder": false,
+        "linkedin": "http://www.linkedin.com/in/sampada-kaginkar",
+        "github": "https://github.com/Sampada-26",
+        "needsReview": []
+      },
+      {
+        "name": "Jigyasa Rathi",
+        "role": "Asst. Event Head",
+        "photo": "assets/img/team/2025/Jigyasa Rathi.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Kalanidhi Murali",
+        "role": "Asst. Event Head",
+        "photo": "assets/img/team/2025/Kalanidhi Murali.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Rutvij Kimmatkar",
+        "role": "Asst. Editorial Head",
+        "photo": "assets/img/team/2025/Rutvij Kimmatkar.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/rutvij-kimmatkar-7b5352222",
+        "github": "https://github.com/RutvijKimmatkar",
+        "needsReview": []
+      },
+      {
+        "name": "Riya Paul",
+        "role": "Asst. PR Head",
+        "photo": "assets/img/team/2025/Riya Paul.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Roshell Miranda",
+        "role": "Asst. PR Head",
+        "photo": "assets/img/team/2025/Roshell Miranda.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Sheryl Neluballi",
+        "role": "Asst. Creative Head",
+        "photo": "assets/img/team/2025/Sheryl Neluballi.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      }
+    ]
+  },
+  "2024-25": {
+    "label": "2024-25",
+    "core": [
+      {
+        "name": "Shllok Osan",
+        "role": "Chairperson",
+        "photo": "assets/img/team/2024/Shllok Ossan.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": "https://github.com/Shllokkk",
+        "needsReview": []
+      },
+      {
+        "name": "Priyanshi Singh",
+        "role": "Vice Chairperson",
+        "photo": "assets/img/team/2024/Priyanshi Singh.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/priyanshi-singh-36baa9248/",
+        "github": "https://github.com/priyanshis1303",
+        "needsReview": []
+      },
+      {
+        "name": "Aditya Ojha",
+        "role": "Technical Head",
+        "photo": "assets/img/team/2024/Aditya Ojha.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/aditya-ojha-83406825a/",
+        "github": "https://github.com/Kaditya67/",
+        "needsReview": []
+      },
+      {
+        "name": "Mangesh Gautam",
+        "role": "Technical Head",
+        "photo": "assets/img/team/2024/Mangesh Gautam.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/mangesh-gautam/",
+        "github": "https://github.com/Gautammangesh",
+        "needsReview": []
+      },
+      {
+        "name": "Pranjal Shinde",
+        "role": "Creative Head",
+        "photo": "assets/img/team/2024/Pranjal Shinde.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/pranjal-shinde-263819311/",
+        "github": "https://github.com/JKIRA000",
+        "needsReview": []
+      },
+      {
+        "name": "Sanchita Warade",
+        "role": "Event Head",
+        "photo": "assets/img/team/2024/Sanchita Warade.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/sanchita-varade-08675a285/",
+        "github": "https://github.com/sanchitavarade",
+        "needsReview": []
+      },
+      {
+        "name": "Ashna Brito",
+        "role": "Event Head",
+        "photo": "assets/img/team/2024/Ashna Brito.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/ashna-brito-b504402b3/",
+        "github": "https://github.com/AshnaBrito",
+        "needsReview": []
+      },
+      {
+        "name": "Priyans Mehta",
+        "role": "Event Head",
+        "photo": "assets/img/team/2024/Priyans Mehta.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/priyans-mehta/",
+        "github": "https://github.com/Priyans17",
+        "needsReview": []
+      },
+      {
+        "name": "John Joy",
+        "role": "PR Head",
+        "photo": "assets/img/team/2024/John Joy.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/john-joy-690382326/",
+        "github": "https://github.com/JKIRA000",
+        "needsReview": []
+      },
+      {
+        "name": "Ketaki Zope",
+        "role": "PR Head",
+        "photo": "assets/img/team/2024/Ketaki Zope.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/ketaki-zope-4b26b5318/",
+        "github": "https://github.com/ketakizope",
+        "needsReview": []
+      },
+      {
+        "name": "Lavanya Bilare",
+        "role": "PR Head",
+        "photo": "assets/img/team/2024/Lavanya Bilare.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Austin Dsouza",
+        "role": "Event Head",
+        "photo": "assets/img/team/2024/Austin Dsouza.webp",
+        "placeholder": false,
+        "linkedin": "https://linkedin.com/in/austin-dsouza-a59166247",
+        "github": "https://github.com/AustinDsza",
+        "needsReview": []
+      },
+      {
+        "name": "Ben Furtado",
+        "role": "Web Dev Head",
+        "photo": "assets/img/team/2024/Ben Furtado.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/ben-furtado-26ab4b201/",
+        "github": "https://github.com/benfurtado",
+        "needsReview": []
+      }
+    ],
+    "junior": [
+      {
+        "name": "Mrudula Sonawane",
+        "role": "Asst. PR Head",
+        "photo": "assets/img/team/2024/Mrudula Sonawane.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Varad Sonandkar",
+        "role": "Asst. PR Head",
+        "photo": "assets/img/team/2024/Varad Sonandkar.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Hemant Gupta",
+        "role": "Asst. Tech Head",
+        "photo": "assets/img/team/2024/Hemant Gupta.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Rugved Shinde",
+        "role": "Asst. Creative Team",
+        "photo": "assets/img/team/2024/Rugved Shinde.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Sebastian Karia",
+        "role": "Asst. Event Head",
+        "photo": "assets/img/team/2024/Sebastian Karia.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Alston Coelha",
+        "role": "Asst. Editorial Head",
+        "photo": "assets/img/team/2024/Alston Coelha.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      }
+    ]
+  },
+  "2023-24": {
+    "label": "2023-24",
+    "core": [
+      {
+        "name": "Vanessa Nadar",
+        "role": "Chairperson",
+        "photo": "assets/img/team/2023/Vanessa.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/vanessa-nadar",
+        "github": "https://github.com/Vanessa1410",
+        "needsReview": []
+      },
+      {
+        "name": "Aditya Gothiwarekar",
+        "role": "Vice Chairperson",
+        "photo": "assets/img/team/2023/Aditya.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/aditya-gothiwarekar-622599250/",
+        "github": "https://github.com/adityagothiwarekar",
+        "needsReview": []
+      },
+      {
+        "name": "Pratham Junghare",
+        "role": "Secretary",
+        "photo": "assets/img/team/2023/Pratham.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/pratham-junghare-04918a22b/",
+        "github": "https://github.com/prathamj22",
+        "needsReview": []
+      },
+      {
+        "name": "Narendranath C",
+        "role": "Creative Head",
+        "photo": "assets/img/team/2023/Narendra.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/narendranath-chakraborty-24ba04221/",
+        "github": "https://github.com/NarendranathChakraborty",
+        "needsReview": []
+      },
+      {
+        "name": "Divij Sarkale",
+        "role": "Editorial Head",
+        "photo": "assets/img/team/2023/Divij.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/divij-sarkale-88234a22a",
+        "github": "https://github.com/divijms07",
+        "needsReview": []
+      },
+      {
+        "name": "Advay Gujar",
+        "role": "Event Head",
+        "photo": "assets/img/team/2023/Advay.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/advay-gujar-006264208/",
+        "github": "https://github.com/AdvayGujar",
+        "needsReview": []
+      },
+      {
+        "name": "Swaroop Bhagwat",
+        "role": "Event Head",
+        "photo": "assets/img/team/2023/Swaroop.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/swaroop-bhagwat-238751221",
+        "github": "https://github.com/SWAROOPBHAGWAT",
+        "needsReview": []
+      },
+      {
+        "name": "Sraina Panchangam",
+        "role": "PR Head",
+        "photo": "assets/img/team/2023/sraina.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/sraina-panchangam-9953b4271/",
+        "github": "https://github.com/PSraina",
+        "needsReview": []
+      },
+      {
+        "name": "Srujana Makarande",
+        "role": "PR Head",
+        "photo": "assets/img/team/2023/Srujana.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/srujana-makarande-1638b8283/",
+        "github": "https://github.com/srujana2310",
+        "needsReview": []
+      },
+      {
+        "name": "Dhruuv Naik",
+        "role": "Technical Head",
+        "photo": "assets/img/team/2023/Dhruuv.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/dhruuv-naik-879361169/",
+        "github": "https://github.com/321dhruuv0037",
+        "needsReview": []
+      },
+      {
+        "name": "Prakhar Sharma",
+        "role": "Technical Head",
+        "photo": "assets/img/team/2023/Prakhar.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/prakhar-sharma-6680151b5/",
+        "github": "https://github.com/prakhar29sharma",
+        "needsReview": []
+      }
+    ],
+    "junior": [
+      {
+        "name": "Harsh Chaudhari",
+        "role": "Asst. Secretary",
+        "photo": "assets/img/team/2023/Harsh.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/harsh-chaudhari-a8570725b/",
+        "github": "https://github.com/Harshh212",
+        "needsReview": []
+      },
+      {
+        "name": "Samuel Dsouza",
+        "role": "Asst. Creative Head",
+        "photo": "assets/img/team/2023/Samuel.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/samuel-dsouza-933336266",
+        "github": "https://github.com/samsaturn007-git",
+        "needsReview": []
+      },
+      {
+        "name": "Tanush Karane",
+        "role": "Creative Team",
+        "photo": "assets/img/team/2023/Tanush.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": "https://github.com/08Tanush",
+        "needsReview": []
+      },
+      {
+        "name": "Lenoy Thomas",
+        "role": "Creative Team",
+        "photo": "assets/img/team/2023/Lenoy.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": "https://github.com/LenoyGeo",
+        "needsReview": []
+      },
+      {
+        "name": "John Joy",
+        "role": "Asst. Event Head",
+        "photo": "assets/img/team/2023/John.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": "https://github.com/JKIRA000",
+        "needsReview": []
+      },
+      {
+        "name": "Namratha Karkera",
+        "role": "Asst. Event Head",
+        "photo": "assets/img/team/2023/Namratha.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": "https://github.com/namkera23",
+        "needsReview": []
+      },
+      {
+        "name": "Priyanshi Singh",
+        "role": "Asst. PR Head",
+        "photo": "assets/img/team/2023/Priyanshi.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": "https://github.com/priyanshis1303",
+        "needsReview": []
+      },
+      {
+        "name": "Ketaki Zope",
+        "role": "PR Team",
+        "photo": "assets/img/team/2023/Ketaki.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Sanchita Warade",
+        "role": "PR Team",
+        "photo": "assets/img/team/2023/Sanchita.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/sanchita-varade-08675a285/",
+        "github": "https://github.com/sanchitavarade",
+        "needsReview": []
+      },
+      {
+        "name": "Shllok Osan",
+        "role": "Asst. Tech Head",
+        "photo": "assets/img/team/2023/Shllok.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": "https://github.com/Shllokkk",
+        "needsReview": []
+      },
+      {
+        "name": "Avadhoot Pawaskar",
+        "role": "Tech Team",
+        "photo": "assets/img/team/2023/Avadoot.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": "https://github.com/avadhoot-cloud",
+        "needsReview": []
+      },
+      {
+        "name": "Sanffred Joju",
+        "role": "Tech Team",
+        "photo": "assets/img/team/2023/Sanffred.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/sanffred-joju-073480210/",
+        "github": "https://github.com/Sanffred",
+        "needsReview": []
+      }
+    ]
+  },
+  "2022-23": {
+    "label": "2022-23",
+    "core": [
+      {
+        "name": "Vendra Sekar",
+        "role": "Chairperson",
+        "photo": "assets/img/team/2022/Vendra Sekar.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/vendra-sekar-03079221a/",
+        "github": "https://github.com/PurpleVen",
+        "needsReview": []
+      },
+      {
+        "name": "Suhani Desale",
+        "role": "Vice Chairperson",
+        "photo": "assets/img/team/2022/Suhani desale.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/suhani-desale",
+        "github": "https://github.com/suhanidesale",
+        "needsReview": []
+      },
+      {
+        "name": "Shreyash Patil",
+        "role": "Secretary",
+        "photo": "assets/img/team/2022/Shreyash Patil.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/shreyash-patil-6a0405244",
+        "github": "https://github.com/shreyash112002",
+        "needsReview": []
+      },
+      {
+        "name": "Kevin Geejo",
+        "role": "Creative Head",
+        "photo": "assets/img/team/2022/Kevin Geejo.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/kevin-geejo/",
+        "github": "https://github.com/KevinGeejo",
+        "needsReview": []
+      },
+      {
+        "name": "Sneha Naphade",
+        "role": "Documentation Head",
+        "photo": "assets/img/team/2022/Sneha Naphade.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Tushar Padhy",
+        "role": "Event Head",
+        "photo": "assets/img/team/2022/Tushar Padhy.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/tusharpadhy",
+        "github": "https://github.com/tushar4303",
+        "needsReview": []
+      },
+      {
+        "name": "Simar Kaur",
+        "role": "Event Head",
+        "photo": "assets/img/team/2022/Simar Kaur.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Saanvi Naik",
+        "role": "PR Head",
+        "photo": "assets/img/team/2022/Saanvi Naik.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/saanvi-naik/",
+        "github": "https://github.com/saanvinaik",
+        "needsReview": []
+      },
+      {
+        "name": "Jasmit Rathod",
+        "role": "Technical Head",
+        "photo": "assets/img/team/2022/Jasmit Rathod.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/jasmit-rathod-bb1878137",
+        "github": "https://github.com/jasmit21",
+        "needsReview": []
+      },
+      {
+        "name": "Ravi Pandey",
+        "role": "Technical Head",
+        "photo": "assets/img/team/2022/Ravi Pandey.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/ravi-pandey-200156193/",
+        "github": "https://github.com/Raviipandey",
+        "needsReview": []
+      },
+      {
+        "name": "Om Jannu",
+        "role": "Web Dev Head",
+        "photo": "assets/img/team/2022/Om Jannu.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/om-jannu-60a004218/",
+        "github": "https://github.com/Om-jannu",
+        "needsReview": []
+      },
+      {
+        "name": "Anushka Engavle",
+        "role": "Web Dev Head",
+        "photo": "assets/img/team/2022/Anushka Engalve.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      }
+    ],
+    "junior": [
+      {
+        "name": "Dnyaneshwar Patil",
+        "role": "TE Coordinator",
+        "photo": "assets/img/team/2022/dhyaneshwarpatil.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Rohan Gunge",
+        "role": "SE Coordinator",
+        "photo": "assets/img/team/2022/rohangunge.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/rohan-gunge/",
+        "github": "https://github.com/rohan0110",
+        "needsReview": []
+      },
+      {
+        "name": "Sanika Surve",
+        "role": "Asst. Creative Head",
+        "photo": "assets/img/team/2022/sanikasurve.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Siddhesh Patil",
+        "role": "Creative Team",
+        "photo": "assets/img/team/2022/siddheshpatil.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/siddesh-patil-31734b25b/",
+        "github": "https://github.com/siddesh1672003",
+        "needsReview": []
+      },
+      {
+        "name": "Dhaneshwari T",
+        "role": "Creative Team",
+        "photo": "assets/img/team/2022/dhaneshwaritendle.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/dhaneshwari-tendle-868b0324a",
+        "github": "https://github.com/dhaneshwaritendle",
+        "needsReview": []
+      },
+      {
+        "name": "Narendranath C",
+        "role": "Creative Team",
+        "photo": "assets/img/team/2022/narendranathchakraborty.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/narendranath-chakraborty-24ba04221",
+        "github": "https://github.com/NarendranathChakraborty",
+        "needsReview": []
+      },
+      {
+        "name": "Swaroop Bhagwat",
+        "role": "Asst. Event Head",
+        "photo": "assets/img/team/2022/event.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/swaroop-bhagwat-238751221/",
+        "github": "https://github.com/SWAROOPBHAGWAT",
+        "needsReview": []
+      },
+      {
+        "name": "Vanessa Nadar",
+        "role": "Asst. Event Head",
+        "photo": "assets/img/team/2022/vanessa.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/vanessa-nadar-674a65267/",
+        "github": "https://github.com/Vanessa1410",
+        "needsReview": []
+      },
+      {
+        "name": "Advay Gujar",
+        "role": "Asst. PR Head",
+        "photo": "assets/img/team/2022/advaygujjar.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/advay-gujar-006264208/",
+        "github": "https://github.com/AdvayGujar",
+        "needsReview": []
+      },
+      {
+        "name": "Sraina Panchangam",
+        "role": "PR Team",
+        "photo": "assets/img/team/2022/sraina.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Shravani Shinde",
+        "role": "PR Team",
+        "photo": "assets/img/team/2022/shravanishinde.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/shravanishinde20/",
+        "github": "https://github.com/shravanishinde20",
+        "needsReview": []
+      },
+      {
+        "name": "Hendry Chettier",
+        "role": "Asst. Tech Head",
+        "photo": "assets/img/team/2022/hendrychettier.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/hendry-chettier-84221825b",
+        "github": "https://github.com/Hendry048",
+        "needsReview": []
+      },
+      {
+        "name": "Dhruuv Naik",
+        "role": "Asst. Web Dev Head",
+        "photo": "assets/img/team/2022/dhruuvdada.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/dhruuv-naik-879361169",
+        "github": "https://github.com/321dhruuv0037",
+        "needsReview": []
+      },
+      {
+        "name": "Aditya G",
+        "role": "Web Dev Team",
+        "photo": "assets/img/team/2022/me.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/aditya-gothiwarekar-622599250/",
+        "github": "https://github.com/adityagothiwarekar",
+        "needsReview": []
+      },
+      {
+        "name": "Yuvraj Rathod",
+        "role": "Web Dev Team",
+        "photo": "assets/img/team/2022/yuvrajrathod.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/yuvraj-rathod-74225925b/",
+        "github": "https://github.com/yuvrajrathod123",
+        "needsReview": []
+      }
+    ]
+  },
+  "2021-22": {
+    "label": "2021-22",
+    "core": [
+      {
+        "name": "Sameer Dhole",
+        "role": "Chairperson",
+        "photo": "assets/img/team/2021/sameer-transformed.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/sameer-dhole-b65505161/",
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "kshitij Rao",
+        "role": "Technical Head",
+        "photo": "img/Empty.webp",
+        "placeholder": true,
+        "linkedin": "https://www.linkedin.com/in/kshitij-rao-a41738192/",
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Abhijeet Ringe",
+        "role": "Technical Head",
+        "photo": "assets/img/team/2021/abhijeet-transformed.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/abhijeet-ringe-3ab01a195/",
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Kunal Pingale",
+        "role": "PR Head",
+        "photo": "assets/img/team/2021/kunal-transformed.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/kunal-pingale-30a16918a/",
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Cynthia Delvin",
+        "role": "PR Head",
+        "photo": "assets/img/team/2021/cynthia-transformed.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/cynthia-delvin-33ba4820a/",
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Fiona Coutinho",
+        "role": "Creative Head",
+        "photo": "assets/img/team/2021/fiona-transformed.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/fiona-coutinho-7b156b1a2/",
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Dhawal Thakur",
+        "role": "Treasurer",
+        "photo": "assets/img/team/2021/dhawal-transformed.webp",
+        "placeholder": false,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Amanda D'Cunha",
+        "role": "Creative Head",
+        "photo": "assets/img/team/2021/amanda-transformed.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/amanda-dcunha/",
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Pranit Maldikar",
+        "role": "Creative Head",
+        "photo": "assets/img/team/2021/pranit.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/pranit-maldikar-1791b1180/",
+        "github": null,
+        "needsReview": []
+      }
+    ],
+    "junior": []
+  },
+  "2019-20": {
+    "label": "2019-20",
+    "core": [
+      {
+        "name": "Mushira Shaikh",
+        "role": "Chairperson",
+        "photo": "img/Empty.webp",
+        "placeholder": true,
+        "linkedin": "https://www.linkedin.com/in/mushira-shaikh/",
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Sanket Deshmukh",
+        "role": "Technical Head",
+        "photo": "img/Empty.webp",
+        "placeholder": true,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Gaurav Jain",
+        "role": "Technical Head",
+        "photo": "assets/img/team/2019/gaurav-jain.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/gaurav-jain-97a637156/",
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Jevina Verghese",
+        "role": "PR Head",
+        "photo": "assets/img/team/2019/jevina.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/jevina-verghese-526ba71ab/",
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "viraj gaonkar",
+        "role": "PR Head",
+        "photo": "assets/img/team/2019/viraj-gaonkar.webp",
+        "placeholder": false,
+        "linkedin": "https://www.linkedin.com/in/jevina-verghese-526ba71ab/",
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Sanika Bhagwat",
+        "role": "Creative Head",
+        "photo": "img/Empty.webp",
+        "placeholder": true,
+        "linkedin": "https://www.linkedin.com/in/sanika-bhagwat-02b245188/",
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Afif Shaikh",
+        "role": "Creative Head",
+        "photo": "img/Empty.webp",
+        "placeholder": true,
+        "linkedin": "https://www.linkedin.com/in/afifshaikh/",
+        "github": null,
+        "needsReview": []
+      }
+    ],
+    "junior": []
+  },
+  "2018-19": {
+    "label": "2018-19",
+    "core": [
+      {
+        "name": "Chaitanyakrishna Dukkipaty",
+        "role": "Chairperson",
+        "photo": "img/Empty.webp",
+        "placeholder": true,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Deepika Naik",
+        "role": "Creative Head",
+        "photo": "img/Empty.webp",
+        "placeholder": true,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Calden Rodrigues",
+        "role": "Technical Head",
+        "photo": "img/Empty.webp",
+        "placeholder": true,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Sarah Solkar",
+        "role": "Technical Head",
+        "photo": "img/Empty.webp",
+        "placeholder": true,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Mithilesh Chauhan",
+        "role": "Creative Head",
+        "photo": "img/Empty.webp",
+        "placeholder": true,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      },
+      {
+        "name": "Shreechaitanya Damle",
+        "role": "Creative Head",
+        "photo": "img/Empty.webp",
+        "placeholder": true,
+        "linkedin": null,
+        "github": null,
+        "needsReview": []
+      }
+    ],
+    "junior": []
+  },
+  "2020-21": {
+    "label": "2020-21",
+    "note": "No team listed for this year.",
+    "core": [],
+    "junior": []
+  }
+}

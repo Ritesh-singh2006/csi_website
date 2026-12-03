@@ -1,0 +1,21 @@
+Members found: 124 (audit expects 124)
+[OK] 2026-27 (pane 2026): core 13 (audit 13), junior 0 (audit 0)
+[OK] 2025-26 (pane 2025): core 13 (audit 13), junior 7 (audit 7)
+[OK] 2024-25 (pane 2024): core 13 (audit 13), junior 6 (audit 6)
+[OK] 2023-24 (pane 2023): core 11 (audit 11), junior 12 (audit 12)
+[OK] 2022-23 (pane 2022): core 12 (audit 12), junior 15 (audit 15)
+[OK] 2021-22 (pane 2021): core 9 (audit 9), junior 0 (audit 0)
+       photo placeholder: kshitij Rao
+[OK] 2019-20 (pane 2020): core 7 (audit 7), junior 0 (audit 0)
+       photo placeholder: Mushira Shaikh
+       photo placeholder: Sanket Deshmukh
+       photo placeholder: Sanika Bhagwat
+       photo placeholder: Afif Shaikh
+[OK] 2018-19 (pane 2019): core 6 (audit 6), junior 0 (audit 0)
+       photo placeholder: Chaitanyakrishna Dukkipaty
+       photo placeholder: Deepika Naik
+       photo placeholder: Calden Rodrigues
+       photo placeholder: Sarah Solkar
+       photo placeholder: Mithilesh Chauhan
+       photo placeholder: Shreechaitanya Damle
+[INFO] 2020-21: no tab in legacy team.html; entry left empty

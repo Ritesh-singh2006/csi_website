@@ -14,7 +14,7 @@ Record each decision here with date and who decided. Source: WEBSITE_AUDIT.md §
 | 8 | Design tokens and look | OPEN (Phase 5, owner's theme) |
 | 9 | Deployment via GitHub Pages / server script | OPEN (X1, do not touch deploy.yml yet) |
 
-## Phase 1 decisions (made by Claude when the team did not answer; owner may override)
+## Phase 1 decisions (proposed by Claude; owner may override)
 
 | # | Decision |
 |---|---|
@@ -27,3 +27,7 @@ Record each decision here with date and who decided. Source: WEBSITE_AUDIT.md §
 | 16 | Reports: mapping in scripts/build-reports.py. GenerativeAIReport.pdf attached to 2024; github-workshop.pdf attached to Git 2022; two unlinked PDFs listed under Other reports |
 | 17 | Testimonials: index.html attributions kept; disputed quotes flagged in needsReview |
 | 18 | Flagships: Mumbai Hackathon marked past; Game of Codes and Encore status unknown |
+
+| 19 | Teams: 124 members from team.html, 8 years, core and junior sections. 2020-21 kept as an empty entry (no tab in legacy). Placeholder photos kept and marked. |
+| 20 | Albums: 19 albums from gallery.html. Folder-based albums keep their folder; loose 2022 and 2023 images are grouped by file-name prefix and marked for review. Two repeated image paths removed (158 entries, 156 unique). |
+| 21 | Album titles: folder names expanded to readable titles (e.g. AgenticAI becomes Agentic AI Workshop). Album-to-event links left empty (eventId null) until reviewed. |
