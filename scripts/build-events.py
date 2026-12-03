@@ -15,6 +15,7 @@ OUT = ROOT / "data" / "events.json"
 # (page file, id, title, start, end, categories, year, alternate page date or None)
 EVENTS = [
     ("Version Control System.html", "version-control-system-2026", "Version Control System Workshop", "2026-08-14", None, ["Workshop"], 2026, None),
+    ("AI_Blockchain_2025.html", "ai-blockchain-2025", "AI x Blockchain Workshop", "2025-03-04", None, ["Workshop"], 2025, "2020-08-04"),
     ("AgenticAI26.html", "agentic-ai-2026", "Agentic AI Workshop", "2026-03-05", "2026-03-06", ["Workshop"], 2026, None),
     ("Bootstrap and Tailwind 2025.html", "bootstrap-tailwind-2025", "Bootstrap and Tailwind Workshop", "2025-10-15", None, ["Workshop"], 2025, None),
     ("Brainwave Roulette.html", "brainwave-roulette-2025", "Brainwave Roulette", "2025-09-17", None, ["Workshop"], 2025, None),

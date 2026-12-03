@@ -26,6 +26,34 @@
     "needsReview": []
   },
   {
+    "id": "ai-blockchain-2025",
+    "title": "AI x Blockchain Workshop",
+    "dateText": "4th August & 5th August 2020",
+    "start": "2025-03-04",
+    "end": null,
+    "time": "3pm",
+    "venue": "IT lab 6 and 7, A wing Description A two days hands on workshop for beginners to learn AI and Blockchain. View Report pdf CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "speakers": [],
+    "speakersText": null,
+    "categories": [
+      "Workshop"
+    ],
+    "year": 2025,
+    "summary": "A two days hands on workshop for beginners to learn AI and Blockchain.",
+    "description": "A two days hands on workshop for beginners to learn AI and Blockchain.",
+    "poster": null,
+    "report": null,
+    "album": null,
+    "fee": null,
+    "social": null,
+    "dateStatus": "page",
+    "legacyAlternates": {
+      "pageDate": "2020-08-04"
+    },
+    "legacy": "events_pages/AI_Blockchain_2025.html",
+    "needsReview": []
+  },
+  {
     "id": "agentic-ai-2026",
     "title": "Agentic AI Workshop",
     "dateText": "5th and 6th March 2026",
