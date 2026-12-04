@@ -1,0 +1,36 @@
+/* Layout: the page column and the paper-page padding used by inner pages.
+   The fanfold sheet, press and 3D effects stay on the home page. */
+.web {
+  position: relative;
+  width: min(calc(100vw - 32px), 960px);
+  margin-inline: auto;
+}
+
+.pg {
+  position: relative;
+  padding: clamp(96px, 16vh, 150px) var(--pad) clamp(56px, 10vh, 120px);
+  background-color: var(--stock);
+  color: var(--k);
+  min-height: 100svh;
+}
+
+.slug {
+  display: flex; align-items: center; gap: .9em; margin: 0 0 clamp(20px, 3.4vh, 40px);
+  font: 500 .68rem/1 var(--f-m); letter-spacing: .2em; text-transform: uppercase; color: var(--k3);
+}
+.slug::before { content: ""; width: 2.6rem; height: 2px; background: var(--k); }
+.slug[data-ink="c"]::before { background: var(--c); }
+.slug[data-ink="m"]::before { background: var(--m); }
+.slug[data-ink="y"]::before { background: var(--y); box-shadow: 0 0 0 1px rgba(0,0,0,.25); }
+
+.h2 {
+  margin: 0; font: 900 clamp(2.7rem, 8vw, 7.2rem)/.86 var(--f-d);
+  letter-spacing: -.04em; text-wrap: balance;
+}
+
+.hint {
+  margin: 1.1rem 0 0; max-width: 34rem;
+  font: 400 clamp(1.05rem, 1.3vw, 1.2rem)/1.5 var(--f-t); color: var(--k2);
+}
+
+.stack { display: grid; gap: clamp(18px, 3vh, 30px); }

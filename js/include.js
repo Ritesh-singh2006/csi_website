@@ -1,6 +1,7 @@
 // Loads the shared header and footer from partials/, relative to this file,
 // so it works at any base path (GitHub Pages subpath or domain root).
-const base = new URL('../', import.meta.url);
+// Partials live next to the page that includes them (repo root), so resolve from the page URL.
+const base = new URL('./', document.baseURI);
 
 async function loadPartial(name) {
   const res = await fetch(new URL('partials/' + name, base));
@@ -44,7 +45,7 @@ async function include(site) {
   } catch (err) {
     // Fallback: a plain link list, so navigation still works if partials fail.
     const fallback = '<nav aria-label="Pages"><a href="index.html">Home</a> <a href="events.html">Events</a> <a href="team.html">Team</a> <a href="gallery.html">Gallery</a> <a href="reports.html">Reports</a> <a href="csi-membership.html">Join</a> <a href="contact.html">Contact</a></nav>';
-    if (headerEl && !headerEl.innerHTML) headerEl.innerHTML = fallback;
+    if (headerEl && !headerEl.innerHTML) headerEl.innerHTML = fallback.replace('<nav ', '<nav style="position:fixed;top:12px;left:12px;z-index:30;color:#f2f0e9;display:flex;gap:12px" ');
     console.error('[include]', err);
   }
   document.dispatchEvent(new CustomEvent('partials:ready'));

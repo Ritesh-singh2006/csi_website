@@ -31,3 +31,8 @@ Record each decision here with date and who decided. Source: WEBSITE_AUDIT.md §
 | 19 | Teams: 124 members from team.html, 8 years, core and junior sections. 2020-21 kept as an empty entry (no tab in legacy). Placeholder photos kept and marked. |
 | 20 | Albums: 19 albums from gallery.html. Folder-based albums keep their folder; loose 2022 and 2023 images are grouped by file-name prefix and marked for review. Two repeated image paths removed (158 entries, 156 unique). |
 | 21 | Album titles: folder names expanded to readable titles (e.g. AgenticAI becomes Agentic AI Workshop). Album-to-event links left empty (eventId null) until reviewed. |
+22. Partials and data are resolved from document.baseURI (the page URL), not from the module path. Works on Live Server, python3 http.server and GitHub Pages subpaths.
+23. Header and footer are partials in partials/header.html and partials/footer.html. Nav labels: Home, About, Events, Mumbai Hackathon, Game of Codes, Encore, Team, Gallery, Reports, Join, Contact.
+24. Visual master is the printed-archive prototype (styles.css, head.html, body.html, app.js, gl.js). Site pages reuse its tokens and chrome. Content is not copied in full; the 3D press runs on the home page only and is optional.
+25. Social links are taken from the legacy footer and linktree.html (Twitter, Facebook, Instagram, LinkedIn, YouTube, Discord, GitHub). LinkedIn uses the /mycompany/ URL until verified.
+26. Phase 2 complete. test-shell.html removed.

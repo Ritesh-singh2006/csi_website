@@ -1,7 +1,7 @@
 // Loads JSON from data/ relative to this file (works at any base path).
 // Validation is minimal here: a missing or malformed file shows a visible
 // error on the page instead of a blank section.
-const base = new URL('../', import.meta.url);
+const base = new URL('./', document.baseURI);
 
 async function loadJSON(name) {
   const res = await fetch(new URL('data/' + name, base));
