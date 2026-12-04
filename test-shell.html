@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Shell test</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Libre+Franklin:wght@400..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main" class="web">
+    <section class="pg">
+      <p class="slug" data-ink="c">Shell test</p>
+      <h1 class="h2">Header and footer check</h1>
+      <p class="hint" id="status">Loading…</p>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script type="module">
+    import { include } from './js/include.js';
+    import { loadSite } from './js/data.js';
+    import './js/nav.js';
+
+    const site = await loadSite();
+    document.getElementById('status').textContent = site
+      ? 'site.json loaded: ' + site.name
+      : 'site.json failed to load (see console)';
+    await include(site);
+    document.getElementById('status').textContent += ' · partials ready';
+  </script>
+</body>
+</html>

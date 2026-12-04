@@ -4,7 +4,15 @@
   "tagline": "Largest Student Chapter in DBIT",
   "address": "Don Bosco Institute of Technology, Premier Automobiles Road, Opp. HDIL Premier Exotica, Kurla, Mumbai, Maharashtra",
   "email": "csidbit@gmail.com",
-  "socials": {},
+  "socials": {
+  "twitter": "https://twitter.com/csidbit",
+  "facebook": "https://www.facebook.com/csidbit/",
+  "instagram": "https://www.instagram.com/csidbit/",
+  "linkedin": "https://www.linkedin.com/company/computer-society-of-india-csi-dbit/mycompany/",
+  "youtube": "https://www.youtube.com/c/CSIDBIT",
+  "discord": "https://discord.com/invite/ekT7dGF47a",
+  "github": "https://github.com/CSI-DBIT"
+},
   "stats": [
     { "value": 200, "suffix": "+", "label": "Workshops", "source": "legacy" },
     { "value": 2000, "suffix": "+", "label": "Members", "source": "legacy" },

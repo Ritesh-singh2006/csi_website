@@ -1,0 +1,30 @@
+/* Design tokens from the printed-archive prototype (styles.css :root).
+   Palette roles: paper stock / press-room dark / process inks C M Y, plus black for content.
+   Ink colour carries meaning: cyan = learning, magenta = people, yellow = opportunity, black = content. */
+:root {
+  color-scheme: dark;
+
+  --bed: #14100d;
+  --bed2: #1f1914;
+  --stock: #f2f0e9;
+  --stock2: #e6e3d9;
+  --k: #17161a;
+  --k2: #46434c;
+  --k3: #6c6872;
+  --c: #00aeef;
+  --cd: #00648c;
+  --m: #ec008c;
+  --md: #a30059;
+  --y: #ffe500;
+  --lamp: #ffd8a6;
+
+  --f-d: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+  --f-t: "Newsreader", Georgia, "Times New Roman", serif;
+  --f-m: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --pad: clamp(16px, 4.2vw, 64px);
+  --strip: 0px;
+  --pitch: 22px;
+  --sx: 0;
+  --sy: 0;
+}
