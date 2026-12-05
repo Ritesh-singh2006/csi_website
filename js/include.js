@@ -1,6 +1,6 @@
-// Loads the shared header and footer from partials/, relative to this file,
-// so it works at any base path (GitHub Pages subpath or domain root).
-// Partials live next to the page that includes them (repo root), so resolve from the page URL.
+// Loads the shared header and footer from partials/.
+// Paths resolve from the page URL (document.baseURI), so this works at the
+// domain root, under a GitHub Pages subpath, and on Live Server or python3 http.server.
 const base = new URL('./', document.baseURI);
 
 async function loadPartial(name) {

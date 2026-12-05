@@ -1,6 +1,7 @@
-// Loads JSON from data/ relative to this file (works at any base path).
-// Validation is minimal here: a missing or malformed file shows a visible
-// error on the page instead of a blank section.
+// Loads JSON from data/.
+// Paths resolve from the page URL (document.baseURI), not from this module's location,
+// so it works at the domain root and under a GitHub Pages subpath.
+// A failed load shows a visible message on the page instead of a blank section.
 const base = new URL('./', document.baseURI);
 
 async function loadJSON(name) {

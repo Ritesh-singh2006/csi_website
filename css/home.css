@@ -1,0 +1,45 @@
+/* Home page only: the cover. Inner pages use layout.css. */
+.cover {
+  position: relative;
+  min-height: 100svh;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: clamp(96px, 14vh, 140px) var(--pad) clamp(40px, 9vh, 110px);
+  background: var(--bed); color: var(--stock);
+}
+.cover h1 {
+  margin: 0; font: 800 clamp(2rem, 3.5vw, 3.3rem)/1.02 var(--f-d);
+  letter-spacing: -.025em; text-wrap: balance; max-width: 31rem;
+}
+.cover .eyebrow {
+  font: 500 .7rem/1.4 var(--f-m); letter-spacing: .2em; text-transform: uppercase;
+  color: rgba(242,239,230,.66); margin: 0 0 1.1rem;
+}
+.cover .lede {
+  margin: 1.1rem 0 0; max-width: 24rem;
+  font: 400 clamp(1.05rem, 1.35vw, 1.22rem)/1.45 var(--f-t); color: rgba(242,239,230,.86);
+}
+.btn {
+  display: inline-flex; align-items: center; gap: .7rem; margin-top: 1.6rem;
+  padding: .95rem 1.3rem; background: var(--y); color: var(--k); text-decoration: none;
+  font: 800 .78rem/1 var(--f-d); letter-spacing: .14em; text-transform: uppercase; border-radius: 2px;
+  box-shadow: 0 4px 0 #b8a200, 0 12px 22px rgba(0,0,0,.45);
+}
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(3px); }
+
+.events-list { list-style: none; margin: 0; padding: 0; border-top: 3px solid var(--k); }
+.event-row {
+  display: grid; grid-template-columns: 7.4rem minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 1.4rem; align-items: center; padding: 1.25rem .9rem;
+  border-bottom: 1px solid rgba(23,22,26,.35);
+}
+.event-row:nth-child(odd) { background: rgba(0,174,239,.075); }
+.event-row time b { font: 900 clamp(2.1rem, 3.6vw, 3rem)/.85 var(--f-d); letter-spacing: -.04em; display: block; }
+.event-row time span { font: 500 .68rem var(--f-m); letter-spacing: .12em; text-transform: uppercase; color: var(--k2); }
+.event-row h3 { margin: 0 0 .3rem; font: 800 clamp(1.15rem, 1.7vw, 1.5rem)/1.1 var(--f-d); letter-spacing: -.02em; }
+.event-row p { margin: 0; color: var(--k2); }
+
+@media (max-width: 900px) {
+  .event-row { grid-template-columns: 5.4rem minmax(0, 1fr); }
+  .event-row > p { grid-column: 2; }
+}
