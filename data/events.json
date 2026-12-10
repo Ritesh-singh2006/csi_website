@@ -7,8 +7,11 @@
     "end": null,
     "time": "3:00pm to 5:00pm",
     "venue": "IT lab 5 and 6, A wing",
-    "speakers": [],
-    "speakersText": "Mr. Rutvij Kimmatkar and Mr. Dhanesh Mhase Description The Version Control Systems Workshop was organized by the Computer Society of India (CSI-DBIT Student Chapter), Department of Information Technology, on 14 August 2026 from 3:00 PM to 5:00 PM at IT Lab 05 and IT Lab 06, DBIT. The session was conducted by Mr. Rutvij Kimmatkar and Mr. Dhanesh Mhase, Core Committee Members of CSI-DBIT, and guided by Prof. Udaychandra Nayak, CSI-DBIT Student Branch Counselor. The workshop focused on Git and GitHub, covering repository creation and management, initializing repositories, staging and committing changes, viewing project history, branching, pushing and pulling changes, GitHub collaboration, and managing pull requests. Participants also engaged in a hands-on Git Challenge involving repository setup, branching, committing, pushing, and collaborative pull request management to gain practical experience with real-world version control workflows. View Report: Version Control System Workshop 2026 CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "speakers": [
+      "Mr. Rutvij Kimmatkar",
+      "Mr. Dhanesh Mhase"
+    ],
+    "speakersText": "Mr. Rutvij Kimmatkar and Mr. Dhanesh Mhase Description The Version Control Systems Workshop was organized by the Computer Society of India (CSI-DBIT Student Chapter), Department of Information Technology, on 14 August 2026 from 3:00 PM to 5:00 PM at IT Lab 05 and IT Lab 06, DBIT. The session was conducted by Mr. Rutvij Kimmatkar and Mr. Dhanesh Mhase, Core Committee Members of CSI-DBIT, and guided by Prof. Udaychandra Nayak, CSI-DBIT Student Branch Counselor. The workshop focused on Git and GitHub, covering repository creation and management, initializing repositories, staging and committing changes, viewing project history, branching, pushing and pulling changes, GitHub collaboration, and managing pull requests. Participants also engaged in a hands-on Git Challenge involving repository setup, branching, committing, pushing, and collaborative pull request management to gain practical experience with real-world version control workflows.",
     "categories": [
       "Workshop"
     ],
@@ -16,14 +19,16 @@
     "summary": "The Version Control Systems Workshop was organized by the Computer Society of India (CSI-DBIT Student Chapter), Department of Information Technology, on 14 August 2026 from 3:00 PM to 5:00 PM at IT Lab 05 and IT Lab 06, DBIT.",
     "description": "The Version Control Systems Workshop was organized by the Computer Society of India (CSI-DBIT Student Chapter), Department of Information Technology, on 14 August 2026 from 3:00 PM to 5:00 PM at IT Lab 05 and IT Lab 06, DBIT. The session was conducted by Mr. Rutvij Kimmatkar and Mr. Dhanesh Mhase, Core Committee Members of CSI-DBIT, and guided by Prof. Udaychandra Nayak, CSI-DBIT Student Branch Counselor. The workshop focused on Git and GitHub, covering repository creation and management, initializing repositories, staging and committing changes, viewing project history, branching, pushing and pulling changes, GitHub collaboration, and managing pull requests. Participants also engaged in a hands-on Git Challenge involving repository setup, branching, committing, pushing, and collaborative pull request management to gain practical experience with real-world version control workflows.",
     "poster": null,
-    "report": null,
+    "report": "reports/2026/version-control-system-2026.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/Version Control System.html",
-    "needsReview": []
+    "needsReview": [
+      "speakersText: navigation text removed"
+    ]
   },
   {
     "id": "ai-blockchain-2025",
@@ -51,7 +56,10 @@
       "pageDate": "2020-08-04"
     },
     "legacy": "events_pages/AI_Blockchain_2025.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text",
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "agentic-ai-2026",
@@ -61,8 +69,10 @@
     "end": "2026-03-06",
     "time": "10:00am to 4:00pm",
     "venue": "IT lab 5 and 6, A wing",
-    "speakers": [],
-    "speakersText": "Mr. Rajesh Srivastava Description The Agentic AI Workshop, organized by CSI-DBIT on 5th and 6th March 2026, aimed to introduce students to the concepts of autonomous AI agents and modern AI workflows. Conducted by Mr. Rajesh Srivastava, Senior Architect at NTT Data, under the guidance of Prof. Udaychandra Nayak, the session provided insights into Agentic AI, multi-agent systems, and industry-relevant frameworks such as CrewAI and LangGraph. Through interactive demonstrations and hands-on learning, participants explored how AI agents collaborate, make decisions, and automate complex tasks using techniques like Retrieval Augmented Generation (RAG). The workshop enhanced students’ understanding of real-world AI applications, workflow orchestration, and modern AI development practices, preparing them for emerging trends in intelligent automation. View Report: Agentic AI Workshop CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "speakers": [
+      "Mr. Rajesh Srivastava"
+    ],
+    "speakersText": "Mr. Rajesh Srivastava Description The Agentic AI Workshop, organized by CSI-DBIT on 5th and 6th March 2026, aimed to introduce students to the concepts of autonomous AI agents and modern AI workflows. Conducted by Mr. Rajesh Srivastava, Senior Architect at NTT Data, under the guidance of Prof. Udaychandra Nayak, the session provided insights into Agentic AI, multi-agent systems, and industry-relevant frameworks such as CrewAI and LangGraph. Through interactive demonstrations and hands-on learning, participants explored how AI agents collaborate, make decisions, and automate complex tasks using techniques like Retrieval Augmented Generation (RAG). The workshop enhanced students’ understanding of real-world AI applications, workflow orchestration, and modern AI development practices, preparing them for emerging trends in intelligent automation.",
     "categories": [
       "Workshop"
     ],
@@ -70,14 +80,16 @@
     "summary": "The Agentic AI Workshop, organized by CSI-DBIT on 5th and 6th March 2026, aimed to introduce students to the concepts of autonomous AI agents and modern AI workflows.",
     "description": "The Agentic AI Workshop, organized by CSI-DBIT on 5th and 6th March 2026, aimed to introduce students to the concepts of autonomous AI agents and modern AI workflows. Conducted by Mr. Rajesh Srivastava, Senior Architect at NTT Data, under the guidance of Prof. Udaychandra Nayak, the session provided insights into Agentic AI, multi-agent systems, and industry-relevant frameworks such as CrewAI and LangGraph. Through interactive demonstrations and hands-on learning, participants explored how AI agents collaborate, make decisions, and automate complex tasks using techniques like Retrieval Augmented Generation (RAG). The workshop enhanced students’ understanding of real-world AI applications, workflow orchestration, and modern AI development practices, preparing them for emerging trends in intelligent automation.",
     "poster": null,
-    "report": null,
+    "report": "reports/2026/agentic-ai-workshop-2026.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/AgenticAI26.html",
-    "needsReview": []
+    "needsReview": [
+      "speakersText: navigation text removed"
+    ]
   },
   {
     "id": "bootstrap-tailwind-2025",
@@ -87,8 +99,11 @@
     "end": null,
     "time": "11:15am to 1:15pm",
     "venue": "IT lab 6, A wing",
-    "speakers": [],
-    "speakersText": "Mr. Chetan Chaudhari and Mr. Aarya Khatate Description The Bootstrap & Tailwind Workshop, organized by CSI-DBIT on October 15, 2025, focused on strengthening students’ understanding of responsive web design and modern front-end frameworks. Conducted by Aarya Khatate and Chetan Chaudhari under the guidance of Prof. Udaychandra Nayak, the session introduced participants to Bootstrap’s component-based structure and Tailwind CSS’s utility-first approach for building scalable, responsive interfaces. Through interactive demonstrations and hands-on exercises, students designed responsive layouts, implemented Bootstrap components like navbars and cards, and styled elements directly using Tailwind’s utility classes. The workshop helped participants compare both frameworks, understand real-world design workflows, and confidently apply these tools in their future projects. View Report: Bootstrap and Tailwind Workshop Report 2025 CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "speakers": [
+      "Mr. Chetan Chaudhari",
+      "Mr. Aarya Khatate"
+    ],
+    "speakersText": "Mr. Chetan Chaudhari and Mr. Aarya Khatate Description The Bootstrap & Tailwind Workshop, organized by CSI-DBIT on October 15, 2025, focused on strengthening students’ understanding of responsive web design and modern front-end frameworks. Conducted by Aarya Khatate and Chetan Chaudhari under the guidance of Prof. Udaychandra Nayak, the session introduced participants to Bootstrap’s component-based structure and Tailwind CSS’s utility-first approach for building scalable, responsive interfaces. Through interactive demonstrations and hands-on exercises, students designed responsive layouts, implemented Bootstrap components like navbars and cards, and styled elements directly using Tailwind’s utility classes. The workshop helped participants compare both frameworks, understand real-world design workflows, and confidently apply these tools in their future projects.",
     "categories": [
       "Workshop"
     ],
@@ -96,14 +111,16 @@
     "summary": "The Bootstrap & Tailwind Workshop, organized by CSI-DBIT on October 15, 2025, focused on strengthening students’ understanding of responsive web design and modern front-end frameworks.",
     "description": "The Bootstrap & Tailwind Workshop, organized by CSI-DBIT on October 15, 2025, focused on strengthening students’ understanding of responsive web design and modern front-end frameworks. Conducted by Aarya Khatate and Chetan Chaudhari under the guidance of Prof. Udaychandra Nayak, the session introduced participants to Bootstrap’s component-based structure and Tailwind CSS’s utility-first approach for building scalable, responsive interfaces. Through interactive demonstrations and hands-on exercises, students designed responsive layouts, implemented Bootstrap components like navbars and cards, and styled elements directly using Tailwind’s utility classes. The workshop helped participants compare both frameworks, understand real-world design workflows, and confidently apply these tools in their future projects.",
     "poster": null,
-    "report": null,
+    "report": "reports/2025/bootstrap-tailwind-2025.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/Bootstrap and Tailwind 2025.html",
-    "needsReview": []
+    "needsReview": [
+      "speakersText: navigation text removed"
+    ]
   },
   {
     "id": "brainwave-roulette-2025",
@@ -122,14 +139,16 @@
     "summary": "During the event, each team spun a digital or physical wheel to receive a surprise challenge, with every round lasting 10–15 minutes and demanding quick thinking, teamwork, and creativity.",
     "description": "During the event, each team spun a digital or physical wheel to receive a surprise challenge, with every round lasting 10–15 minutes and demanding quick thinking, teamwork, and creativity. Participants took on activities like building Jenga towers under pressure, crafting sturdy paper bridges with minimal materials, and playing Tech Sketch relays using tech-themed prompts. They also engaged in Innovation Pitch Madness, where teams combined random objects with technology concepts to propose quirky inventions. The Mystery Spin segment added excitement with surprise tasks such as logo guessing, lip-sync relays, and cup-toss games. Other rounds included decoding tech terms through emojis and imagining futuristic solutions in the “Code the Future” sketch challenge. The atmosphere remained lively and collaborative, sparking laughter, enthusiasm, and inventive problem-solving throughout. The top three teams were Gold Diggers (₹2000), Play Crew (₹1000), and Sherlock Homie (₹500), making the event a memorable highlight of TechQuest.",
     "poster": null,
-    "report": null,
+    "report": "reports/2025/brainwave-roulette-2025.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/Brainwave Roulette.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text"
+    ]
   },
   {
     "id": "canva-2025",
@@ -139,8 +158,10 @@
     "end": null,
     "time": "11:15am to 1:15pm",
     "venue": null,
-    "speakers": [],
-    "speakersText": "Ms. Riean R Esteves Description The session saw enthusiastic involvement from students keen to explore graphic design. Participants were introduced to core design principles and guided through Canva’s features, combining theory with practical application. The hands-on format enabled students to create designs in real time, helping them gain confidence in using the platform for future academic or creative projects. To reinforce learning, a poster design challenge was conducted, where participants were tasked with creating visually impactful posters using Canva. This activity encouraged creativity, skill application, and healthy competition. The top performers were Shraddha Hebbar (SE-IT) and Raissa D’Souza (SE-COMPS), who were awarded a one-year internship at DBIT as recognition of their outstanding work. View Report: Canva Workshop Report 2025 CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "speakers": [
+      "Ms. Riean R Esteves"
+    ],
+    "speakersText": "Ms. Riean R Esteves Description The session saw enthusiastic involvement from students keen to explore graphic design. Participants were introduced to core design principles and guided through Canva’s features, combining theory with practical application. The hands-on format enabled students to create designs in real time, helping them gain confidence in using the platform for future academic or creative projects. To reinforce learning, a poster design challenge was conducted, where participants were tasked with creating visually impactful posters using Canva. This activity encouraged creativity, skill application, and healthy competition. The top performers were Shraddha Hebbar (SE-IT) and Raissa D’Souza (SE-COMPS), who were awarded a one-year internship at DBIT as recognition of their outstanding work.",
     "categories": [
       "Workshop"
     ],
@@ -148,14 +169,16 @@
     "summary": "The session saw enthusiastic involvement from students keen to explore graphic design.",
     "description": "The session saw enthusiastic involvement from students keen to explore graphic design. Participants were introduced to core design principles and guided through Canva’s features, combining theory with practical application. The hands-on format enabled students to create designs in real time, helping them gain confidence in using the platform for future academic or creative projects. To reinforce learning, a poster design challenge was conducted, where participants were tasked with creating visually impactful posters using Canva. This activity encouraged creativity, skill application, and healthy competition. The top performers were Shraddha Hebbar (SE-IT) and Raissa D’Souza (SE-COMPS), who were awarded a one-year internship at DBIT as recognition of their outstanding work.",
     "poster": null,
-    "report": null,
+    "report": "reports/2025/canva-2025.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/Canva_25-26.html",
-    "needsReview": []
+    "needsReview": [
+      "speakersText: navigation text removed"
+    ]
   },
   {
     "id": "canva-bootcamp-2025",
@@ -165,7 +188,9 @@
     "end": null,
     "time": "10:15am - 12:15pm",
     "venue": null,
-    "speakers": [],
+    "speakers": [
+      "Riean Esteves"
+    ],
     "speakersText": "Riean Esteves",
     "categories": [
       "Workshop"
@@ -181,7 +206,9 @@
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/Canva_Bootcamp_2025.html",
-    "needsReview": []
+    "needsReview": [
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "generative-ai-2025",
@@ -191,7 +218,9 @@
     "end": null,
     "time": "Day 1: 10:45am - 12:00pm",
     "venue": null,
-    "speakers": [],
+    "speakers": [
+      "Mr. Devesh Rajadhyax"
+    ],
     "speakersText": "Mr. Devesh Rajadhyax",
     "categories": [
       "Talks"
@@ -207,7 +236,9 @@
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/Gen_AI_2025.html",
-    "needsReview": []
+    "needsReview": [
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "generative-ai-automation-tools-2025",
@@ -217,8 +248,10 @@
     "end": null,
     "time": "11:15am to 1:15pm",
     "venue": "IT lab 6, A wing",
-    "speakers": [],
-    "speakersText": "Prof. Sunantha Guruswamy Description Over the span of two hours, participants engaged in an insightful workshop designed to build their understanding of Generative AI and conversational AI tools. The session introduced the fundamentals of Natural Language Processing (NLP), followed by practical exercises in creating and configuring Dialogflow agents with intents, entities, and contexts to handle user queries effectively. Students also explored the use of AI models like Claude to generate contextually relevant responses and learned how to integrate automation tools into their projects. By the end of the workshop, participants had gained both conceptual clarity and hands-on experience, enabling them to design intelligent conversational flows, experiment with chatbot development, and enhance their mini-projects using Generative AI solutions. View Report: Generative AI Automation Tools Workshop CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "speakers": [
+      "Prof. Sunantha Guruswamy"
+    ],
+    "speakersText": "Prof. Sunantha Guruswamy Description Over the span of two hours, participants engaged in an insightful workshop designed to build their understanding of Generative AI and conversational AI tools. The session introduced the fundamentals of Natural Language Processing (NLP), followed by practical exercises in creating and configuring Dialogflow agents with intents, entities, and contexts to handle user queries effectively. Students also explored the use of AI models like Claude to generate contextually relevant responses and learned how to integrate automation tools into their projects. By the end of the workshop, participants had gained both conceptual clarity and hands-on experience, enabling them to design intelligent conversational flows, experiment with chatbot development, and enhance their mini-projects using Generative AI solutions.",
     "categories": [
       "Workshop"
     ],
@@ -226,14 +259,16 @@
     "summary": "Over the span of two hours, participants engaged in an insightful workshop designed to build their understanding of Generative AI and conversational AI tools.",
     "description": "Over the span of two hours, participants engaged in an insightful workshop designed to build their understanding of Generative AI and conversational AI tools. The session introduced the fundamentals of Natural Language Processing (NLP), followed by practical exercises in creating and configuring Dialogflow agents with intents, entities, and contexts to handle user queries effectively. Students also explored the use of AI models like Claude to generate contextually relevant responses and learned how to integrate automation tools into their projects. By the end of the workshop, participants had gained both conceptual clarity and hands-on experience, enabling them to design intelligent conversational flows, experiment with chatbot development, and enhance their mini-projects using Generative AI solutions.",
     "poster": null,
-    "report": null,
+    "report": "reports/2025/generative-ai-automation-tools-2025.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/Gen_AI_25-26.html",
-    "needsReview": []
+    "needsReview": [
+      "speakersText: navigation text removed"
+    ]
   },
   {
     "id": "prompt-engineering-2025",
@@ -243,8 +278,11 @@
     "end": null,
     "time": "11:15am to 1:15pm",
     "venue": "IT lab 6, A wing",
-    "speakers": [],
-    "speakersText": "Ms. Mrudula Sonawane and Mr. Sebastian Karia Description The Prompt Engineering Workshop introduced students to the art of crafting effective prompts for AI systems like ChatGPT. The session covered how large language models interpret input and highlighted the importance of structured, context-aware prompts in shaping AI responses. Participants explored techniques such as role-based prompting, iterative refinement, and chaining to improve clarity, creativity, and precision. The hands-on segment allowed students to create prompts for coding, design, and research tasks. In the final challenge, participants designed a website UI for a mental health awareness platform using a single AI prompt, showcasing creativity and critical thinking. Arsia Hullur (SE-COMPS) and Newton D’Souza (SE-COMPS) emerged as winners for their innovative and well-crafted AI-driven designs. View Report: Prompt Engineering Workshop Report 2025 CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "speakers": [
+      "Ms. Mrudula Sonawane",
+      "Mr. Sebastian Karia"
+    ],
+    "speakersText": "Ms. Mrudula Sonawane and Mr. Sebastian Karia Description The Prompt Engineering Workshop introduced students to the art of crafting effective prompts for AI systems like ChatGPT. The session covered how large language models interpret input and highlighted the importance of structured, context-aware prompts in shaping AI responses. Participants explored techniques such as role-based prompting, iterative refinement, and chaining to improve clarity, creativity, and precision. The hands-on segment allowed students to create prompts for coding, design, and research tasks. In the final challenge, participants designed a website UI for a mental health awareness platform using a single AI prompt, showcasing creativity and critical thinking. Arsia Hullur (SE-COMPS) and Newton D’Souza (SE-COMPS) emerged as winners for their innovative and well-crafted AI-driven designs.",
     "categories": [
       "Workshop"
     ],
@@ -252,14 +290,16 @@
     "summary": "The Prompt Engineering Workshop introduced students to the art of crafting effective prompts for AI systems like ChatGPT.",
     "description": "The Prompt Engineering Workshop introduced students to the art of crafting effective prompts for AI systems like ChatGPT. The session covered how large language models interpret input and highlighted the importance of structured, context-aware prompts in shaping AI responses. Participants explored techniques such as role-based prompting, iterative refinement, and chaining to improve clarity, creativity, and precision. The hands-on segment allowed students to create prompts for coding, design, and research tasks. In the final challenge, participants designed a website UI for a mental health awareness platform using a single AI prompt, showcasing creativity and critical thinking. Arsia Hullur (SE-COMPS) and Newton D’Souza (SE-COMPS) emerged as winners for their innovative and well-crafted AI-driven designs.",
     "poster": null,
-    "report": null,
+    "report": "reports/2025/prompt-engineering-2025.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/Prompt_Engineering_2025.html",
-    "needsReview": []
+    "needsReview": [
+      "speakersText: navigation text removed"
+    ]
   },
   {
     "id": "code-premier-league-2019",
@@ -285,7 +325,10 @@
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/codepremier.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text",
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "csi-flix-2022",
@@ -305,14 +348,16 @@
     "summary": "CSI held a film screening session to show a Netflix documentary \"Social Dilemma\".",
     "description": "CSI held a film screening session to show a Netflix documentary \"Social Dilemma\".",
     "poster": null,
-    "report": null,
+    "report": "reports/2022/csi-flix-2022.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/csi-flix.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text"
+    ]
   },
   {
     "id": "cyber-security-ethical-hacking-2019",
@@ -322,7 +367,9 @@
     "end": null,
     "time": "4pm",
     "venue": null,
-    "speakers": [],
+    "speakers": [
+      "Mr. Sachin Dedhia"
+    ],
     "speakersText": "Mr. Sachin Dedhia",
     "categories": [
       "Talks"
@@ -340,7 +387,9 @@
       "pageDate": "2018-07-10"
     },
     "legacy": "events_pages/cyber&hacking.html",
-    "needsReview": []
+    "needsReview": [
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "cyber-security-2018",
@@ -350,8 +399,10 @@
     "end": "2018-09-06",
     "time": "12pm",
     "venue": null,
-    "speakers": [],
-    "speakersText": "Mr. Ajay Sharma Description A talk on Cyber Security, one of the most popular and upcoming domains in the world of technology with Ajay Sharma, Tech Coach and Trainer on Android and Game Development, and Modern Web Technologies as the Speaker. The talk focused on topics like Cyber Security and Ethical Hacking and various aspects of the same. CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "speakers": [
+      "Mr. Ajay Sharma"
+    ],
+    "speakersText": "Mr. Ajay Sharma Description A talk on Cyber Security, one of the most popular and upcoming domains in the world of technology with Ajay Sharma, Tech Coach and Trainer on Android and Game Development, and Modern Web Technologies as the Speaker. The talk focused on topics like Cyber Security and Ethical Hacking and various aspects of the same. CSI DBIT",
     "categories": [
       "Workshop",
       "Talks"
@@ -367,7 +418,10 @@
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/cybersecurity.html",
-    "needsReview": []
+    "needsReview": [
+      "speakersText: navigation text removed",
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "dall-e-2-workshop-2023",
@@ -386,14 +440,16 @@
     "summary": "A workshop where we guided our participants in making their own AI driven image generator web application using DALL-E 2 API which was integrated in Node js.",
     "description": "A workshop where we guided our participants in making their own AI driven image generator web application using DALL-E 2 API which was integrated in Node js.",
     "poster": null,
-    "report": null,
+    "report": "reports/2023/dall-e-2-workshop-2023.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/dalle2_workshop.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text"
+    ]
   },
   {
     "id": "data-analytics-iot-2020",
@@ -403,7 +459,9 @@
     "end": null,
     "time": "11am",
     "venue": null,
-    "speakers": [],
+    "speakers": [
+      "Dr. Amiya Kumar Tripathy"
+    ],
     "speakersText": "Dr. Amiya Kumar Tripathy",
     "categories": [
       "Talks"
@@ -419,7 +477,9 @@
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/dataanalytics.html",
-    "needsReview": []
+    "needsReview": [
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "easycode-2019",
@@ -447,7 +507,10 @@
       "pageDate": "2019-09-09"
     },
     "legacy": "events_pages/easycode.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text",
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "engineers-day-2022",
@@ -466,7 +529,7 @@
     "summary": "A Event organized by CSI on the occasion of Engineer's day.",
     "description": "A Event organized by CSI on the occasion of Engineer's day.",
     "poster": null,
-    "report": null,
+    "report": "reports/2022/engineers-day-2022.pdf",
     "album": null,
     "fee": null,
     "social": null,
@@ -475,7 +538,9 @@
       "pageDate": "2020-09-15"
     },
     "legacy": "events_pages/eng-day.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text"
+    ]
   },
   {
     "id": "ethical-hacking-2018",
@@ -501,7 +566,10 @@
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/ethicalhacking.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text",
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "game-development-2018",
@@ -528,7 +596,10 @@
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/gamedev.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text",
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "generative-ai-2024",
@@ -538,7 +609,9 @@
     "end": "2024-02-28",
     "time": "Day 1: 12pm - 4pm Day 2: 10am - 3pm",
     "venue": null,
-    "speakers": [],
+    "speakers": [
+      "Mr. Rajesh Srivastava"
+    ],
     "speakersText": "Mr. Rajesh Srivastava",
     "categories": [
       "Workshop"
@@ -547,7 +620,7 @@
     "summary": "An interactive workshop exploring the fundamentals of generative AI with a focus on creating conversational agents like ChatGPT.",
     "description": "An interactive workshop exploring the fundamentals of generative AI with a focus on creating conversational agents like ChatGPT. The workshop was held in collaboration with Colosseum 2024, annual technical fest of DBIT.",
     "poster": null,
-    "report": null,
+    "report": "reports/2024/generative-ai-2024.pdf",
     "album": null,
     "fee": null,
     "social": null,
@@ -573,7 +646,7 @@
     "summary": "A two days hands on workshop for beginners to learn Git & GitHub.",
     "description": "A two days hands on workshop for beginners to learn Git & GitHub.",
     "poster": null,
-    "report": null,
+    "report": "reports/2022/git-github-2022.pdf",
     "album": null,
     "fee": null,
     "social": null,
@@ -582,7 +655,9 @@
       "pageDate": "2020-08-04"
     },
     "legacy": "events_pages/git.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text"
+    ]
   },
   {
     "id": "git-github-2023",
@@ -601,14 +676,16 @@
     "summary": "This was a three hour workshop where students were taught what is Git, GitHub and Open Source and their importance in IT industry.",
     "description": "This was a three hour workshop where students were taught what is Git, GitHub and Open Source and their importance in IT industry. All the basic commands necessary to work with Git and GitHub were covered in this workshop.",
     "poster": null,
-    "report": null,
+    "report": "reports/2023/git-github-2023.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/git23.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text"
+    ]
   },
   {
     "id": "git-github-2024",
@@ -627,14 +704,16 @@
     "summary": "Over the course of 3 hours, participants gained a deep understanding of Git, GitHub, and the open-source philosophy.",
     "description": "Over the course of 3 hours, participants gained a deep understanding of Git, GitHub, and the open-source philosophy. The workshop focused on practical skills, including version control, collaboration techniques, and contributing to open-source projects.",
     "poster": null,
-    "report": null,
+    "report": "reports/2024/git-github-2024.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/git24.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text"
+    ]
   },
   {
     "id": "git-github-2025",
@@ -644,8 +723,11 @@
     "end": null,
     "time": "11:15am to 1:15pm",
     "venue": "IT lab 6 and 4, A wing",
-    "speakers": [],
-    "speakersText": "Mr. Chetan Chaudhari and Mr. Vedant Ghuge Description Over the span of two hours, participants were guided through an engaging and informative workshop designed to provide a comprehensive understanding of Git, GitHub, and the underlying principles of the open-source philosophy. The session combined theoretical concepts with hands-on activities, ensuring that attendees not only learned the fundamentals but also developed practical, job-ready skills. Key areas of focus included mastering version control to efficiently track and manage changes in code, exploring effective collaboration techniques for working in teams, and gaining confidence in contributing to open-source projects. By the end of the workshop, participants were equipped with the knowledge and practical experience needed to confidently navigate Git and GitHub, collaborate on real-world projects, and actively participate in the global open-source community. View Report: Git and GitHub Workshop 2025 CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "speakers": [
+      "Mr. Chetan Chaudhari",
+      "Mr. Vedant Ghuge"
+    ],
+    "speakersText": "Mr. Chetan Chaudhari and Mr. Vedant Ghuge Description Over the span of two hours, participants were guided through an engaging and informative workshop designed to provide a comprehensive understanding of Git, GitHub, and the underlying principles of the open-source philosophy. The session combined theoretical concepts with hands-on activities, ensuring that attendees not only learned the fundamentals but also developed practical, job-ready skills. Key areas of focus included mastering version control to efficiently track and manage changes in code, exploring effective collaboration techniques for working in teams, and gaining confidence in contributing to open-source projects. By the end of the workshop, participants were equipped with the knowledge and practical experience needed to confidently navigate Git and GitHub, collaborate on real-world projects, and actively participate in the global open-source community.",
     "categories": [
       "Workshop"
     ],
@@ -653,14 +735,16 @@
     "summary": "Over the span of two hours, participants were guided through an engaging and informative workshop designed to provide a comprehensive understanding of Git, GitHub, and the underlying principles of the open-source philosophy.",
     "description": "Over the span of two hours, participants were guided through an engaging and informative workshop designed to provide a comprehensive understanding of Git, GitHub, and the underlying principles of the open-source philosophy. The session combined theoretical concepts with hands-on activities, ensuring that attendees not only learned the fundamentals but also developed practical, job-ready skills. Key areas of focus included mastering version control to efficiently track and manage changes in code, exploring effective collaboration techniques for working in teams, and gaining confidence in contributing to open-source projects. By the end of the workshop, participants were equipped with the knowledge and practical experience needed to confidently navigate Git and GitHub, collaborate on real-world projects, and actively participate in the global open-source community.",
     "poster": null,
-    "report": null,
+    "report": "reports/2025/git-github-2025.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/git25.html",
-    "needsReview": []
+    "needsReview": [
+      "speakersText: navigation text removed"
+    ]
   },
   {
     "id": "joomla-2020",
@@ -670,7 +754,9 @@
     "end": "2020-08-31",
     "time": "3-5pm & 9-11am",
     "venue": null,
-    "speakers": [],
+    "speakers": [
+      "Ms.Sarah Solkar"
+    ],
     "speakersText": "Ms.Sarah Solkar",
     "categories": [
       "Workshop"
@@ -686,7 +772,9 @@
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/joomla.html",
-    "needsReview": []
+    "needsReview": [
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "pc-assembly-linux-2019",
@@ -712,7 +800,10 @@
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/linuxworkshop.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text",
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "mathematics-for-ai-2020",
@@ -722,7 +813,9 @@
     "end": null,
     "time": "4pm",
     "venue": null,
-    "speakers": [],
+    "speakers": [
+      "Dr. Revathy Sudhararajan"
+    ],
     "speakersText": "Dr. Revathy Sudhararajan",
     "categories": [
       "Talks"
@@ -738,7 +831,9 @@
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/mathforAI.html",
-    "needsReview": []
+    "needsReview": [
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "mic-check-2022",
@@ -758,7 +853,7 @@
     "summary": "A fun and exciting orientation and ice breaker session organized CSI.",
     "description": "A fun and exciting orientation and ice breaker session organized CSI.",
     "poster": null,
-    "report": null,
+    "report": "reports/2022/mic-check-2022.pdf",
     "album": null,
     "fee": null,
     "social": null,
@@ -767,7 +862,9 @@
       "pageDate": "2022-07-22"
     },
     "legacy": "events_pages/mic-check.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text"
+    ]
   },
   {
     "id": "nextcloud-2024",
@@ -786,14 +883,16 @@
     "summary": "The session explored its powerful features for file sharing, communication, and productivity, along with its commitment to data privacy.",
     "description": "The session explored its powerful features for file sharing, communication, and productivity, along with its commitment to data privacy. Attendees gained valuable insights into integrating Nextcloud into their workflows and its potential to enhance team collaboration while respecting user privacy.",
     "poster": null,
-    "report": null,
+    "report": "reports/2024/nextcloud-2024.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/nextcloud.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text"
+    ]
   },
   {
     "id": "paging-for-csi-2023",
@@ -813,14 +912,16 @@
     "summary": "An event was organised for our FEs where we briefed them about CSI student chapter and the benefits of being a part of it along with some amazing fun activities.",
     "description": "An event was organised for our FEs where we briefed them about CSI student chapter and the benefits of being a part of it along with some amazing fun activities.",
     "poster": null,
-    "report": null,
+    "report": "reports/2023/paging-for-csi-2023.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/paging_for_csi.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text"
+    ]
   },
   {
     "id": "photoshop-workshop-battle-2019",
@@ -847,7 +948,10 @@
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/photoshop.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text",
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "spark-ar-2023",
@@ -857,7 +961,9 @@
     "end": "2023-03-14",
     "time": "3 - 5 pm",
     "venue": null,
-    "speakers": [],
+    "speakers": [
+      "Mr. Nilesh Singh"
+    ],
     "speakersText": "Mr. Nilesh Singh",
     "categories": [
       "Workshop"
@@ -866,7 +972,7 @@
     "summary": "A hands on workshop on building AR filters using the Spark AR platform and Photoshop.",
     "description": "A hands on workshop on building AR filters using the Spark AR platform and Photoshop. The workshop was held in collaboration with Colosseum 2023, annual technical fest of DBIT.",
     "poster": null,
-    "report": null,
+    "report": "reports/2023/spark-ar-2023.pdf",
     "album": null,
     "fee": null,
     "social": null,
@@ -883,8 +989,10 @@
     "end": null,
     "time": "11:15am to 1:15pm",
     "venue": "IT lab 6, A wing",
-    "speakers": [],
-    "speakersText": "Mr. Yashraj Patil Description Over the course of the workshop, participants were introduced to the fundamentals of connecting Java applications with MySQL databases using JDBC (Java Database Connectivity). The session was designed to combine clear explanations of concepts with hands-on coding exercises, ensuring that attendees could confidently apply what they learned in real-world scenarios. Participants explored how to establish and configure a connection between a Java program and a MySQL database, including the necessary setup, driver configuration, and connection management. Once the connection process was understood, the workshop guided them through performing essential CRUD (Create, Read, Update, Delete) operations directly from Java. They practiced writing SQL queries, executing them via JDBC, retrieving results, and updating database records through Java code. View Report: SQLxJDBC Workshop 2025 CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "speakers": [
+      "Mr. Yashraj Patil"
+    ],
+    "speakersText": "Mr. Yashraj Patil Description Over the course of the workshop, participants were introduced to the fundamentals of connecting Java applications with MySQL databases using JDBC (Java Database Connectivity). The session was designed to combine clear explanations of concepts with hands-on coding exercises, ensuring that attendees could confidently apply what they learned in real-world scenarios. Participants explored how to establish and configure a connection between a Java program and a MySQL database, including the necessary setup, driver configuration, and connection management. Once the connection process was understood, the workshop guided them through performing essential CRUD (Create, Read, Update, Delete) operations directly from Java. They practiced writing SQL queries, executing them via JDBC, retrieving results, and updating database records through Java code.",
     "categories": [
       "Workshop"
     ],
@@ -892,14 +1000,16 @@
     "summary": "Over the course of the workshop, participants were introduced to the fundamentals of connecting Java applications with MySQL databases using JDBC (Java Database Connectivity).",
     "description": "Over the course of the workshop, participants were introduced to the fundamentals of connecting Java applications with MySQL databases using JDBC (Java Database Connectivity). The session was designed to combine clear explanations of concepts with hands-on coding exercises, ensuring that attendees could confidently apply what they learned in real-world scenarios. Participants explored how to establish and configure a connection between a Java program and a MySQL database, including the necessary setup, driver configuration, and connection management. Once the connection process was understood, the workshop guided them through performing essential CRUD (Create, Read, Update, Delete) operations directly from Java. They practiced writing SQL queries, executing them via JDBC, retrieving results, and updating database records through Java code.",
     "poster": null,
-    "report": null,
+    "report": "reports/2025/sql-jdbc-2025.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/sqlxjdbc.html",
-    "needsReview": []
+    "needsReview": [
+      "speakersText: navigation text removed"
+    ]
   },
   {
     "id": "talk-jatin-malhotra-2018",
@@ -909,7 +1019,9 @@
     "end": null,
     "time": "12pm",
     "venue": null,
-    "speakers": [],
+    "speakers": [
+      "Mr. Jatin Malhotra"
+    ],
     "speakersText": "Mr. Jatin Malhotra",
     "categories": [
       "Talks"
@@ -927,7 +1039,9 @@
       "pageDate": "2018-09-09"
     },
     "legacy": "events_pages/talkbyjatin.html",
-    "needsReview": []
+    "needsReview": [
+      "report: no matching entry in reports.json"
+    ]
   },
   {
     "id": "web-design-hosting-2025",
@@ -937,8 +1051,11 @@
     "end": null,
     "time": "11:15am to 1:15pm",
     "venue": "IT lab 6, A wing",
-    "speakers": [],
-    "speakersText": "Mr. Narendra Dhukhande and Mr. Masud Shaikh Description Over the course of the workshop, participants were introduced to the fundamentals and practical aspects of web design and hosting, with a strong emphasis on building interactive and visually appealing webpages. The session was structured to balance theory with hands-on practice, enabling attendees to directly apply the concepts they learned. Participants explored HTML for structuring content, CSS for designing and styling elements, and JavaScript for adding interactivity and dynamic functionality. Through guided examples and live demonstrations, they learned how to create user-friendly layouts, implement engaging design features, and enhance the overall user experience. Additionally, the workshop covered essential hosting techniques, empowering attendees to publish their webpages online and make them accessible to a wider audience. View Report: Web Design and Hosting Workshop 2025 CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "speakers": [
+      "Mr. Narendra Dhukhande",
+      "Mr. Masud Shaikh"
+    ],
+    "speakersText": "Mr. Narendra Dhukhande and Mr. Masud Shaikh Description Over the course of the workshop, participants were introduced to the fundamentals and practical aspects of web design and hosting, with a strong emphasis on building interactive and visually appealing webpages. The session was structured to balance theory with hands-on practice, enabling attendees to directly apply the concepts they learned. Participants explored HTML for structuring content, CSS for designing and styling elements, and JavaScript for adding interactivity and dynamic functionality. Through guided examples and live demonstrations, they learned how to create user-friendly layouts, implement engaging design features, and enhance the overall user experience. Additionally, the workshop covered essential hosting techniques, empowering attendees to publish their webpages online and make them accessible to a wider audience.",
     "categories": [
       "Workshop"
     ],
@@ -946,14 +1063,16 @@
     "summary": "Over the course of the workshop, participants were introduced to the fundamentals and practical aspects of web design and hosting, with a strong emphasis on building interactive and visually appealing webpages.",
     "description": "Over the course of the workshop, participants were introduced to the fundamentals and practical aspects of web design and hosting, with a strong emphasis on building interactive and visually appealing webpages. The session was structured to balance theory with hands-on practice, enabling attendees to directly apply the concepts they learned. Participants explored HTML for structuring content, CSS for designing and styling elements, and JavaScript for adding interactivity and dynamic functionality. Through guided examples and live demonstrations, they learned how to create user-friendly layouts, implement engaging design features, and enhance the overall user experience. Additionally, the workshop covered essential hosting techniques, empowering attendees to publish their webpages online and make them accessible to a wider audience.",
     "poster": null,
-    "report": null,
+    "report": "reports/2025/web-design-hosting-2025.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/webdesignandhosting25.html",
-    "needsReview": []
+    "needsReview": [
+      "speakersText: navigation text removed"
+    ]
   },
   {
     "id": "web-development-series-2024",
@@ -972,13 +1091,15 @@
     "summary": "This hands-on workshop provided an in-depth look at building a website from the ground up using HTML, CSS, and JavaScript.",
     "description": "This hands-on workshop provided an in-depth look at building a website from the ground up using HTML, CSS, and JavaScript. Participants gained practical experience in structuring, designing, and adding interactivity to web pages, equipping them with the skills to create their own sites from scratch.",
     "poster": null,
-    "report": null,
+    "report": "reports/2024/web-development-series-2024.pdf",
     "album": null,
     "fee": null,
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/webdev.html",
-    "needsReview": []
+    "needsReview": [
+      "speakers: none found in legacy text"
+    ]
   }
 ]

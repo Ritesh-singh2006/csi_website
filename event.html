@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Event · CSI DBIT</title>
+  <meta name="description" content="Details of a CSI DBIT event.">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/event.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main" class="web">
+    <article class="pg ev-detail" id="ev-root" hidden>
+      <p class="slug" data-ink="c"><a href="events.html">Events</a> · <span id="ev-year"></span></p>
+      <h1 class="h2" id="ev-title"></h1>
+
+      <dl class="ev-facts" id="ev-facts"></dl>
+
+      <div class="ev-poster" id="ev-poster" hidden></div>
+
+      <div class="ev-body">
+        <h2 class="ev-h">About this event</h2>
+        <p class="ev-text" id="ev-desc"></p>
+      </div>
+
+      <div class="ev-actions">
+        <a class="ev-btn" id="ev-report" href="#" hidden>Read the report</a>
+        <p class="ev-none" id="ev-noreport" hidden>No report is on file for this event.</p>
+      </div>
+
+      <nav class="ev-pager" aria-label="Other events">
+        <a id="ev-newer" href="events.html" hidden></a>
+        <a id="ev-older" href="events.html" hidden></a>
+      </nav>
+    </article>
+
+    <section class="pg ev-missing" id="ev-missing" hidden>
+      <p class="slug" data-ink="m">Not found</p>
+      <h1 class="h2">That event is not on file.</h1>
+      <p class="hint"><a href="events.html">Browse all events</a></p>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="js/event-detail.js"></script>
+</body>
+</html>

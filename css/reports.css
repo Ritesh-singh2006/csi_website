@@ -1,0 +1,36 @@
+/* Reports page only. Uses tokens, base and layout. */
+.rp-count {
+  margin: 1.2rem 0 0; font: 500 .7rem var(--f-m); letter-spacing: .14em;
+  text-transform: uppercase; color: var(--k2);
+}
+.rp-group { margin: clamp(36px, 6vh, 64px) 0 0; }
+.rp-year {
+  display: flex; align-items: baseline; gap: 1rem; margin: 0 0 .6rem;
+  font: 900 clamp(2rem, 4vw, 3.2rem)/1 var(--f-d); letter-spacing: -.03em;
+  border-top: 3px solid var(--k); padding-top: .8rem;
+}
+.rp-year span {
+  font: 500 .68rem var(--f-m); letter-spacing: .14em; text-transform: uppercase; color: var(--k2);
+}
+.rp-list { list-style: none; margin: 0; padding: 0; }
+.rp-row {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 1.2rem; align-items: center;
+  padding: .9rem .6rem; border-bottom: 1px solid rgba(23,22,26,.35);
+}
+.rp-row:nth-child(odd) { background: rgba(0,174,239,.075); }
+.rp-title { margin: 0; font: 800 1.1rem/1.25 var(--f-d); letter-spacing: -.01em; }
+.rp-title a { color: inherit; text-decoration: none; }
+.rp-title a:hover { text-decoration: underline; }
+.rp-size {
+  font: 500 .66rem var(--f-m); letter-spacing: .12em; text-transform: uppercase; color: var(--k2); white-space: nowrap;
+}
+.rp-dl {
+  font: 700 .66rem/1 var(--f-d); letter-spacing: .16em; text-transform: uppercase; color: var(--cd);
+  border: 2px solid var(--cd); padding: .35rem .6rem .3rem; text-decoration: none; white-space: nowrap;
+}
+.rp-dl:hover { background: var(--cd); color: var(--stock); }
+
+@media (max-width: 700px) {
+  .rp-row { grid-template-columns: 1fr; gap: .4rem; }
+  .rp-dl { justify-self: start; }
+}

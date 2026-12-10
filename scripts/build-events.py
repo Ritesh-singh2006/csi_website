@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
-Phase 1 final step. Builds data/events.json from data/events.draft.json
-using the decisions in EVENTS below. Run from the repo root:
-  python3 scripts/build-events.py
+Builds data/events.json from data/events.draft.json.
+Cleans navigation text and mojibake, fills speakers, links reports from
+data/reports.json, and records every change in needsReview.
+Run from the repo root:  python3 scripts/build-events.py
 """
 import json
 import pathlib
@@ -10,6 +11,7 @@ import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DRAFT = ROOT / "data" / "events.draft.json"
+REPORTS = ROOT / "data" / "reports.json"
 OUT = ROOT / "data" / "events.json"
 
 # (page file, id, title, start, end, categories, year, alternate page date or None)
@@ -58,6 +60,51 @@ EXCLUDED = {
     "goc.html": "flagship (Game of Codes), goes to flagships.json",
 }
 
+# Text that starts the navigation/footer block in the legacy pages.
+NAV_MARKERS = [
+    "View Report:", "View Report", "Other Organizations", "Useful Links",
+    "Flagship Events", "More Links", "© Copyright", "Made with",
+]
+
+# Mojibake check: UTF-8 bytes that were decoded as Latin-1 or cp1252.
+MOJI = re.compile(r"Ã.|Â.|à¤|à¥|â€")
+
+
+def fix_mojibake(text):
+    """Re-decode text that was stored as UTF-8 bytes read as Latin-1."""
+    if not text or not MOJI.search(text):
+        return text, False
+    for enc in ("cp1252", "latin-1"):
+        try:
+            fixed = text.encode(enc).decode("utf-8")
+            return fixed, fixed != text
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            continue
+    return text, False
+
+
+def strip_nav(text):
+    """Cut the text at the first navigation marker, if one is present."""
+    if not text:
+        return text, False
+    cut = len(text)
+    for marker in NAV_MARKERS:
+        i = text.find(marker)
+        if i != -1:
+            cut = min(cut, i)
+    cleaned = text[:cut].rstrip(" \t\r\n-|·")
+    return cleaned, cleaned != text
+
+
+def clean(text, notes, label):
+    text, moji = fix_mojibake(text)
+    if moji:
+        notes.append(f"{label}: mojibake repaired")
+    text, nav = strip_nav(text)
+    if nav:
+        notes.append(f"{label}: navigation text removed")
+    return text
+
 
 def first_sentence(text):
     if not text:
@@ -65,8 +112,36 @@ def first_sentence(text):
     return re.split(r"(?<=[.!?])\s", text.strip(), maxsplit=1)[0][:240]
 
 
+# Speakers come from the words between a title and the word "Description"
+# in speakersText, e.g. "Mr. Rutvij Kimmatkar and Mr. Dhanesh Mhase Description ..."
+SPEAKER_RE = re.compile(r"^(.*?)\s+(?:Description|Venue|Date)\b", re.S)
+
+
+def speakers_from(speakers_text):
+    if not speakers_text:
+        return []
+    m = SPEAKER_RE.match(speakers_text)
+    head = (m.group(1) if m else speakers_text).strip()
+    if not head or len(head) > 160:
+        return []
+    parts = re.split(r"\s+and\s+|,\s*", head)
+    return [p.strip() for p in parts if p.strip()]
+
+
+def load_reports():
+    """Map event id -> report file path, from data/reports.json eventId."""
+    if not REPORTS.exists():
+        return {}
+    out = {}
+    for r in json.loads(REPORTS.read_text(encoding="utf-8")):
+        if r.get("eventId") and r.get("file"):
+            out.setdefault(r["eventId"], r["file"])
+    return out
+
+
 def main():
     draft = {r["legacy"].split("/", 1)[1]: r for r in json.loads(DRAFT.read_text(encoding="utf-8"))}
+    reports = load_reports()
     problems, records, seen_ids = [], [], set()
 
     for file, id_, title, start, end, cats, year, alt in EVENTS:
@@ -77,6 +152,18 @@ def main():
         if id_ in seen_ids:
             problems.append(f"duplicate id: {id_}")
         seen_ids.add(id_)
+
+        notes = []
+        description = clean(d["description"], notes, "description")
+        speakers_text = clean(d["speakersText"], notes, "speakersText")
+        speakers = speakers_from(speakers_text)
+        if not speakers:
+            notes.append("speakers: none found in legacy text")
+
+        report = reports.get(id_)
+        if report is None:
+            notes.append("report: no matching entry in reports.json")
+
         records.append({
             "id": id_,
             "title": title,
@@ -85,21 +172,21 @@ def main():
             "end": end,
             "time": d["time"],
             "venue": d["venue"],
-            "speakers": [],
-            "speakersText": d["speakersText"],
+            "speakers": speakers,
+            "speakersText": speakers_text,
             "categories": cats,
             "year": year,
-            "summary": first_sentence(d["description"]),
-            "description": d["description"],
+            "summary": first_sentence(description),
+            "description": description,
             "poster": None,
-            "report": None,
+            "report": report,
             "album": None,
             "fee": d["fee"],
             "social": None,
             "dateStatus": "listing" if alt is None and start else "page",
             "legacyAlternates": {"pageDate": alt} if alt else {},
             "legacy": f"events_pages/{file}",
-            "needsReview": [],
+            "needsReview": notes,
         })
 
     used = {e[0] for e in EVENTS} | set(EXCLUDED)
@@ -109,6 +196,8 @@ def main():
 
     OUT.write_text(json.dumps(records, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Wrote {len(records)} events to {OUT.relative_to(ROOT)}")
+    flagged = [r for r in records if r["needsReview"]]
+    print(f"  {len(flagged)} records have notes in needsReview")
     for p in problems:
         print("  !!", p)
     if not problems:
