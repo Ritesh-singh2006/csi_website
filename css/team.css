@@ -1,0 +1,38 @@
+/* Team page only. Uses tokens, base and layout. */
+.tm-tabs {
+  display: flex; flex-wrap: wrap; gap: .4rem; margin: clamp(24px, 4vh, 40px) 0 0;
+}
+.tm-tab {
+  padding: .55rem .8rem .5rem; cursor: pointer; background: var(--stock2); color: var(--k);
+  border: 2px solid var(--k); border-radius: 2px;
+  font: 700 .7rem/1 var(--f-m); letter-spacing: .12em; text-transform: uppercase;
+}
+.tm-tab[aria-selected="true"] { background: var(--k); color: var(--stock); }
+.tm-tab:focus-visible { outline: 3px solid var(--c); outline-offset: 3px; }
+
+.tm-sub {
+  margin: clamp(32px, 5vh, 56px) 0 1rem; padding-top: .8rem; border-top: 3px solid var(--k);
+  font: 500 .68rem/1 var(--f-m); letter-spacing: .2em; text-transform: uppercase; color: var(--k2);
+}
+.tm-note {
+  margin: clamp(32px, 5vh, 56px) 0 0; font: 400 1.2rem/1.4 var(--f-t); color: var(--k2);
+}
+.tm-grid {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 1.4rem 1.2rem;
+}
+.tm-card { margin: 0; }
+.tm-photo {
+  width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block;
+  background: var(--stock2); border: 1px solid rgba(23,22,26,.35);
+}
+.tm-ph {
+  display: grid; place-items: center; width: 100%; aspect-ratio: 4 / 5;
+  background: repeating-linear-gradient(135deg, var(--stock2) 0 10px, var(--stock) 10px 20px);
+  border: 1px dashed rgba(23,22,26,.5);
+  font: 500 .6rem var(--f-m); letter-spacing: .14em; text-transform: uppercase; color: var(--k3);
+}
+.tm-name { margin: .6rem 0 0; font: 800 1.05rem/1.2 var(--f-d); letter-spacing: -.01em; }
+.tm-role { margin: .2rem 0 0; font: 500 .66rem/1.4 var(--f-m); letter-spacing: .1em; text-transform: uppercase; color: var(--k2); }
+.tm-links { display: flex; gap: .8rem; margin: .4rem 0 0; font: 500 .62rem var(--f-m); letter-spacing: .12em; text-transform: uppercase; }
+.tm-links a { color: var(--cd); }

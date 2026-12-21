@@ -1,0 +1,21 @@
+/* About page only. Uses tokens, base and layout. */
+.ab-pillars {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem;
+  margin: clamp(32px, 5vh, 56px) 0 0; border-top: 3px solid var(--k); padding-top: 1.4rem;
+}
+.ab-pillar { border-left: 6px solid var(--k); padding-left: 1rem; }
+.ab-pillar[data-ink="m"] { border-color: var(--m); }
+.ab-pillar[data-ink="y"] { border-color: var(--y); }
+.ab-pillar[data-ink="c"] { border-color: var(--c); }
+.ab-pillar h2 { margin: 0 0 .5rem; font: 900 1.6rem/1 var(--f-d); letter-spacing: -.02em; }
+.ab-pillar p { margin: 0; font: 400 1.05rem/1.5 var(--f-t); color: var(--k2); }
+
+.ab-h {
+  margin: clamp(28px, 4vh, 44px) 0 .6rem; font: 800 1.4rem/1.2 var(--f-d); letter-spacing: -.01em;
+}
+.ab-text { margin: 0 0 .8rem; max-width: 42rem; font: 400 1.12rem/1.6 var(--f-t); color: var(--k); }
+.ab-text a { color: var(--cd); }
+
+@media (max-width: 800px) {
+  .ab-pillars { grid-template-columns: 1fr; }
+}

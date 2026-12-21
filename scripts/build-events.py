@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """
 Builds data/events.json from data/events.draft.json.
-Cleans navigation text and mojibake, fills speakers, links reports from
-data/reports.json, and records every change in needsReview.
-Run from the repo root:  python3 scripts/build-events.py
+- Repairs mojibake and removes navigation/footer text
+- Cleans venue and time, which also carry legacy labels
+- Fills speakers and stores clean speaker text
+- Links reports from data/reports.json (by eventId)
+- Records every change, and every leftover label, in needsReview
+Run from the repo root:  python scripts/build-events.py
 """
 import json
 import pathlib
@@ -60,18 +63,32 @@ EXCLUDED = {
     "goc.html": "flagship (Game of Codes), goes to flagships.json",
 }
 
-# Text that starts the navigation/footer block in the legacy pages.
+# Values supplied from the owner's report details (legacy pages left these blank or wrong).
+VENUE_OVERRIDE = {
+    "generative-ai-2024": "IT lab 5 and 6, A wing",
+    "canva-2025": "IT lab 6, A wing",
+}
+TIME_OVERRIDE = {
+    "photoshop-workshop-battle-2019": "11:30am",
+}
+
+# Navigation and footer text that starts after the real content.
 NAV_MARKERS = [
-    "View Report:", "View Report", "Other Organizations", "Useful Links",
-    "Flagship Events", "More Links", "© Copyright", "Made with",
+    "View Report", "Other Organizations", "Useful Links", "Flagship Events",
+    "More Links", "Leader Board", "© Copyright", "Made with",
 ]
 
-# Mojibake check: UTF-8 bytes that were decoded as Latin-1 or cp1252.
+# Field labels that leak into venue, time and speakers text.
+FIELD_RE = re.compile(r"\s(?:Description|Speakers?|Venue|Date|Time)\s")
+
+# Mojibake: UTF-8 bytes that were read as Latin-1 or cp1252.
 MOJI = re.compile(r"Ã.|Â.|à¤|à¥|â€")
+
+# Any of these still present after cleaning means a label was missed.
+LEFTOVER = re.compile(r"View Report|Other Organizations|Useful Links|Description|Made with|Copyright|à¤|à¥|Ã.")
 
 
 def fix_mojibake(text):
-    """Re-decode text that was stored as UTF-8 bytes read as Latin-1."""
     if not text or not MOJI.search(text):
         return text, False
     for enc in ("cp1252", "latin-1"):
@@ -83,27 +100,30 @@ def fix_mojibake(text):
     return text, False
 
 
-def strip_nav(text):
-    """Cut the text at the first navigation marker, if one is present."""
+def cut_at(text, field_labels=False):
+    """Return text up to the first navigation marker (and field label, if asked)."""
     if not text:
-        return text, False
+        return text
     cut = len(text)
-    for marker in NAV_MARKERS:
-        i = text.find(marker)
+    for m in NAV_MARKERS:
+        i = text.find(m)
         if i != -1:
             cut = min(cut, i)
-    cleaned = text[:cut].rstrip(" \t\r\n-|·")
-    return cleaned, cleaned != text
+    if field_labels:
+        m = FIELD_RE.search(text)
+        if m:
+            cut = min(cut, m.start())
+    return text[:cut].rstrip(" \t\r\n-|·:,")
 
 
-def clean(text, notes, label):
+def clean(text, notes, label, field_labels=False):
     text, moji = fix_mojibake(text)
     if moji:
         notes.append(f"{label}: mojibake repaired")
-    text, nav = strip_nav(text)
-    if nav:
-        notes.append(f"{label}: navigation text removed")
-    return text
+    cleaned = cut_at(text, field_labels)
+    if cleaned != text:
+        notes.append(f"{label}: navigation or label text removed")
+    return cleaned
 
 
 def first_sentence(text):
@@ -112,20 +132,20 @@ def first_sentence(text):
     return re.split(r"(?<=[.!?])\s", text.strip(), maxsplit=1)[0][:240]
 
 
-# Speakers come from the words between a title and the word "Description"
-# in speakersText, e.g. "Mr. Rutvij Kimmatkar and Mr. Dhanesh Mhase Description ..."
-SPEAKER_RE = re.compile(r"^(.*?)\s+(?:Description|Venue|Date)\b", re.S)
+# Speakers are the words between the title and the next field label in speakersText.
+SPEAKER_RE = re.compile(r"^(.*?)\s+(?:Description|Venue|Date|Time)\b", re.S)
 
 
 def speakers_from(speakers_text):
+    """Return (list of names, clean speaker text)."""
     if not speakers_text:
-        return []
+        return [], ""
     m = SPEAKER_RE.match(speakers_text)
     head = (m.group(1) if m else speakers_text).strip()
     if not head or len(head) > 160:
-        return []
+        return [], ""
     parts = re.split(r"\s+and\s+|,\s*", head)
-    return [p.strip() for p in parts if p.strip()]
+    return [p.strip() for p in parts if p.strip()], head
 
 
 def load_reports():
@@ -155,10 +175,29 @@ def main():
 
         notes = []
         description = clean(d["description"], notes, "description")
-        speakers_text = clean(d["speakersText"], notes, "speakersText")
-        speakers = speakers_from(speakers_text)
+        if description.startswith("Description "):
+            description = description[len("Description "):].lstrip()
+            notes.append("description: leading label removed")
+
+        venue = clean(d["venue"], notes, "venue", field_labels=True)
+        if id_ in VENUE_OVERRIDE:
+            venue = VENUE_OVERRIDE[id_]
+            notes.append("venue: set from owner's report details")
+        
+        time = clean(d["time"], notes, "time", field_labels=True)
+        if id_ in TIME_OVERRIDE:
+            time = TIME_OVERRIDE[id_]
+            notes.append("time: corrected to am (owner confirmed)")
+        
+        speakers_raw = clean(d["speakersText"], notes, "speakersText")
+        speakers, speakers_text = speakers_from(speakers_raw)
         if not speakers:
             notes.append("speakers: none found in legacy text")
+
+        # Anything left over means a label was missed. Flag it for review.
+        for label, value in (("description", description), ("venue", venue), ("time", time)):
+            if value and LEFTOVER.search(value):
+                notes.append(f"{label}: possible leftover label, check")
 
         report = reports.get(id_)
         if report is None:
@@ -170,10 +209,10 @@ def main():
             "dateText": d["dateText"],
             "start": start,
             "end": end,
-            "time": d["time"],
-            "venue": d["venue"],
+            "time": time or None,
+            "venue": venue or None,
             "speakers": speakers,
-            "speakersText": speakers_text,
+            "speakersText": speakers_text or None,
             "categories": cats,
             "year": year,
             "summary": first_sentence(description),
@@ -197,7 +236,9 @@ def main():
     OUT.write_text(json.dumps(records, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Wrote {len(records)} events to {OUT.relative_to(ROOT)}")
     flagged = [r for r in records if r["needsReview"]]
+    leftovers = [r["id"] for r in records if any("leftover" in n for n in r["needsReview"])]
     print(f"  {len(flagged)} records have notes in needsReview")
+    print(f"  {len(leftovers)} records with possible leftover labels: {leftovers or 'none'}")
     for p in problems:
         print("  !!", p)
     if not problems:

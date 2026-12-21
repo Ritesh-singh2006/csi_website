@@ -84,15 +84,6 @@
         "needsReview": []
       },
       {
-        "name": "Kaustubh Gund",
-        "role": "Sponsor Head",
-        "photo": "assets/img/team/2026/Kaustubh Gund.webp",
-        "placeholder": false,
-        "linkedin": null,
-        "github": null,
-        "needsReview": []
-      },
-      {
         "name": "Yash Manore",
         "role": "Media Head",
         "photo": "assets/img/team/2026/Yash Manore.webp",
@@ -112,7 +103,7 @@
       },
       {
         "name": "Harsh Singh",
-        "role": "Treasurer",
+        "role": "Addl. Vice-Chairperson and Treasurer",
         "photo": "assets/img/team/2026/Harsh Singh.webp",
         "placeholder": false,
         "linkedin": null,
@@ -120,7 +111,80 @@
         "needsReview": []
       }
     ],
-    "junior": []
+    "junior": [
+      {
+        "name": "Arush Kshatriya",
+        "role": "Asst. Technical Head",
+        "class": "SE IT",
+        "photo": null,
+        "linkedin": null,
+        "github": null
+      },
+      {
+        "name": "Sanskar Hande",
+        "role": "Asst. Web Development Head",
+        "class": "SE IT",
+        "photo": null,
+        "linkedin": null,
+        "github": null
+      },
+      {
+        "name": "Sreeyans Kurup",
+        "role": "Asst. Editorial Head",
+        "class": "SE IT",
+        "photo": null,
+        "linkedin": null,
+        "github": null
+      },
+      {
+        "name": "Saad Ansari",
+        "role": "Asst. Event Head",
+        "class": "SE COMPS",
+        "photo": null,
+        "linkedin": null,
+        "github": null
+      },
+      {
+        "name": "Aaron Anthony",
+        "role": "Asst. PR Head",
+        "class": "SE COMPS",
+        "photo": null,
+        "linkedin": null,
+        "github": null
+      },
+      {
+        "name": "Vedika Kandalkar",
+        "role": "Asst. Creative Head",
+        "class": "SE IT",
+        "photo": null,
+        "linkedin": null,
+        "github": null
+      },
+      {
+        "name": "Vedant Goyal",
+        "role": "Asst. Media Head",
+        "class": "SE COMPS",
+        "photo": null,
+        "linkedin": null,
+        "github": null
+      },
+      {
+        "name": "Kevin Naiju",
+        "role": "Sponsor Head",
+        "class": "SE IT",
+        "photo": null,
+        "linkedin": null,
+        "github": null
+      },
+      {
+        "name": "Varghese Shaji",
+        "role": "Sponsor Head",
+        "class": "SE COMPS",
+        "photo": null,
+        "linkedin": null,
+        "github": null
+      }
+    ]
   },
   "2025-26": {
     "label": "2025-26",

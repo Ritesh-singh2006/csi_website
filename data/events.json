@@ -11,7 +11,7 @@
       "Mr. Rutvij Kimmatkar",
       "Mr. Dhanesh Mhase"
     ],
-    "speakersText": "Mr. Rutvij Kimmatkar and Mr. Dhanesh Mhase Description The Version Control Systems Workshop was organized by the Computer Society of India (CSI-DBIT Student Chapter), Department of Information Technology, on 14 August 2026 from 3:00 PM to 5:00 PM at IT Lab 05 and IT Lab 06, DBIT. The session was conducted by Mr. Rutvij Kimmatkar and Mr. Dhanesh Mhase, Core Committee Members of CSI-DBIT, and guided by Prof. Udaychandra Nayak, CSI-DBIT Student Branch Counselor. The workshop focused on Git and GitHub, covering repository creation and management, initializing repositories, staging and committing changes, viewing project history, branching, pushing and pulling changes, GitHub collaboration, and managing pull requests. Participants also engaged in a hands-on Git Challenge involving repository setup, branching, committing, pushing, and collaborative pull request management to gain practical experience with real-world version control workflows.",
+    "speakersText": "Mr. Rutvij Kimmatkar and Mr. Dhanesh Mhase",
     "categories": [
       "Workshop"
     ],
@@ -27,7 +27,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/Version Control System.html",
     "needsReview": [
-      "speakersText: navigation text removed"
+      "speakersText: navigation or label text removed"
     ]
   },
   {
@@ -37,7 +37,7 @@
     "start": "2025-03-04",
     "end": null,
     "time": "3pm",
-    "venue": "IT lab 6 and 7, A wing Description A two days hands on workshop for beginners to learn AI and Blockchain. View Report pdf CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "venue": "IT lab 6 and 7, A wing",
     "speakers": [],
     "speakersText": null,
     "categories": [
@@ -57,6 +57,7 @@
     },
     "legacy": "events_pages/AI_Blockchain_2025.html",
     "needsReview": [
+      "venue: navigation or label text removed",
       "speakers: none found in legacy text",
       "report: no matching entry in reports.json"
     ]
@@ -72,7 +73,7 @@
     "speakers": [
       "Mr. Rajesh Srivastava"
     ],
-    "speakersText": "Mr. Rajesh Srivastava Description The Agentic AI Workshop, organized by CSI-DBIT on 5th and 6th March 2026, aimed to introduce students to the concepts of autonomous AI agents and modern AI workflows. Conducted by Mr. Rajesh Srivastava, Senior Architect at NTT Data, under the guidance of Prof. Udaychandra Nayak, the session provided insights into Agentic AI, multi-agent systems, and industry-relevant frameworks such as CrewAI and LangGraph. Through interactive demonstrations and hands-on learning, participants explored how AI agents collaborate, make decisions, and automate complex tasks using techniques like Retrieval Augmented Generation (RAG). The workshop enhanced students’ understanding of real-world AI applications, workflow orchestration, and modern AI development practices, preparing them for emerging trends in intelligent automation.",
+    "speakersText": "Mr. Rajesh Srivastava",
     "categories": [
       "Workshop"
     ],
@@ -88,7 +89,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/AgenticAI26.html",
     "needsReview": [
-      "speakersText: navigation text removed"
+      "speakersText: navigation or label text removed"
     ]
   },
   {
@@ -103,7 +104,7 @@
       "Mr. Chetan Chaudhari",
       "Mr. Aarya Khatate"
     ],
-    "speakersText": "Mr. Chetan Chaudhari and Mr. Aarya Khatate Description The Bootstrap & Tailwind Workshop, organized by CSI-DBIT on October 15, 2025, focused on strengthening students’ understanding of responsive web design and modern front-end frameworks. Conducted by Aarya Khatate and Chetan Chaudhari under the guidance of Prof. Udaychandra Nayak, the session introduced participants to Bootstrap’s component-based structure and Tailwind CSS’s utility-first approach for building scalable, responsive interfaces. Through interactive demonstrations and hands-on exercises, students designed responsive layouts, implemented Bootstrap components like navbars and cards, and styled elements directly using Tailwind’s utility classes. The workshop helped participants compare both frameworks, understand real-world design workflows, and confidently apply these tools in their future projects.",
+    "speakersText": "Mr. Chetan Chaudhari and Mr. Aarya Khatate",
     "categories": [
       "Workshop"
     ],
@@ -119,7 +120,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/Bootstrap and Tailwind 2025.html",
     "needsReview": [
-      "speakersText: navigation text removed"
+      "speakersText: navigation or label text removed"
     ]
   },
   {
@@ -129,7 +130,7 @@
     "start": "2025-09-17",
     "end": null,
     "time": "11:15am to 1:15pm",
-    "venue": "IT lab 6, A wing Description During the event, each team spun a digital or physical wheel to receive a surprise challenge, with every round lasting 10–15 minutes and demanding quick thinking, teamwork, and creativity. Participants took on activities like building Jenga towers under pressure, crafting sturdy paper bridges with minimal materials, and playing Tech Sketch relays using tech-themed prompts. They also engaged in Innovation Pitch Madness, where teams combined random objects with technology concepts to propose quirky inventions. The Mystery Spin segment added excitement with surprise tasks such as logo guessing, lip-sync relays, and cup-toss games. Other rounds included decoding tech terms through emojis and imagining futuristic solutions in the “Code the Future” sketch challenge. The atmosphere remained lively and collaborative, sparking laughter, enthusiasm, and inventive problem-solving throughout. The top three teams were Gold Diggers (₹2000), Play Crew (₹1000), and Sherlock Homie (₹500), making the event a memorable highlight of TechQuest. View Report: Brainwave Roulette Report 2025 CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "venue": "IT lab 6, A wing",
     "speakers": [],
     "speakersText": null,
     "categories": [
@@ -147,6 +148,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/Brainwave Roulette.html",
     "needsReview": [
+      "venue: navigation or label text removed",
       "speakers: none found in legacy text"
     ]
   },
@@ -157,11 +159,11 @@
     "start": "2025-10-01",
     "end": null,
     "time": "11:15am to 1:15pm",
-    "venue": null,
+    "venue": "IT lab 6, A wing",
     "speakers": [
       "Ms. Riean R Esteves"
     ],
-    "speakersText": "Ms. Riean R Esteves Description The session saw enthusiastic involvement from students keen to explore graphic design. Participants were introduced to core design principles and guided through Canva’s features, combining theory with practical application. The hands-on format enabled students to create designs in real time, helping them gain confidence in using the platform for future academic or creative projects. To reinforce learning, a poster design challenge was conducted, where participants were tasked with creating visually impactful posters using Canva. This activity encouraged creativity, skill application, and healthy competition. The top performers were Shraddha Hebbar (SE-IT) and Raissa D’Souza (SE-COMPS), who were awarded a one-year internship at DBIT as recognition of their outstanding work.",
+    "speakersText": "Ms. Riean R Esteves",
     "categories": [
       "Workshop"
     ],
@@ -177,7 +179,8 @@
     "legacyAlternates": {},
     "legacy": "events_pages/Canva_25-26.html",
     "needsReview": [
-      "speakersText: navigation text removed"
+      "venue: set from owner's report details",
+      "speakersText: navigation or label text removed"
     ]
   },
   {
@@ -251,7 +254,7 @@
     "speakers": [
       "Prof. Sunantha Guruswamy"
     ],
-    "speakersText": "Prof. Sunantha Guruswamy Description Over the span of two hours, participants engaged in an insightful workshop designed to build their understanding of Generative AI and conversational AI tools. The session introduced the fundamentals of Natural Language Processing (NLP), followed by practical exercises in creating and configuring Dialogflow agents with intents, entities, and contexts to handle user queries effectively. Students also explored the use of AI models like Claude to generate contextually relevant responses and learned how to integrate automation tools into their projects. By the end of the workshop, participants had gained both conceptual clarity and hands-on experience, enabling them to design intelligent conversational flows, experiment with chatbot development, and enhance their mini-projects using Generative AI solutions.",
+    "speakersText": "Prof. Sunantha Guruswamy",
     "categories": [
       "Workshop"
     ],
@@ -267,7 +270,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/Gen_AI_25-26.html",
     "needsReview": [
-      "speakersText: navigation text removed"
+      "speakersText: navigation or label text removed"
     ]
   },
   {
@@ -282,7 +285,7 @@
       "Ms. Mrudula Sonawane",
       "Mr. Sebastian Karia"
     ],
-    "speakersText": "Ms. Mrudula Sonawane and Mr. Sebastian Karia Description The Prompt Engineering Workshop introduced students to the art of crafting effective prompts for AI systems like ChatGPT. The session covered how large language models interpret input and highlighted the importance of structured, context-aware prompts in shaping AI responses. Participants explored techniques such as role-based prompting, iterative refinement, and chaining to improve clarity, creativity, and precision. The hands-on segment allowed students to create prompts for coding, design, and research tasks. In the final challenge, participants designed a website UI for a mental health awareness platform using a single AI prompt, showcasing creativity and critical thinking. Arsia Hullur (SE-COMPS) and Newton D’Souza (SE-COMPS) emerged as winners for their innovative and well-crafted AI-driven designs.",
+    "speakersText": "Ms. Mrudula Sonawane and Mr. Sebastian Karia",
     "categories": [
       "Workshop"
     ],
@@ -298,7 +301,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/Prompt_Engineering_2025.html",
     "needsReview": [
-      "speakersText: navigation text removed"
+      "speakersText: navigation or label text removed"
     ]
   },
   {
@@ -307,7 +310,7 @@
     "dateText": "9th September 2019",
     "start": "2019-09-09",
     "end": null,
-    "time": "12pm Description A competitive coding platform with an auction based environment where students can participate as a manager/coder. The manager can bid for coders and form a team of three who will code for their team. This competition is conducted to build students logical skills, team working abilities and focuses on their decision-making skills. CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "time": "12pm",
     "venue": null,
     "speakers": [],
     "speakersText": null,
@@ -326,6 +329,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/codepremier.html",
     "needsReview": [
+      "time: navigation or label text removed",
       "speakers: none found in legacy text",
       "report: no matching entry in reports.json"
     ]
@@ -337,7 +341,7 @@
     "start": "2022-08-30",
     "end": null,
     "time": "11:30am",
-    "venue": "Seminar Hall Description CSI held a film screening session to show a Netflix documentary \"Social Dilemma\". View Report pdf CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "venue": "Seminar Hall",
     "speakers": [],
     "speakersText": null,
     "categories": [
@@ -356,6 +360,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/csi-flix.html",
     "needsReview": [
+      "venue: navigation or label text removed",
       "speakers: none found in legacy text"
     ]
   },
@@ -402,7 +407,7 @@
     "speakers": [
       "Mr. Ajay Sharma"
     ],
-    "speakersText": "Mr. Ajay Sharma Description A talk on Cyber Security, one of the most popular and upcoming domains in the world of technology with Ajay Sharma, Tech Coach and Trainer on Android and Game Development, and Modern Web Technologies as the Speaker. The talk focused on topics like Cyber Security and Ethical Hacking and various aspects of the same. CSI DBIT",
+    "speakersText": "Mr. Ajay Sharma",
     "categories": [
       "Workshop",
       "Talks"
@@ -419,7 +424,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/cybersecurity.html",
     "needsReview": [
-      "speakersText: navigation text removed",
+      "speakersText: navigation or label text removed",
       "report: no matching entry in reports.json"
     ]
   },
@@ -430,7 +435,7 @@
     "start": "2023-02-23",
     "end": null,
     "time": "2pm",
-    "venue": "IT lab 6, A wing Description A workshop where we guided our participants in making their own AI driven image generator web application using DALL-E 2 API which was integrated in Node js. View Report pdf CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "venue": "IT lab 6, A wing",
     "speakers": [],
     "speakersText": null,
     "categories": [
@@ -448,6 +453,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/dalle2_workshop.html",
     "needsReview": [
+      "venue: navigation or label text removed",
       "speakers: none found in legacy text"
     ]
   },
@@ -487,7 +493,7 @@
     "dateText": "9th September 2019",
     "start": "2019-09-11",
     "end": null,
-    "time": "12pm Description A coding competition organized before GOC as an initiative to help the second year students of DBIT with the platform and to test their skills and the programming language they excel in. CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "time": "12pm",
     "venue": null,
     "speakers": [],
     "speakersText": null,
@@ -508,6 +514,7 @@
     },
     "legacy": "events_pages/easycode.html",
     "needsReview": [
+      "time: navigation or label text removed",
       "speakers: none found in legacy text",
       "report: no matching entry in reports.json"
     ]
@@ -519,7 +526,7 @@
     "start": "2022-09-15",
     "end": null,
     "time": "10:30am",
-    "venue": "Seminar Hall Description A Event organized by CSI on the occasion of Engineer's day. View Report pdf CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "venue": "Seminar Hall",
     "speakers": [],
     "speakersText": null,
     "categories": [
@@ -539,6 +546,7 @@
     },
     "legacy": "events_pages/eng-day.html",
     "needsReview": [
+      "venue: navigation or label text removed",
       "speakers: none found in legacy text"
     ]
   },
@@ -549,7 +557,7 @@
     "start": "2018-09-10",
     "end": null,
     "time": "4:30pm",
-    "venue": "IT CR 3, A wing Description An introductory meetup to learn how to get started in ethical hacking, as well as a basic overview of the cybersecurity domain in today's technological world and awareness of various attacks. The meetup also had a discussion of the basic skills required and how one can explore for career opportunities in this field. CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "venue": "IT CR 3, A wing",
     "speakers": [],
     "speakersText": null,
     "categories": [
@@ -567,6 +575,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/ethicalhacking.html",
     "needsReview": [
+      "venue: navigation or label text removed",
       "speakers: none found in legacy text",
       "report: no matching entry in reports.json"
     ]
@@ -608,7 +617,7 @@
     "start": "2024-02-27",
     "end": "2024-02-28",
     "time": "Day 1: 12pm - 4pm Day 2: 10am - 3pm",
-    "venue": null,
+    "venue": "IT lab 5 and 6, A wing",
     "speakers": [
       "Mr. Rajesh Srivastava"
     ],
@@ -627,7 +636,9 @@
     "dateStatus": "listing",
     "legacyAlternates": {},
     "legacy": "events_pages/genAI.html",
-    "needsReview": []
+    "needsReview": [
+      "venue: set from owner's report details"
+    ]
   },
   {
     "id": "git-github-2022",
@@ -636,7 +647,7 @@
     "start": "2022-08-04",
     "end": "2022-08-05",
     "time": "3pm",
-    "venue": "IT lab 6 and 7, A wing Description A two days hands on workshop for beginners to learn Git & GitHub. View Report pdf CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "venue": "IT lab 6 and 7, A wing",
     "speakers": [],
     "speakersText": null,
     "categories": [
@@ -656,6 +667,7 @@
     },
     "legacy": "events_pages/git.html",
     "needsReview": [
+      "venue: navigation or label text removed",
       "speakers: none found in legacy text"
     ]
   },
@@ -666,7 +678,7 @@
     "start": "2023-08-04",
     "end": null,
     "time": "2pm",
-    "venue": "IT lab 6 and 4, A wing Description This was a three hour workshop where students were taught what is Git, GitHub and Open Source and their importance in IT industry. All the basic commands necessary to work with Git and GitHub were covered in this workshop. View Report pdf CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "venue": "IT lab 6 and 4, A wing",
     "speakers": [],
     "speakersText": null,
     "categories": [
@@ -684,6 +696,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/git23.html",
     "needsReview": [
+      "venue: navigation or label text removed",
       "speakers: none found in legacy text"
     ]
   },
@@ -694,7 +707,7 @@
     "start": "2024-08-07",
     "end": null,
     "time": "11:15am to 1:15pm",
-    "venue": "IT lab 6 and 4, A wing Description Over the course of 3 hours, participants gained a deep understanding of Git, GitHub, and the open-source philosophy. The workshop focused on practical skills, including version control, collaboration techniques, and contributing to open-source projects. View Report pdf CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "venue": "IT lab 6 and 4, A wing",
     "speakers": [],
     "speakersText": null,
     "categories": [
@@ -712,6 +725,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/git24.html",
     "needsReview": [
+      "venue: navigation or label text removed",
       "speakers: none found in legacy text"
     ]
   },
@@ -727,7 +741,7 @@
       "Mr. Chetan Chaudhari",
       "Mr. Vedant Ghuge"
     ],
-    "speakersText": "Mr. Chetan Chaudhari and Mr. Vedant Ghuge Description Over the span of two hours, participants were guided through an engaging and informative workshop designed to provide a comprehensive understanding of Git, GitHub, and the underlying principles of the open-source philosophy. The session combined theoretical concepts with hands-on activities, ensuring that attendees not only learned the fundamentals but also developed practical, job-ready skills. Key areas of focus included mastering version control to efficiently track and manage changes in code, exploring effective collaboration techniques for working in teams, and gaining confidence in contributing to open-source projects. By the end of the workshop, participants were equipped with the knowledge and practical experience needed to confidently navigate Git and GitHub, collaborate on real-world projects, and actively participate in the global open-source community.",
+    "speakersText": "Mr. Chetan Chaudhari and Mr. Vedant Ghuge",
     "categories": [
       "Workshop"
     ],
@@ -743,7 +757,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/git25.html",
     "needsReview": [
-      "speakersText: navigation text removed"
+      "speakersText: navigation or label text removed"
     ]
   },
   {
@@ -842,7 +856,7 @@
     "start": "2022-07-29",
     "end": null,
     "time": "3pm",
-    "venue": "Seminar Hall Description A fun and exciting orientation and ice breaker session organized CSI. View Report pdf CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "venue": "Seminar Hall",
     "speakers": [],
     "speakersText": null,
     "categories": [
@@ -863,6 +877,7 @@
     },
     "legacy": "events_pages/mic-check.html",
     "needsReview": [
+      "venue: navigation or label text removed",
       "speakers: none found in legacy text"
     ]
   },
@@ -873,7 +888,7 @@
     "start": "2024-08-29",
     "end": null,
     "time": "11:15am to 1:15pm",
-    "venue": "IT lab 4, A wing Description The session explored its powerful features for file sharing, communication, and productivity, along with its commitment to data privacy. Attendees gained valuable insights into integrating Nextcloud into their workflows and its potential to enhance team collaboration while respecting user privacy. View Report pdf CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "venue": "IT lab 4, A wing",
     "speakers": [],
     "speakersText": null,
     "categories": [
@@ -891,6 +906,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/nextcloud.html",
     "needsReview": [
+      "venue: navigation or label text removed",
       "speakers: none found in legacy text"
     ]
   },
@@ -901,7 +917,7 @@
     "start": "2023-01-27",
     "end": null,
     "time": "4pm",
-    "venue": "Mondini Hall Description An event was organised for our FEs where we briefed them about CSI student chapter and the benefits of being a part of it along with some amazing fun activities. View Report pdf CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "venue": "Mondini Hall",
     "speakers": [],
     "speakersText": null,
     "categories": [
@@ -920,6 +936,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/paging_for_csi.html",
     "needsReview": [
+      "venue: navigation or label text removed",
       "speakers: none found in legacy text"
     ]
   },
@@ -929,7 +946,7 @@
     "dateText": "31st August 2019",
     "start": "2019-08-31",
     "end": null,
-    "time": "11:30pm",
+    "time": "11:30am",
     "venue": null,
     "speakers": [],
     "speakersText": null,
@@ -949,6 +966,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/photoshop.html",
     "needsReview": [
+      "time: corrected to am (owner confirmed)",
       "speakers: none found in legacy text",
       "report: no matching entry in reports.json"
     ]
@@ -992,7 +1010,7 @@
     "speakers": [
       "Mr. Yashraj Patil"
     ],
-    "speakersText": "Mr. Yashraj Patil Description Over the course of the workshop, participants were introduced to the fundamentals of connecting Java applications with MySQL databases using JDBC (Java Database Connectivity). The session was designed to combine clear explanations of concepts with hands-on coding exercises, ensuring that attendees could confidently apply what they learned in real-world scenarios. Participants explored how to establish and configure a connection between a Java program and a MySQL database, including the necessary setup, driver configuration, and connection management. Once the connection process was understood, the workshop guided them through performing essential CRUD (Create, Read, Update, Delete) operations directly from Java. They practiced writing SQL queries, executing them via JDBC, retrieving results, and updating database records through Java code.",
+    "speakersText": "Mr. Yashraj Patil",
     "categories": [
       "Workshop"
     ],
@@ -1008,7 +1026,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/sqlxjdbc.html",
     "needsReview": [
-      "speakersText: navigation text removed"
+      "speakersText: navigation or label text removed"
     ]
   },
   {
@@ -1055,7 +1073,7 @@
       "Mr. Narendra Dhukhande",
       "Mr. Masud Shaikh"
     ],
-    "speakersText": "Mr. Narendra Dhukhande and Mr. Masud Shaikh Description Over the course of the workshop, participants were introduced to the fundamentals and practical aspects of web design and hosting, with a strong emphasis on building interactive and visually appealing webpages. The session was structured to balance theory with hands-on practice, enabling attendees to directly apply the concepts they learned. Participants explored HTML for structuring content, CSS for designing and styling elements, and JavaScript for adding interactivity and dynamic functionality. Through guided examples and live demonstrations, they learned how to create user-friendly layouts, implement engaging design features, and enhance the overall user experience. Additionally, the workshop covered essential hosting techniques, empowering attendees to publish their webpages online and make them accessible to a wider audience.",
+    "speakersText": "Mr. Narendra Dhukhande and Mr. Masud Shaikh",
     "categories": [
       "Workshop"
     ],
@@ -1071,7 +1089,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/webdesignandhosting25.html",
     "needsReview": [
-      "speakersText: navigation text removed"
+      "speakersText: navigation or label text removed"
     ]
   },
   {
@@ -1081,7 +1099,7 @@
     "start": "2024-09-04",
     "end": null,
     "time": "11:15am to 1:15pm",
-    "venue": "IT lab 6, A wing Description This hands-on workshop provided an in-depth look at building a website from the ground up using HTML, CSS, and JavaScript. Participants gained practical experience in structuring, designing, and adding interactivity to web pages, equipping them with the skills to create their own sites from scratch. View Report pdf CSI DBIT Other Organizations Useful Links Home Events Gallery Team Flagship Events मुंबई Hackathon Game Of Codes Encore More Links Leader Board © Copyright CSI . All Rights Reserved Made with ❤️ by CSI",
+    "venue": "IT lab 6, A wing",
     "speakers": [],
     "speakersText": null,
     "categories": [
@@ -1099,6 +1117,7 @@
     "legacyAlternates": {},
     "legacy": "events_pages/webdev.html",
     "needsReview": [
+      "venue: navigation or label text removed",
       "speakers: none found in legacy text"
     ]
   }
