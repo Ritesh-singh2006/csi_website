@@ -1,260 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-    <title>Membership | CSI-DBIT</title>
-
-    <!-- Favicons -->
-    <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon//favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon//favicon-16x16.png">
-    <link rel="manifest" href="/assets/img/favicon//site.webmanifest">
-
-    <!-- Google Fonts -->
-    <link
-        href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Roboto:300,300i,400,400i,500,500i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
-        rel="stylesheet">
-
-    <!-- Vendor CSS Files -->
-    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-
-    <!-- Template Main CSS File -->
-
-    <link rel="stylesheet" href="/assets/css/csi-membership/csi-membership.css">
-    <link href="./assets/css/preloader/preloader.css" rel="stylesheet">
-    <link href="assets/css/style.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Join the chapter | CSI DBIT</title>
+  <meta name="description" content="How to join the CSI DBIT student chapter: membership plans and benefits.">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/print.css">
+  <link rel="stylesheet" href="css/membership.css">
 </head>
-
 <body>
-    <!-- preloader -->
-    <div id="preloader" class="preloader">
-        <main>
-            <div class="cell">
-                <div class="pl pl-leapfrog"></div>
-                <div class="pl-name"><b>CSI DBIT</b></div>
-            </div>
-        </main>
-    </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <div class="print-sheet">
+    <main id="main" class="web">
+      <section class="pg mem">
+        <p class="slug slug--y">Membership</p>
+        <h1 class="h2">Join the chapter</h1>
+        <p class="hint">People join by contacting the team. There is no online payment or form.</p>
 
-    <!-- registration link 
-    <div class="csi-registration">
-        <a href="#">Membership</a>
-    </div> -->
+        <div class="mem-plans">
+          <article class="mem-plan">
+            <p class="mem-amt">₹199</p>
+            <p class="mem-term">One year</p>
+          </article>
+          <article class="mem-plan mem-plan--alt">
+            <p class="mem-amt">₹299</p>
+            <p class="mem-term">Two years</p>
+            <p class="mono">About ₹150 a year</p>
+          </article>
+        </div>
 
-    <!-- social links  -->
-    <div class="socialLinks">
-        <ul>
-            <li class="fbicon"><a target="_blank" href="https://www.facebook.com/csidbit/"><i
-                        class="fa-brands fa-facebook"></i></a></li>
-            <li class="yticon"><a target="_blank" href="https://www.youtube.com/c/CSIDBIT"><i
-                        class="fa-brands fa-youtube"></i></a></li>
-            <li class="twiticon"><a target="_blank" href="https://twitter.com/csidbit"><i
-                        class="fa-brands fa-twitter"></i></a></li>
-            <li class="igicon"><a target="_blank" href="https://www.instagram.com/csidbit/"><i
-                        class="fa-brands fa-instagram"></i></a></li>
-            <li class="liknicon"><a target="_blank"
-                    href="https://www.linkedin.com/company/computer-society-of-india-csi-dbit/mycompany/"><i
-                        class="fa-brands fa-linkedin"></i></a></li>
+        <h2 class="mem-sub">Every membership includes</h2>
+        <ul class="mem-list">
+          <li>Official membership certificate</li>
+          <li>Free (conditional) event and workshop registration</li>
+          <li>In-house project opportunities</li>
+          <li>One-to-one mentoring</li>
+          <li>Internship opportunities</li>
+          <li>Custom exclusive events</li>
+          <li>Industrial visits</li>
+          <li>Interaction with industry professionals</li>
         </ul>
-    </div>
-    <!-- social links end  -->
 
-    <!-- ======= Header ======= -->
-    <header id="header" class="d-flex align-items-center">
-        <div class="container d-flex align-items-center justify-content-between">
-
-            <div class="logo">
-                <a href="/index.html"><img src="/assets/img/csiLogo_w-name.png" alt="" class="img-fluid"></a>
-            </div>
-
-            <nav id="navbar" class="navbar">
-                <ul>
-                    <li><a class="nav-link" href="/index.html">Home</a></li>
-                    <li><a class="nav-link" href="/events.html">Events</a></li>
-                    <li class="dropdown"><a href="#"><span>Flagships</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
-                            <li><a href="/mumbaiHackathon.html">मुंबई Hackathon</a></li>
-                            <li><a href="/gameOfCodes.html">Game of Codes</a></li>
-                            <li><a href="/encore.html">Encore</a></li>
-                        </ul>
-                    </li>
-                    <li><a class="nav-link" href="/team.html">Teams</a></li>
-                    <li><a class="nav-link" href="/gallery.html">Gallery</a></li>
-                    <li><a class="nav-link membership-mob" href="/csi-membership.html">Membership</a></li>
-                    <li><a class="nav-link" href="/csi-leaderBoard.html">LeaderBoard</a></li>
-                </ul>
-                <i class="bi bi-list mobile-nav-toggle"></i>
-            </nav>
-            <!-- .navbar -->
-
+        <div class="mem-cta">
+          <p class="mono">How to join</p>
+          <p>Write to the team at <a href="mailto:csidbit@gmail.com">csidbit@gmail.com</a>.</p>
         </div>
-    </header>
-    <!-- End Header -->
-    <main id="main">
-
-        <div class="csi-membership">
-            <div class="membershipText">
-                <h1>CSI Membership</h1>
-                <p>As a member, you are part of something Bigger <br> Join us Today!!!</p>
-            </div>
-
-            <div class="membershipPricing">
-                <div class="membershipBenefitsWrapper">
-                    <h1>Benefits of Being a CSI Member</h1>
-                    <div class="membershipBenefitsCont">
-                        <ul>
-                            <li><i class="fa-solid fa-circle-check"></i> Official Membership Certificate</li>
-                            <li><i class="fa-solid fa-circle-check"></i> Events & Workshops registration free of cost
-                                (conditions applied)</li>
-                            <li><i class="fa-solid fa-circle-check"></i> Opportunities to work on inhouse projects</li>
-                            <li><i class="fa-solid fa-circle-check"></i> One to One mentoring and problem solving
-                                sessions</li>
-                            <li><i class="fa-solid fa-circle-check"></i> Internship opportunities from industries</li>
-                        </ul>
-                        <ul>
-                            <li><i class="fa-solid fa-circle-check"></i> Custom curated exclusive events</li>
-                            <li><i class="fa-solid fa-circle-check"></i> Leadership board with exciting prizes</li>
-                            <li><i class="fa-solid fa-circle-check"></i> Industrial visits for exposure </li>
-                            <li><i class="fa-solid fa-circle-check"></i> Chance to interact with industry professionals
-                            </li>
-                        </ul>
-                    </div>
-                    <p class="moreBenefits">... and much more <i class="fa-regular fa-face-laugh-beam"></i></p>
-                </div>
-                <div class="membershipPriceTable">
-                    <div class="wrapper">
-                        <input type="radio" name="slider" id="tab-1">
-                        <input type="radio" name="slider" id="tab-2" checked>
-                        <input type="radio" name="slider" id="tab-3">
-                        <header>
-                            <label for="tab-1" class="tab-1">1 year</label>
-                            <label for="tab-2" class="tab-2">2 year</label>
-                            <!-- <label for="tab-3" class="tab-3">3 year</label> -->
-                            <div class="slider"></div>
-                        </header>
-                        <div class="card-area">
-                            <div class="cards">
-                                <div class="row row-1">
-                                    <div class="price-details">
-                                        <span class="price">&#8377;199</span>
-                                        <p>one year plan</p>
-                                    </div>
-                                </div>
-                                <div class="row">
-                                    <div class="price-details">
-                                        <span class="price">&#8377;299</span>
-                                        <p>~ &#8377;150 /year</p>
-                                    </div>
-                                </div>
-                                <!-- <div class="row">
-                                    <div class="price-details">
-                                        <span class="price">&#8377;900</span>
-                                        <p>~ &#8377;300 /year</p>
-                                    </div>
-                                </div> -->
-                            </div>
-                        </div>
-                        <div class="joinDiv">
-                            <a target="_blank" href="">Join Now</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-    </main><!-- End #main -->
-
-    <!-- ======= Footer ======= -->
-    <footer id="footer">
-        <div class="footer-top">
-            <div class="container">
-                <div class="row d-flex justify-content-center ">
-                    <div class="col-lg-3 col-md-6 footer-info">
-                        <h3>CSI DBIT</h3>
-                        <div class="row">
-                            <h4>OTHER ORGANISATIONS</h4>
-                            <div class="container">
-                                <img class="footer-logos" src="/assets/img/csi_mumbai_logo.webp" alt="csi-mumbai">
-                                <img class="footer-logos" src="/assets/img/dbitlogo.webp" alt="dbit-mumbai">
-                            </div>
-                        </div>
-                        <div class="social-links mt-3">
-                            <a href="https://twitter.com/csidbit" class="twitter" target="_blank"><i
-                                    class="fa-brands fa-twitter"></i></a>
-                            <a href="https://www.facebook.com/csidbit/" class="facebook" target="_blank"><i
-                                    class="fa-brands fa-facebook"></i></a>
-                            <a href="https://www.instagram.com/csidbit/" class="instagram" target="_blank"><i
-                                    class="fa-brands fa-instagram"></i></a>
-                            <a href="https://www.linkedin.com/company/computer-society-of-india-csi-dbit/mycompany/"
-                                class="linkedin" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
-                            <a href="https://www.youtube.com/c/CSIDBIT" class="youtube" target="_blank"><i
-                                    class="fa-brands fa-youtube"></i></a>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-2 col-md-6 col-4 footer-links">
-                        <h4>Useful Links</h4>
-                        <ul>
-                            <li><i class="bx bx-chevron-right"></i> <a href="/index.html" target="_blank">Home</a></li>
-                            <li><i class="bx bx-chevron-right"></i> <a href="/events.html" target="_blank">Events</a>
-                            </li>
-                            <li><i class="bx bx-chevron-right"></i> <a href="/gallery.html" target="_blank">Gallery</a>
-                            </li>
-                            <li><i class="bx bx-chevron-right"></i> <a href="/team.html" target="_blank">Team</a></li>
-                        </ul>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6 col-4 footer-links">
-                        <h4>Flagship Events</h4>
-                        <ul>
-                            <li><i class="bx bx-chevron-right"></i> <a href="/mumbaiHackathon.html"
-                                    target="_blank">मुंबई
-                                    Hackathon</a></li>
-                            <li><i class="bx bx-chevron-right"></i> <a href="/gameOfCodes.html" target="_blank">Game Of
-                                    Codes</a></li>
-                            <li><i class="bx bx-chevron-right"></i> <a href="/encore.html" target="_blank">Encore</a>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="col-lg-3 col-md-6 col-4 footer-links">
-                        <h4>More Links</h4>
-                        <ul>
-                            <!-- <li><i class="bx bx-chevron-right"></i> <a href="/csi-reports.html">Reports</a></li> -->
-                            <!-- <li><i class="bx bx-chevron-right"></i> <a href="/csi-projects.html">Projects</a></li> -->
-                            <li><i class="bx bx-chevron-right"></i> <a href="/csi-leaderBoard.html"
-                                    target="_blank">Leader Board</a>
-                            </li>
-                        </ul>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-
-        <div class="container">
-            <div class="copyright">
-                &copy; Copyright <strong><span>CSI</span></strong>. All Rights Reserved
-            </div>
-            <div class="credits">
-                Made with ❤️ by CSI
-            </div>
-        </div>
-    </footer>
-    <!-- End Footer -->
-
-    <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-            class="bi bi-arrow-up-short"></i></a>
-
-    <!-- cdn Scripts start  -->
-    <script src="https://kit.fontawesome.com/dee439f8c1.js" crossorigin="anonymous"></script>
-
-    <!-- Template Main JS File -->
-    <script src="assets/js/preloader.js"></script>
-    <script src="assets/js/main.js"></script>
+      </section>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+  <script type="module">
+    import { loadSite } from './js/data.js';
+    import { include } from './js/include.js';
+    loadSite().then(include);
+  </script>
 </body>
-
 </html>

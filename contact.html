@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Contact | CSI DBIT</title>
+  <meta name="description" content="Contact the CSI DBIT student chapter at Don Bosco Institute of Technology, Kurla.">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/print.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <div class="print-sheet">
+    <main id="main" class="web">
+      <section class="pg">
+        <p class="slug slug--m">Colophon and contact</p>
+        <h1 class="h2">Say hello.</h1>
+        <p class="mailbig"><a href="mailto:csidbit@gmail.com">csidbit@gmail.com</a></p>
+        <address class="con-addr">Don Bosco Institute of Technology, Premier Automobiles Road, Opp. HDIL Premier Exotica, Kurla, Mumbai, Maharashtra</address>
+        <p><a href="https://maps.google.com/?q=Don+Bosco+Institute+of+Technology+Kurla" rel="noopener">Open in Google Maps</a></p>
+
+        <form class="con-form" action="https://formsubmit.co/YOUR_ENDPOINT_HASH" method="POST" id="conForm">
+          <label>Name <input name="name" required autocomplete="name"></label>
+          <label>Email <input name="email" type="email" required autocomplete="email"></label>
+          <label>Message <textarea name="message" rows="5" required></textarea></label>
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" id="conNext" value="">
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </section>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+  <script type="module">
+    import { loadSite } from './js/data.js';
+    import { include } from './js/include.js';
+    loadSite().then(include);
+    document.getElementById('conForm').addEventListener('submit', () => {
+      document.getElementById('conNext').value = new URL('thankyou.html', location.href).href;
+    });
+  </script>
+</body>
+</html>

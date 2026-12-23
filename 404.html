@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Page not found | CSI DBIT</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+  <div id="site-header"></div>
+  <div class="print-sheet">
+    <main id="main" class="web">
+      <section class="pg">
+        <p class="slug slug--m">Error 404</p>
+        <h1 class="h2">This page is not on file.</h1>
+        <p class="hint">The address may be old or mistyped. Try the events index or the home page.</p>
+        <p><a class="btn" href="index.html">Home</a> <a class="btn" href="events.html">Events</a></p>
+      </section>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+  <script type="module">
+    import { loadSite } from './js/data.js';
+    import { include } from './js/include.js';
+    loadSite().then(include);
+  </script>
+</body>
+</html>

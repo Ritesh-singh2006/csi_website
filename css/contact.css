@@ -1,0 +1,6 @@
+.mailbig{margin:0 0 1rem;font:900 clamp(1.9rem,5vw,3.6rem)/1 var(--f-d);letter-spacing:-.04em;overflow-wrap:anywhere}
+.mailbig a{text-decoration:none;background:linear-gradient(var(--yellow),var(--yellow)) 0 90%/100% .35em no-repeat}
+.con-addr{font-style:normal;max-width:32rem;color:var(--ink2);margin-bottom:1rem}
+.con-form{display:grid;gap:1rem;max-width:34rem;margin-top:2rem}
+.con-form label{display:grid;gap:.35rem;font:700 .8rem var(--f-m);letter-spacing:.1em;text-transform:uppercase}
+.con-form input,.con-form textarea{font:400 1rem var(--f-t);padding:.6rem .7rem;background:#fff;border:2px solid var(--ink);color:var(--ink)}

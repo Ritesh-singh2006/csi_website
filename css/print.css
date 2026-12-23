@@ -1,0 +1,33 @@
+/* Printed-archive look, from the prototype. Style only: no content lives here. */
+:root{
+  --paper:#f2f0e9; --paper2:#e6e3d9; --bed:#14100d;
+  --ink:#17161a; --ink2:#46434c; --ink3:#6c6872;
+  --cyan:#00aeef; --magenta:#ec008c; --yellow:#ffe500;
+  --f-d:"Libre Franklin","Helvetica Neue",Arial,sans-serif;
+  --f-t:"Newsreader",Georgia,"Times New Roman",serif;
+  --f-m:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+html{background:var(--bed)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.05rem/1.55 var(--f-t)}
+a{color:inherit}
+.print-sheet{max-width:1100px;margin:0 auto;background:var(--paper);
+  background-image:linear-gradient(90deg,transparent 0 calc(100% - 1px),rgba(0,0,0,.05) 0);
+  box-shadow:0 0 0 1px rgba(0,0,0,.25),0 0 40px rgba(0,0,0,.5);min-height:100vh;
+  border-left:28px dotted var(--bed);border-right:28px dotted var(--bed);}
+.pg{padding:clamp(40px,7vh,90px) clamp(20px,5vw,64px)}
+.slug{display:flex;align-items:center;gap:.8em;margin:0 0 1.4rem;font:500 .7rem/1 var(--f-m);letter-spacing:.2em;text-transform:uppercase;color:var(--ink3)}
+.slug::before{content:"";width:2.4rem;height:2px;background:var(--cyan)}
+.slug--m::before{background:var(--magenta)}
+.slug--y::before{background:var(--yellow)}
+.h2{margin:0 0 .6rem;font:900 clamp(2.4rem,6vw,4.6rem)/.92 var(--f-d);letter-spacing:-.035em}
+.hint{margin:0 0 1.4rem;max-width:36rem;color:var(--ink2)}
+.mono{font:500 .72rem/1.5 var(--f-m);letter-spacing:.12em;text-transform:uppercase}
+.stamp{display:inline-block;padding:.3rem .6rem .22rem;border:2px solid currentColor;font:700 .66rem/1 var(--f-d);letter-spacing:.16em;text-transform:uppercase;transform:rotate(-2deg)}
+.stamp--c{color:#00648c}.stamp--m{color:#a30059}
+.btn{display:inline-block;padding:.9rem 1.2rem;background:var(--yellow);color:var(--ink);text-decoration:none;font:800 .76rem/1 var(--f-d);letter-spacing:.14em;text-transform:uppercase;box-shadow:0 4px 0 #b8a200}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #b8a200}
+.tape{display:inline-block;padding:.45rem .8rem;background:linear-gradient(#34313a,#111014);color:#f6f4ee;text-decoration:none;font:700 .7rem/1 var(--f-d);letter-spacing:.16em;text-transform:uppercase;border-radius:3px}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:var(--paper);padding:.5rem}
+@media (max-width:600px){.print-sheet{border-left-width:10px;border-right-width:10px}}

@@ -1,35 +1,32 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CSI-DBIT | Thankyou</title>
-    <link href='https://fonts.googleapis.com/css?family=Lato:300,400|Montserrat:700' rel='stylesheet' type='text/css'>
-	<style>
-		@import url(//cdnjs.cloudflare.com/ajax/libs/normalize/3.0.1/normalize.min.css);
-		@import url(//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css);
-	</style>
-	<link rel="stylesheet" href="https://2-22-4-dot-lead-pages.appspot.com/static/lp918/min/default_thank_you.css">
-	<script src="https://2-22-4-dot-lead-pages.appspot.com/static/lp918/min/jquery-1.9.1.min.js"></script>
-	<script src="https://2-22-4-dot-lead-pages.appspot.com/static/lp918/min/html5shiv.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Thank you | CSI DBIT</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/print.css">
 </head>
 <body>
-
-    <header class="site-header" id="header">
-		<h1 class="site-header__title" data-lead-id="site-header-title">THANK YOU!</h1>
-	</header>
-
-	<div class="main-content">
-		<i class="fa fa-check main-content__checkmark" id="checkmark"></i>
-		<p class="main-content__body" data-lead-id="main-content-body">Thanks a bunch for filling that out. It means a lot to us, just like you do! We really appreciate you giving us a moment of your time today. Thanks for being you.</p>
-        <h3>Click here to go back to the site ! <a href="index.html">CSI DBIT</a></h3>
-	</div>
-
-	<footer class="site-footer" id="footer">
-		<p class="site-footer__fineprint" id="fineprint">&copy; Copyright <strong><span>CSI</span></strong>. All Rights Reserved</p>
-        <p>Made with ❤️ by CSI</p>
-	</footer>
-
+  <div id="site-header"></div>
+  <div class="print-sheet">
+    <main id="main" class="web">
+      <section class="pg">
+        <p class="slug">Message received</p>
+        <h1 class="h2">Thank you.</h1>
+        <p class="hint">Your message has been sent to the CSI DBIT team. We reply from csidbit@gmail.com.</p>
+        <p><a class="btn" href="index.html">Back to the home page</a></p>
+      </section>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+  <script type="module">
+    import { loadSite } from './js/data.js';
+    import { include } from './js/include.js';
+    loadSite().then(include);
+  </script>
 </body>
 </html>
