@@ -1,0 +1,7 @@
+.hy{border-top:3px solid var(--ink);padding:1.2rem 0 2rem}
+.hy h2{margin:0 0 .6rem;font:900 clamp(1.8rem,4vw,2.6rem)/1 var(--f-d);letter-spacing:-.03em}
+.hy ul{list-style:none;padding:0;margin:0 0 .8rem;border-top:1px dotted var(--ink2)}
+.hy li{padding:.55rem 0;border-bottom:1px dotted var(--ink2);display:flex;gap:1rem;flex-wrap:wrap}
+.hy li time{font:500 .72rem var(--f-m);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);min-width:8rem}
+.hy .hy-empty{font-style:italic;color:var(--ink2)}
+.hy a{font:500 .72rem var(--f-m);letter-spacing:.1em;text-transform:uppercase}

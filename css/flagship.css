@@ -1,0 +1,5 @@
+.fl-facts{list-style:none;padding:0;margin:1.6rem 0 2rem;border-top:3px solid var(--ink)}
+.fl-facts li{padding:.7rem 0;border-bottom:1px dotted var(--ink2);font:400 1.05rem/1.4 var(--f-t)}
+.fl-big{margin:0 0 .4rem;font:900 clamp(3rem,9vw,7rem)/.9 var(--f-d);letter-spacing:-.05em}
+.fl-links{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem}
+.fl-sub{font:800 1.3rem var(--f-d);margin:2rem 0 .6rem}

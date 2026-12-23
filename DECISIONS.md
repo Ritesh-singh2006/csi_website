@@ -65,3 +65,18 @@ Record each decision here with date and who decided. Source: WEBSITE_AUDIT.md §
 39. Legacy cleanup rule: duplicated legacy assets (assets/report/ and others) are archived outside the served folder, not deleted, and only after the rebuild is approved.
 
 40. Phase 3 closed. Phase 4 started: about.html, css/about.css and js/about.js written (pillars, vision and mission, faculty coordinator and email from site.json). The vision and mission blocks hold bracketed placeholders until the legacy text from index.html is pasted in. Not yet tested by the owner.
+
+.
+The Mumbai Hackathon page lists prize money and facts from the audit only. Its registration form link is not included until the owner decides whether the event continues.
+The Encore page links to https://encore.dbit.in/ (legacy used http://). Confirm it loads before publishing.
+The flagship pages (Mumbai Hackathon, Game of Codes, Encore) are static HTML using the print layer, not data-driven.
+history.html groups events by academic year (July to June) from events.json. 2020-21 shows an explicit "no team or events on record" note.
+The vision, mission and values text on about.html is not yet filled; the legacy text is to be pasted by the owner. Nothing is invented.
+The print visual layer lives in css/print.css. It holds style only, no content. The prototype's text is never used as content.
+Phase 6 QA is run with scripts/qa-check.py (read-only) plus a manual checklist. The script's root-relative and h1 findings on legacy pages are expected, since legacy pages are not in the rebuild.
+Masthead confirmed: Harsh Singh is Addl. Vice-Chairperson and Treasurer; Kaustubh Gund is removed.
+
+Membership perks are delivered through the member WhatsApp community groups. The website lists the five perks and the bonus digital ID as headline perks only, with no mechanics, check-in or QR claims. (Source: CSI DBIT Member Perks Guide.)
+The membership page is rebuilt around the perks guide. Legacy benefits not in the guide (certificate, internships, industrial visits, free registration) are removed pending owner confirmation.
+Plan prices ₹199 (one year) and ₹299 (two years) are kept as legacy figures, pending owner confirmation.
+Membership is joined by contacting a CSI core team member or emailing csidbit@gmail.com. No online payment or form.

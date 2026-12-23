@@ -1,9 +1,24 @@
-.mem-plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin:2rem 0}
+.mem-intro .hint{max-width:38rem}
+.mem-index{list-style:none;padding:0;margin:1.6rem 0 1rem;border-top:3px solid var(--ink)}
+.mem-index li{border-bottom:1px dotted var(--ink2)}
+.mem-index a{display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:baseline;padding:.75rem 0;text-decoration:none;font:800 1.1rem var(--f-d)}
+.mem-index b{font:500 .75rem var(--f-m);letter-spacing:.1em;color:var(--ink3)}
+.mem-index span{font:400 1rem var(--f-t);color:var(--ink2)}
+.mem-index a:hover{color:var(--md, #a30059)}
+.mem-bonus-note{margin-top:1rem}
+.mem-h{margin:0 0 .4rem;font:900 clamp(2rem,5vw,3.4rem)/1 var(--f-d);letter-spacing:-.035em}
+.mem-tag{margin:0 0 1.2rem;font:italic 400 clamp(1.2rem,2.4vw,1.6rem)/1.3 var(--f-t);color:var(--ink2)}
+.mem-body{max-width:40rem;margin:0 0 1.2rem}
+.mem-tags{list-style:none;padding:0;margin:0 0 1.2rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.mem-tags li{padding:.4rem .75rem;border:2px solid var(--ink);font:700 .8rem var(--f-m);letter-spacing:.05em}
+.mem-close{margin:0;font:800 1.1rem var(--f-d);letter-spacing:-.01em}
+.mem-card{margin:2rem 0 0;max-width:24rem;padding:1.4rem 1.5rem;background:var(--paper2);border:2px dashed var(--ink);transform:rotate(-1.5deg);display:grid;gap:.35rem}
+.mem-card figcaption{color:var(--ink3)}
+.mem-card-org{margin:0;font:800 .8rem var(--f-d);letter-spacing:.12em;text-transform:uppercase}
+.mem-card-name{margin:.4rem 0 0;font:900 1.7rem/1 var(--f-d)}
+.mem-card-status{margin:.5rem 0 0;font:500 .7rem var(--f-m);letter-spacing:.1em;text-transform:uppercase}
+.mem-plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin:1.5rem 0 0}
 .mem-plan{border:2px dashed var(--ink);padding:1.5rem;display:grid;gap:.4rem;background:var(--paper2)}
 .mem-plan--alt{background:var(--yellow)}
 .mem-amt{margin:0;font:900 clamp(2.6rem,6vw,4rem)/1 var(--f-d)}
 .mem-term{margin:0;font:800 1.15rem var(--f-d)}
-.mem-sub{font:800 1.4rem var(--f-d);margin:2.2rem 0 .8rem}
-.mem-list{list-style:none;padding:0;margin:0 0 2rem;border-top:3px solid var(--ink)}
-.mem-list li{padding:.65rem 0;border-bottom:1px dotted var(--ink2)}
-.mem-cta{border-top:3px solid var(--ink);padding-top:1rem}
