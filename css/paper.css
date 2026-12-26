@@ -71,7 +71,23 @@ main#main:not(.web) > .pg {
 main#main:not(.web) > .pg { padding-inline: calc(var(--hs) + var(--pad)); }
 
 /* dark desk around the paper on every page */
-body { background: var(--bed); }
+/* the stepped steel bed from Home, drawn in CSS so inner pages stay light */
+html {
+  background-color: #191714;
+  background-image:
+    /* grooves with a lit lip */
+    repeating-linear-gradient(to bottom,
+      transparent 0 246px, #3a352f 246px 252px, #050403 252px 294px, #3a352f 294px 300px),
+    /* brushed metal streaks */
+    repeating-linear-gradient(to bottom,
+      rgba(255,240,220,.035) 0 1px, transparent 1px 4px, rgba(0,0,0,.12) 4px 5px, transparent 5px 11px);
+}
+body { background: transparent; isolation: auto; }
+/* lamp light falling on the desk, behind the paper */
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(ellipse 75vmax 60vmax at 50% 35%, rgba(255,226,180,.11), rgba(0,0,0,0) 45%, rgba(0,0,0,.6) 100%);
+}
 
 @media (max-width: 600px) {
   .print-sheet,
