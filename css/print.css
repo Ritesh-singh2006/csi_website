@@ -29,5 +29,5 @@ a{color:inherit}
 .btn:active{transform:translateY(2px);box-shadow:0 1px 0 #b8a200}
 .tape{display:inline-block;padding:.45rem .8rem;background:linear-gradient(#34313a,#111014);color:#f6f4ee;text-decoration:none;font:700 .7rem/1 var(--f-d);letter-spacing:.16em;text-transform:uppercase;border-radius:3px}
 :focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
-.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:var(--paper);padding:.5rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:200;background:var(--paper);padding:.5rem}
 @media (max-width:600px){.print-sheet{border-left-width:10px;border-right-width:10px}}
