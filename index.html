@@ -28,6 +28,7 @@
       <h2 class="h2" id="e-h">Latest first</h2>
       <p class="hint">Every event here has a report on file.</p>
       <ol class="events-list" id="events-list"></ol>
+      <p class="all-events"><a href="events.html">All events →</a></p>
     </section>
   </main>
 
@@ -52,10 +53,12 @@
           const d = new Date(e.start + 'T00:00:00');
           const li = document.createElement('li');
           li.className = 'event-row';
-          li.innerHTML = '<time><b></b><span></span></time><h3></h3><p></p>';
+          li.innerHTML = '<time><b></b><span></span></time><h3><a></a></h3><p></p>';
           li.querySelector('b').textContent = d.getDate();
           li.querySelector('time span').textContent = d.toLocaleString('en', { month: 'short', year: 'numeric' });
-          li.querySelector('h3').textContent = e.title;
+          const link = li.querySelector('h3 a');
+          link.textContent = e.title;
+          link.href = 'event.html?id=' + encodeURIComponent(e.id);
           li.querySelector('p').textContent = e.summary || '';
           list.appendChild(li);
         });

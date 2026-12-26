@@ -43,7 +43,10 @@ try {
         t.textContent = e.dateText || e.start;
         const name = document.createElement('span');
         name.textContent = e.title;
-        li.append(t, name);
+        const link = document.createElement('a');
+        link.href = 'event.html?id=' + encodeURIComponent(e.id);
+        link.append(t, name);
+        li.append(link);
         ul.appendChild(li);
       });
       sec.appendChild(ul);
