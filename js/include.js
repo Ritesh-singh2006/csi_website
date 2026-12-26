@@ -12,8 +12,10 @@ async function loadPartial(name) {
 
 function markCurrentPage(root) {
   const file = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '') || 'index';
+  // flagship pages are reached through History, so keep that tab lit
+  const page = ['mumbaiHackathon', 'gameOfCodes', 'encore'].includes(file) ? 'history' : file;
   root.querySelectorAll('[data-page]').forEach((a) => {
-    if (a.dataset.page === file) a.setAttribute('aria-current', 'page');
+    if (a.dataset.page === page) a.setAttribute('aria-current', 'page');
   });
 }
 
@@ -45,7 +47,7 @@ async function include(site) {
     }
   } catch (err) {
     // Fallback: a plain link list, so navigation still works if partials fail.
-    const fallback = '<nav aria-label="Pages"><a href="index.html">Home</a> <a href="events.html">Events</a> <a href="team.html">Team</a> <a href="gallery.html">Gallery</a> <a href="reports.html">Reports</a> <a href="csi-membership.html">Join</a> <a href="contact.html">Contact</a></nav>';
+    const fallback = '<nav aria-label="Pages"><a href="index.html">Home</a> <a href="events.html">Events</a> <a href="history.html">History</a> <a href="team.html">Team</a> <a href="gallery.html">Gallery</a> <a href="reports.html">Reports</a> <a href="csi-membership.html">Join</a> <a href="contact.html">Contact</a></nav>';
     if (headerEl && !headerEl.innerHTML) headerEl.innerHTML = fallback.replace('<nav ', '<nav style="position:fixed;top:12px;left:12px;z-index:30;color:#f2f0e9;display:flex;gap:12px" ');
     console.error('[include]', err);
   }

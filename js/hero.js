@@ -67,7 +67,7 @@ async function start() {
     const strip = Math.round(clamp(vw < 700 ? vw * 0.052 : pitch, 18, pitch));
     const hole = Math.round(pitch * 0.34);
     const dive = Math.round(vh * 0.9);
-    const dpr = Math.max(1, Math.min(window.devicePixelRatio || 1, vw < 900 ? 1.5 : 2, Math.sqrt(4.4e6 / (vw * vh))));
+    const dpr = Math.max(1, Math.min(window.devicePixelRatio || 1, vw < 900 ? 1.5 : 2, Math.sqrt(2.4e6 / (vw * vh))));
     for (const [k, v] of Object.entries({ P, W, pitch, strip, holepx: hole, dive })) root.style.setProperty('--' + k, v + 'px');
     L = { vw, vh, P, W, pitch, strip, hole, dive, out: Math.round(vh * 0.8), dpr };
   }
@@ -100,6 +100,7 @@ async function start() {
   const veils = [el('div', 'veil-d'), el('div', 'veil-g')];
   document.body.prepend(canvas, ...veils);
   root.classList.add('hero3d');
+  veils[1].hidden = PG.level > 0; // the warm glow is skipped on weaker devices
 
   const lenis = new Lenis({ lerp: 0.085, wheelMultiplier: 0.95, smoothWheel: true, prevent: (n) => n.id === 'toc' });
 
@@ -110,7 +111,7 @@ async function start() {
   addEventListener('pointerdown', point, { passive: true });
   addEventListener('touchmove', (e) => { if (e.touches[0]) point(e.touches[0]); }, { passive: true });
 
-  let lastScroll = -1, scrolledAt = -9;
+  let lastScroll = -1, flip = false;
   function stepLamp(t, dt) {
     const { vw, vh } = L;
     lamp.idle = clamp(lamp.idle + (performance.now() / 1000 - lamp.last > 3.2 ? 1 : -2.5) * dt * 0.8, 0, 1);
@@ -126,12 +127,13 @@ async function start() {
     lamp.sx = lerp(lamp.sx, (lamp.x / vw - 0.5) * 2, 0.08);
     lamp.sy = lerp(lamp.sy, (lamp.y / vh - 0.5) * 2, 0.08);
     S.lampX = lamp.x; S.lampY = lamp.y; S.ptrX = lamp.sx; S.ptrY = lamp.sy;
-    if (t - scrolledAt < 0.18) return; // repainting the veils while scrolling costs too much
-    const key = lamp.x.toFixed(0) + '|' + lamp.y.toFixed(0);
+    // move the light layers instead of repainting them
+    const x = clamp(lamp.x, 0, vw), y = clamp(lamp.y, 0, vh);
+    const key = x.toFixed(0) + '|' + y.toFixed(0);
     if (key === lamp.key) return;
     lamp.key = key;
-    root.style.setProperty('--lamp-x', lamp.x.toFixed(0) + 'px');
-    root.style.setProperty('--lamp-y', lamp.y.toFixed(0) + 'px');
+    const move = `translate3d(${(x - vw / 2).toFixed(0)}px,${(y - vh / 2).toFixed(0)}px,0)`;
+    for (const v of veils) v.style.transform = move;
   }
 
   /* ---------- the press run: four passes, then the plates snap into register ---------- */
@@ -177,7 +179,7 @@ async function start() {
     lenis.raf(t * 1000);
     const sy = lenis.scroll;
     const moved = sy !== lastScroll;
-    if (moved) { scrolledAt = t; lastScroll = sy; }
+    if (moved) lastScroll = sy;
     S.scrollY = sy;
     S.p = clamp(sy / L.dive, 0, 1);
     S.coverY = -Math.max(0, sy - L.dive);
@@ -199,23 +201,26 @@ async function start() {
       hint.style.opacity = (1 - sstep(0, 0.12, S.p)).toFixed(3);
     }
 
-    PG.frame(t);
+    // past the cover only the dark surface shows, so half rate is enough while still
+    flip = !flip;
+    if (sy < L.dive + L.P || moved || flip) PG.frame(t);
     // drop quality a step at a time if the device can't keep up
     if (dtMs && dtMs < 250 && !document.hidden) { gov.ema = gov.ema * 0.93 + dtMs * 0.07; gov.n++; }
-    if (gov.n > 36 && gov.ema > 22.5 && PG.level < PG.maxLevel && t - gov.last > 1.5) {
+    if (gov.n > 36 && gov.ema > 19.5 && PG.level < PG.maxLevel && t - gov.last > 1.5) {
       PG.setLevel(PG.level + 1);
-      gov.last = t; gov.n = 0; gov.ema = 20;
+      gov.last = t; gov.n = 0; gov.ema = 16.7;
+      veils[1].hidden = true;
     }
   }
   gsap.ticker.lagSmoothing(0);
   gsap.ticker.add(tick);
 
   const tl = buildRun();
-  setTimeout(() => tl.play(0), 450);
+  setTimeout(() => tl.timeScale(1.6).play(0), 450);
   addEventListener('scroll', () => { if (tl.progress() < 1 && window.scrollY > 40) tl.timeScale(6); }, { passive: true });
   hint.querySelector('button').addEventListener('click', () => {
     lenis.scrollTo(0, { immediate: true });
-    tl.timeScale(1).restart();
+    tl.timeScale(1.6).restart();
   });
 
   let timer = 0;

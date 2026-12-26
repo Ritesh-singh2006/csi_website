@@ -130,8 +130,8 @@
 
   /* quality levels: the scene never changes, only how many pixels / taps it costs */
   const LV = [
-    { dpr: 1.0, samples: 4, blur: 1.0, bloom: 1.0, dust: 420 },
-    { dpr: 0.85, samples: 4, blur: 1.0, bloom: 1.0, dust: 300 },
+    { dpr: 1.0, samples: 2, blur: 1.0, bloom: 1.0, dust: 420 },
+    { dpr: 0.85, samples: 2, blur: 1.0, bloom: 1.0, dust: 300 },
     { dpr: 0.7, samples: 2, blur: 1.0, bloom: 0.8, dust: 200 },
     { dpr: 0.55, samples: 0, blur: 0.6, bloom: 0, dust: 120 }
   ];
