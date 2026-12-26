@@ -13,6 +13,7 @@ function el(tag, cls, text) {
 }
 
 function show(i) {
+  if (!photos.length) return;
   index = (i + photos.length) % photos.length;
   const p = photos[index];
   const img = $('#lb-img');

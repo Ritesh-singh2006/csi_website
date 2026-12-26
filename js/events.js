@@ -38,7 +38,7 @@ function matches(ev) {
   if (state.year !== 'all' && String(ev.year) !== state.year) return false;
   if (state.cat !== 'all' && !(ev.categories || []).includes(state.cat)) return false;
   if (state.q) {
-    const hay = [ev.title, ev.summary, ev.venue, ...(ev.categories || [])].filter(Boolean).join(' ').toLowerCase();
+    const hay = [ev.title, ev.summary, ev.venue, ev.speakersText, JSON.stringify(ev.speakers || ""), ...(ev.categories || [])].filter(Boolean).join(' ').toLowerCase();
     if (!hay.includes(state.q.toLowerCase())) return false;
   }
   return true;

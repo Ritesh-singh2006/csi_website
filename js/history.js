@@ -1,7 +1,9 @@
 import { loadSite, loadJSON, showDataError } from './data.js';
 import { include } from './include.js';
 
-const YEARS = ['2018-19','2019-20','2020-21','2021-22','2022-23','2023-24','2024-25','2025-26','2026-27'];
+const NOW = new Date();
+const LAST = NOW.getFullYear() - (NOW.getMonth() < 6 ? 1 : 0);
+const YEARS = Array.from({ length: LAST - 2017 }, (_, i) => `${2018 + i}-${String(2019 + i).slice(2)}`);
 
 // Academic year runs July to June: 2026-08-14 is "2026-27", 2025-10-15 is "2025-26".
 function academicYear(iso) {
