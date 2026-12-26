@@ -24,6 +24,7 @@ try {
   YEARS.forEach((y) => {
     const sec = document.createElement('section');
     sec.className = 'hy';
+    sec.id = 'y-' + y;
     const h = document.createElement('h2');
     h.textContent = y;
     sec.appendChild(h);
@@ -58,6 +59,48 @@ try {
     sec.appendChild(team);
     root.appendChild(sec);
   });
+  buildShelf(root, byYear);
 } catch (err) {
   showDataError('events.json', err);
+}
+
+// One book per academic year: the more events, the thicker the book.
+function buildShelf(root, byYear) {
+  const shelf = document.createElement('div');
+  shelf.className = 'shelf';
+  shelf.setAttribute('role', 'group');
+  shelf.setAttribute('aria-label', 'Jump to a year');
+
+  const label = document.createElement('p');
+  label.className = 'shelf-label';
+  label.setAttribute('aria-live', 'polite');
+  label.textContent = 'Pick a year.';
+
+  const counts = YEARS.map((y) => byYear[y].length);
+  const most = Math.max(...counts);
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  YEARS.forEach((y, i) => {
+    const n = counts[i];
+    const words = n === 1 ? '1 event' : n ? `${n} events` : 'no events on record';
+    const book = document.createElement('button');
+    book.type = 'button';
+    book.className = 'vol' + (n === 0 ? ' vol--none' : n === most ? ' vol--top' : '');
+    book.style.setProperty('--n', n);
+    book.style.setProperty('--hh', `${82 + ((i * 5) % 14)}%`);
+    book.setAttribute('aria-label', `${y}: ${words}`);
+    const spine = document.createElement('span');
+    spine.textContent = y;
+    book.appendChild(spine);
+
+    const show = () => { label.textContent = `${y}: ${words}`; };
+    book.addEventListener('mouseenter', show);
+    book.addEventListener('focus', show);
+    book.addEventListener('click', () => {
+      show();
+      document.getElementById('y-' + y).scrollIntoView({ behavior: still ? 'auto' : 'smooth' });
+    });
+    shelf.appendChild(book);
+  });
+  root.before(shelf, label);
 }

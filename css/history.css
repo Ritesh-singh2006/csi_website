@@ -17,3 +17,38 @@
 .hist-fl span { display: block; margin-top: .6rem; font-weight: 700; }
 .all-events { margin: 1rem 0 0; font: 500 .8rem var(--f-m); letter-spacing: .1em; text-transform: uppercase; }
 .all-events a { color: inherit; }
+/* ---------- year shelf ---------- */
+.shelf {
+  position: relative; display: flex; align-items: flex-end; justify-content: center; gap: 4px;
+  height: clamp(240px, 40vh, 340px); margin: 1.5rem 0 0; padding: 0 2% 22px; perspective: 1500px;
+}
+.shelf::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 22px; border-radius: 2px;
+  background: linear-gradient(#4a3524, #2a1d13 60%, #1a120b); box-shadow: 0 12px 18px rgba(0,0,0,.35);
+}
+.vol {
+  position: relative; flex: 0 1 calc(30px + var(--n) * 7px); min-width: 0; height: var(--hh);
+  padding: 0; border: 0; border-radius: 2px 2px 0 0; cursor: pointer;
+  background: var(--c); color: var(--k); transform-origin: 50% 100%;
+  box-shadow: inset 3px 0 0 rgba(255,255,255,.4), inset -5px 0 7px rgba(0,0,0,.22);
+  transition: transform .35s cubic-bezier(.3,1.4,.5,1), box-shadow .35s;
+}
+.vol::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 7%; bottom: 7%;
+  border-top: 3px double rgba(23,22,26,.8); border-bottom: 3px double rgba(23,22,26,.8);
+}
+.vol span {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(180deg);
+  writing-mode: vertical-rl; white-space: nowrap; font: 900 clamp(.85rem, 2vw, 1.35rem)/1 var(--f-d);
+}
+.vol:hover, .vol:focus-visible {
+  transform: translateY(-14px) rotateY(-14deg); z-index: 1;
+  box-shadow: inset 3px 0 0 rgba(255,255,255,.45), inset -5px 0 7px rgba(0,0,0,.26), 0 16px 20px rgba(0,0,0,.35);
+}
+.vol--top { background: var(--y); }
+.vol--none { background: transparent; border: 2px dashed rgba(23,22,26,.5); box-shadow: none; }
+.vol--none::before { display: none; }
+.shelf-label { margin: 1rem 0 2rem; min-height: 1.6em; font: 800 1.2rem/1.3 var(--f-d); }
+.hy { scroll-margin-top: 80px; }
+@media (max-width: 520px) { .shelf { gap: 2px; padding-inline: 0; } .vol span { font-size: .72rem; } }
+@media (prefers-reduced-motion: reduce) { .vol { transition: none; } }

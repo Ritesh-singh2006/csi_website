@@ -43,14 +43,34 @@ function card(m) {
   li.append(fig);
   li.append(el('p', 'tm-name', m.name));
   li.append(el('p', 'tm-role', [m.role, m.class].filter(Boolean).join(' · ')));
-  const links = el('p', 'tm-links');
-  if (m.linkedin) { const a = el('a', null, 'LinkedIn'); a.href = m.linkedin; a.rel = 'noopener'; links.append(a); }
-  if (m.github) { const a = el('a', null, 'GitHub'); a.href = m.github; a.rel = 'noopener'; links.append(a); }
+  const links = linkRow(m);
   if (links.childNodes.length) li.append(links);
   return li;
 }
 
+function linkRow(m) {
+  const links = el('p', 'tm-links');
+  if (m.linkedin) { const a = el('a', null, 'LinkedIn'); a.href = m.linkedin; a.rel = 'noopener'; links.append(a); }
+  if (m.github) { const a = el('a', null, 'GitHub'); a.href = m.github; a.rel = 'noopener'; links.append(a); }
+  return links;
+}
+
+// Used when a whole group has no photos: a printed list reads better than empty boxes.
+function masthead(members) {
+  const dl = el('dl', 'tm-mast');
+  members.forEach((m) => {
+    const row = el('div', 'tm-ent');
+    const name = el('dd', null, m.name);
+    const links = linkRow(m);
+    if (links.childNodes.length) name.append(links);
+    row.append(el('dt', null, [m.role, m.class].filter(Boolean).join(' · ')), name);
+    dl.append(row);
+  });
+  return dl;
+}
+
 function list(members) {
+  if (!members.some((m) => m.photo)) return masthead(members);
   const ul = el('ul', 'tm-grid');
   members.forEach((m) => ul.append(card(m)));
   return ul;
