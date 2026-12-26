@@ -52,7 +52,7 @@ function renderAlbum(a) {
     btn.type = 'button';
     btn.setAttribute('aria-label', `Open photo ${i + 1}`);
     const img = el('img');
-    img.src = p.file;
+    img.src = p.thumb || p.file;
     img.alt = p.alt || '';
     img.loading = 'lazy';
     btn.append(img);

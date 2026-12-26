@@ -29,7 +29,7 @@ function render(albums, year) {
       link.href = 'album.html?id=' + encodeURIComponent(a.id);
       if (a.cover) {
         const img = el('img', 'gl-cover');
-        img.src = a.cover;
+        img.src = a.coverThumb || a.cover;
         img.alt = '';
         img.loading = 'lazy';
         link.append(img);

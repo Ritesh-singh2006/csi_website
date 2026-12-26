@@ -4,1014 +4,1183 @@
     "title": "Agentic AI Workshop",
     "year": 2026,
     "eventId": "agentic-ai-2026",
-    "cover": "assets/img/gallery/2026/AgenticAI/1.webp",
+    "cover": "img/gallery/2026-agentic-ai-workshop/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2026/AgenticAI/1.webp",
+        "file": "img/gallery/2026-agentic-ai-workshop/1.webp",
         "alt": "Agentic AI Workshop, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2026-agentic-ai-workshop/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2026/AgenticAI/2.webp",
+        "file": "img/gallery/2026-agentic-ai-workshop/2.webp",
         "alt": "Agentic AI Workshop, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2026-agentic-ai-workshop/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2026/AgenticAI/3.webp",
+        "file": "img/gallery/2026-agentic-ai-workshop/3.webp",
         "alt": "Agentic AI Workshop, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2026-agentic-ai-workshop/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2026/AgenticAI/4.webp",
+        "file": "img/gallery/2026-agentic-ai-workshop/4.webp",
         "alt": "Agentic AI Workshop, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2026-agentic-ai-workshop/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2026/AgenticAI/5.webp",
+        "file": "img/gallery/2026-agentic-ai-workshop/5.webp",
         "alt": "Agentic AI Workshop, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2026-agentic-ai-workshop/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2026/AgenticAI/6.webp",
+        "file": "img/gallery/2026-agentic-ai-workshop/6.webp",
         "alt": "Agentic AI Workshop, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2026-agentic-ai-workshop/6-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2026/AgenticAI/7.webp",
+        "file": "img/gallery/2026-agentic-ai-workshop/7.webp",
         "alt": "Agentic AI Workshop, photo 7",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2026-agentic-ai-workshop/7-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2026/AgenticAI/8.webp",
+        "file": "img/gallery/2026-agentic-ai-workshop/8.webp",
         "alt": "Agentic AI Workshop, photo 8",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2026-agentic-ai-workshop/8-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2026/AgenticAI/9.webp",
+        "file": "img/gallery/2026-agentic-ai-workshop/9.webp",
         "alt": "Agentic AI Workshop, photo 9",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2026-agentic-ai-workshop/9-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2026/AgenticAI/10.webp",
+        "file": "img/gallery/2026-agentic-ai-workshop/10.webp",
         "alt": "Agentic AI Workshop, photo 10",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2026-agentic-ai-workshop/10-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2026/AgenticAI/11.webp",
+        "file": "img/gallery/2026-agentic-ai-workshop/11.webp",
         "alt": "Agentic AI Workshop, photo 11",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2026-agentic-ai-workshop/11-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2026/AgenticAI/12.webp",
+        "file": "img/gallery/2026-agentic-ai-workshop/12.webp",
         "alt": "Agentic AI Workshop, photo 12",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2026-agentic-ai-workshop/12-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2026/AgenticAI/13.webp",
+        "file": "img/gallery/2026-agentic-ai-workshop/13.webp",
         "alt": "Agentic AI Workshop, photo 13",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2026-agentic-ai-workshop/13-thumb.webp"
       }
     ],
     "needsReview": [
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2026-agentic-ai-workshop/1-thumb.webp"
   },
   {
     "id": "2025-git-github-workshop",
     "title": "Git & GitHub Workshop",
     "year": 2025,
     "eventId": "git-github-2025",
-    "cover": "assets/img/gallery/2025/GitAndGitHub/1.webp",
+    "cover": "img/gallery/2025-git-github-workshop/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2025/GitAndGitHub/1.webp",
+        "file": "img/gallery/2025-git-github-workshop/1.webp",
         "alt": "Git & GitHub Workshop, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-git-github-workshop/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/GitAndGitHub/2.webp",
+        "file": "img/gallery/2025-git-github-workshop/2.webp",
         "alt": "Git & GitHub Workshop, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-git-github-workshop/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/GitAndGitHub/3.webp",
+        "file": "img/gallery/2025-git-github-workshop/3.webp",
         "alt": "Git & GitHub Workshop, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-git-github-workshop/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/GitAndGitHub/4.webp",
+        "file": "img/gallery/2025-git-github-workshop/4.webp",
         "alt": "Git & GitHub Workshop, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-git-github-workshop/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/GitAndGitHub/5.webp",
+        "file": "img/gallery/2025-git-github-workshop/5.webp",
         "alt": "Git & GitHub Workshop, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-git-github-workshop/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/GitAndGitHub/6.webp",
+        "file": "img/gallery/2025-git-github-workshop/6.webp",
         "alt": "Git & GitHub Workshop, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-git-github-workshop/6-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/GitAndGitHub/7.webp",
+        "file": "img/gallery/2025-git-github-workshop/7.webp",
         "alt": "Git & GitHub Workshop, photo 7",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-git-github-workshop/7-thumb.webp"
       }
     ],
     "needsReview": [
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2025-git-github-workshop/1-thumb.webp"
   },
   {
     "id": "2025-web-design-hosting-workshop",
     "title": "Web Design & Hosting Workshop",
     "year": 2025,
     "eventId": "web-design-hosting-2025",
-    "cover": "assets/img/gallery/2025/WebDesignAndHosting/1.webp",
+    "cover": "img/gallery/2025-web-design-hosting-workshop/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2025/WebDesignAndHosting/1.webp",
+        "file": "img/gallery/2025-web-design-hosting-workshop/1.webp",
         "alt": "Web Design & Hosting Workshop, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-web-design-hosting-workshop/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/WebDesignAndHosting/2.webp",
+        "file": "img/gallery/2025-web-design-hosting-workshop/2.webp",
         "alt": "Web Design & Hosting Workshop, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-web-design-hosting-workshop/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/WebDesignAndHosting/3.webp",
+        "file": "img/gallery/2025-web-design-hosting-workshop/3.webp",
         "alt": "Web Design & Hosting Workshop, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-web-design-hosting-workshop/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/WebDesignAndHosting/4.webp",
+        "file": "img/gallery/2025-web-design-hosting-workshop/4.webp",
         "alt": "Web Design & Hosting Workshop, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-web-design-hosting-workshop/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/WebDesignAndHosting/5.webp",
+        "file": "img/gallery/2025-web-design-hosting-workshop/5.webp",
         "alt": "Web Design & Hosting Workshop, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-web-design-hosting-workshop/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/WebDesignAndHosting/6.webp",
+        "file": "img/gallery/2025-web-design-hosting-workshop/6.webp",
         "alt": "Web Design & Hosting Workshop, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-web-design-hosting-workshop/6-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/WebDesignAndHosting/7.webp",
+        "file": "img/gallery/2025-web-design-hosting-workshop/7.webp",
         "alt": "Web Design & Hosting Workshop, photo 7",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-web-design-hosting-workshop/7-thumb.webp"
       }
     ],
     "needsReview": [
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2025-web-design-hosting-workshop/1-thumb.webp"
   },
   {
     "id": "2025-sqlxjdbc-workshop",
     "title": "SQLxJDBC Workshop",
     "year": 2025,
     "eventId": "sql-jdbc-2025",
-    "cover": "assets/img/gallery/2025/SQLxJDBC/1.webp",
+    "cover": "img/gallery/2025-sqlxjdbc-workshop/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2025/SQLxJDBC/1.webp",
+        "file": "img/gallery/2025-sqlxjdbc-workshop/1.webp",
         "alt": "SQLxJDBC Workshop, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-sqlxjdbc-workshop/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/SQLxJDBC/2.webp",
+        "file": "img/gallery/2025-sqlxjdbc-workshop/2.webp",
         "alt": "SQLxJDBC Workshop, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-sqlxjdbc-workshop/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/SQLxJDBC/3.webp",
+        "file": "img/gallery/2025-sqlxjdbc-workshop/3.webp",
         "alt": "SQLxJDBC Workshop, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-sqlxjdbc-workshop/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/SQLxJDBC/4.webp",
+        "file": "img/gallery/2025-sqlxjdbc-workshop/4.webp",
         "alt": "SQLxJDBC Workshop, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-sqlxjdbc-workshop/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/SQLxJDBC/5.webp",
+        "file": "img/gallery/2025-sqlxjdbc-workshop/5.webp",
         "alt": "SQLxJDBC Workshop, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-sqlxjdbc-workshop/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/SQLxJDBC/6.webp",
+        "file": "img/gallery/2025-sqlxjdbc-workshop/6.webp",
         "alt": "SQLxJDBC Workshop, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-sqlxjdbc-workshop/6-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/SQLxJDBC/7.webp",
+        "file": "img/gallery/2025-sqlxjdbc-workshop/7.webp",
         "alt": "SQLxJDBC Workshop, photo 7",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-sqlxjdbc-workshop/7-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/SQLxJDBC/8.webp",
+        "file": "img/gallery/2025-sqlxjdbc-workshop/8.webp",
         "alt": "SQLxJDBC Workshop, photo 8",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-sqlxjdbc-workshop/8-thumb.webp"
       }
     ],
     "needsReview": [
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2025-sqlxjdbc-workshop/1-thumb.webp"
   },
   {
     "id": "2025-generative-ai-automation-tools",
     "title": "Generative AI Automation Tools",
     "year": 2025,
     "eventId": null,
-    "cover": "assets/img/gallery/2025/GenAI/1.webp",
+    "cover": "img/gallery/2025-generative-ai-automation-tools/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2025/GenAI/1.webp",
+        "file": "img/gallery/2025-generative-ai-automation-tools/1.webp",
         "alt": "Generative AI Automation Tools, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-generative-ai-automation-tools/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/GenAI/2.webp",
+        "file": "img/gallery/2025-generative-ai-automation-tools/2.webp",
         "alt": "Generative AI Automation Tools, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-generative-ai-automation-tools/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/GenAI/3.webp",
+        "file": "img/gallery/2025-generative-ai-automation-tools/3.webp",
         "alt": "Generative AI Automation Tools, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-generative-ai-automation-tools/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/GenAI/4.webp",
+        "file": "img/gallery/2025-generative-ai-automation-tools/4.webp",
         "alt": "Generative AI Automation Tools, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-generative-ai-automation-tools/4-thumb.webp"
       }
     ],
     "needsReview": [
       "event not certain; confirm",
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2025-generative-ai-automation-tools/1-thumb.webp"
   },
   {
     "id": "2025-brainwave-roulette",
     "title": "Brainwave Roulette",
     "year": 2025,
     "eventId": "brainwave-roulette-2025",
-    "cover": "assets/img/gallery/2025/Brainwave Roulette/1.webp",
+    "cover": "img/gallery/2025-brainwave-roulette/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2025/Brainwave Roulette/1.webp",
+        "file": "img/gallery/2025-brainwave-roulette/1.webp",
         "alt": "Brainwave Roulette, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-brainwave-roulette/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Brainwave Roulette/2.webp",
+        "file": "img/gallery/2025-brainwave-roulette/2.webp",
         "alt": "Brainwave Roulette, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-brainwave-roulette/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Brainwave Roulette/3.webp",
+        "file": "img/gallery/2025-brainwave-roulette/3.webp",
         "alt": "Brainwave Roulette, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-brainwave-roulette/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Brainwave Roulette/4.webp",
+        "file": "img/gallery/2025-brainwave-roulette/4.webp",
         "alt": "Brainwave Roulette, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-brainwave-roulette/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Brainwave Roulette/5.webp",
+        "file": "img/gallery/2025-brainwave-roulette/5.webp",
         "alt": "Brainwave Roulette, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-brainwave-roulette/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Brainwave Roulette/6.webp",
+        "file": "img/gallery/2025-brainwave-roulette/6.webp",
         "alt": "Brainwave Roulette, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-brainwave-roulette/6-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Brainwave Roulette/7.webp",
+        "file": "img/gallery/2025-brainwave-roulette/7.webp",
         "alt": "Brainwave Roulette, photo 7",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-brainwave-roulette/7-thumb.webp"
       }
     ],
     "needsReview": [
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2025-brainwave-roulette/1-thumb.webp"
   },
   {
     "id": "2025-canva",
     "title": "Canva",
     "year": 2025,
     "eventId": null,
-    "cover": "assets/img/gallery/2025/Canva/1.webp",
+    "cover": "img/gallery/2025-canva/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2025/Canva/1.webp",
+        "file": "img/gallery/2025-canva/1.webp",
         "alt": "Canva, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-canva/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Canva/2.webp",
+        "file": "img/gallery/2025-canva/2.webp",
         "alt": "Canva, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-canva/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Canva/3.webp",
+        "file": "img/gallery/2025-canva/3.webp",
         "alt": "Canva, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-canva/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Canva/4.webp",
+        "file": "img/gallery/2025-canva/4.webp",
         "alt": "Canva, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-canva/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Canva/5.webp",
+        "file": "img/gallery/2025-canva/5.webp",
         "alt": "Canva, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-canva/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Canva/6.webp",
+        "file": "img/gallery/2025-canva/6.webp",
         "alt": "Canva, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-canva/6-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Canva/7.webp",
+        "file": "img/gallery/2025-canva/7.webp",
         "alt": "Canva, photo 7",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-canva/7-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Canva/8.webp",
+        "file": "img/gallery/2025-canva/8.webp",
         "alt": "Canva, photo 8",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-canva/8-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Canva/9.webp",
+        "file": "img/gallery/2025-canva/9.webp",
         "alt": "Canva, photo 9",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-canva/9-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Canva/10.webp",
+        "file": "img/gallery/2025-canva/10.webp",
         "alt": "Canva, photo 10",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-canva/10-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Canva/11.webp",
+        "file": "img/gallery/2025-canva/11.webp",
         "alt": "Canva, photo 11",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-canva/11-thumb.webp"
       }
     ],
     "needsReview": [
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2025-canva/1-thumb.webp"
   },
   {
     "id": "2025-prompt-engineering",
     "title": "Prompt Engineering",
     "year": 2025,
     "eventId": "prompt-engineering-2025",
-    "cover": "assets/img/gallery/2025/Prompt Engineering/1.webp",
+    "cover": "img/gallery/2025-prompt-engineering/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2025/Prompt Engineering/1.webp",
+        "file": "img/gallery/2025-prompt-engineering/1.webp",
         "alt": "Prompt Engineering, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-prompt-engineering/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Prompt Engineering/2.webp",
+        "file": "img/gallery/2025-prompt-engineering/2.webp",
         "alt": "Prompt Engineering, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-prompt-engineering/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Prompt Engineering/3.webp",
+        "file": "img/gallery/2025-prompt-engineering/3.webp",
         "alt": "Prompt Engineering, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-prompt-engineering/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Prompt Engineering/4.webp",
+        "file": "img/gallery/2025-prompt-engineering/4.webp",
         "alt": "Prompt Engineering, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-prompt-engineering/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Prompt Engineering/5.webp",
+        "file": "img/gallery/2025-prompt-engineering/5.webp",
         "alt": "Prompt Engineering, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-prompt-engineering/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Prompt Engineering/6.webp",
+        "file": "img/gallery/2025-prompt-engineering/6.webp",
         "alt": "Prompt Engineering, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-prompt-engineering/6-thumb.webp"
       }
     ],
     "needsReview": [
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2025-prompt-engineering/1-thumb.webp"
   },
   {
     "id": "2025-bootstrap-and-tailwind-workshop",
     "title": "Bootstrap and Tailwind Workshop",
     "year": 2025,
     "eventId": "bootstrap-tailwind-2025",
-    "cover": "assets/img/gallery/2025/Bootstrap and Tailwind/1.webp",
+    "cover": "img/gallery/2025-bootstrap-and-tailwind-workshop/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2025/Bootstrap and Tailwind/1.webp",
+        "file": "img/gallery/2025-bootstrap-and-tailwind-workshop/1.webp",
         "alt": "Bootstrap and Tailwind Workshop, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-bootstrap-and-tailwind-workshop/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Bootstrap and Tailwind/2.webp",
+        "file": "img/gallery/2025-bootstrap-and-tailwind-workshop/2.webp",
         "alt": "Bootstrap and Tailwind Workshop, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-bootstrap-and-tailwind-workshop/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Bootstrap and Tailwind/3.webp",
+        "file": "img/gallery/2025-bootstrap-and-tailwind-workshop/3.webp",
         "alt": "Bootstrap and Tailwind Workshop, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-bootstrap-and-tailwind-workshop/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Bootstrap and Tailwind/4.webp",
+        "file": "img/gallery/2025-bootstrap-and-tailwind-workshop/4.webp",
         "alt": "Bootstrap and Tailwind Workshop, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-bootstrap-and-tailwind-workshop/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Bootstrap and Tailwind/5.webp",
+        "file": "img/gallery/2025-bootstrap-and-tailwind-workshop/5.webp",
         "alt": "Bootstrap and Tailwind Workshop, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-bootstrap-and-tailwind-workshop/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Bootstrap and Tailwind/6.webp",
+        "file": "img/gallery/2025-bootstrap-and-tailwind-workshop/6.webp",
         "alt": "Bootstrap and Tailwind Workshop, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-bootstrap-and-tailwind-workshop/6-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Bootstrap and Tailwind/7.webp",
+        "file": "img/gallery/2025-bootstrap-and-tailwind-workshop/7.webp",
         "alt": "Bootstrap and Tailwind Workshop, photo 7",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-bootstrap-and-tailwind-workshop/7-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Bootstrap and Tailwind/8.webp",
+        "file": "img/gallery/2025-bootstrap-and-tailwind-workshop/8.webp",
         "alt": "Bootstrap and Tailwind Workshop, photo 8",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-bootstrap-and-tailwind-workshop/8-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Bootstrap and Tailwind/9.webp",
+        "file": "img/gallery/2025-bootstrap-and-tailwind-workshop/9.webp",
         "alt": "Bootstrap and Tailwind Workshop, photo 9",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-bootstrap-and-tailwind-workshop/9-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2025/Bootstrap and Tailwind/10.webp",
+        "file": "img/gallery/2025-bootstrap-and-tailwind-workshop/10.webp",
         "alt": "Bootstrap and Tailwind Workshop, photo 10",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2025-bootstrap-and-tailwind-workshop/10-thumb.webp"
       }
     ],
     "needsReview": [
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2025-bootstrap-and-tailwind-workshop/1-thumb.webp"
   },
   {
     "id": "2024-git-github-workshop",
     "title": "Git & GitHub Workshop",
     "year": 2024,
     "eventId": "git-github-2024",
-    "cover": "assets/img/gallery/2024/GitandGithub/node_2024 (1).webp",
+    "cover": "img/gallery/2024-git-github-workshop/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (1).webp",
+        "file": "img/gallery/2024-git-github-workshop/1.webp",
         "alt": "Git & GitHub Workshop, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (2).webp",
+        "file": "img/gallery/2024-git-github-workshop/2.webp",
         "alt": "Git & GitHub Workshop, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (3).webp",
+        "file": "img/gallery/2024-git-github-workshop/3.webp",
         "alt": "Git & GitHub Workshop, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (4).webp",
+        "file": "img/gallery/2024-git-github-workshop/4.webp",
         "alt": "Git & GitHub Workshop, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (5).webp",
+        "file": "img/gallery/2024-git-github-workshop/5.webp",
         "alt": "Git & GitHub Workshop, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (6).webp",
+        "file": "img/gallery/2024-git-github-workshop/6.webp",
         "alt": "Git & GitHub Workshop, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/6-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (7).webp",
+        "file": "img/gallery/2024-git-github-workshop/7.webp",
         "alt": "Git & GitHub Workshop, photo 7",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/7-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (8).webp",
+        "file": "img/gallery/2024-git-github-workshop/8.webp",
         "alt": "Git & GitHub Workshop, photo 8",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/8-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (9).webp",
+        "file": "img/gallery/2024-git-github-workshop/9.webp",
         "alt": "Git & GitHub Workshop, photo 9",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/9-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (10).webp",
+        "file": "img/gallery/2024-git-github-workshop/10.webp",
         "alt": "Git & GitHub Workshop, photo 10",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/10-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (11).webp",
+        "file": "img/gallery/2024-git-github-workshop/11.webp",
         "alt": "Git & GitHub Workshop, photo 11",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/11-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (12).webp",
+        "file": "img/gallery/2024-git-github-workshop/12.webp",
         "alt": "Git & GitHub Workshop, photo 12",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/12-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (13).webp",
+        "file": "img/gallery/2024-git-github-workshop/13.webp",
         "alt": "Git & GitHub Workshop, photo 13",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/13-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GitandGithub/node_2024 (14).webp",
+        "file": "img/gallery/2024-git-github-workshop/14.webp",
         "alt": "Git & GitHub Workshop, photo 14",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-git-github-workshop/14-thumb.webp"
       }
     ],
     "needsReview": [
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2024-git-github-workshop/1-thumb.webp"
   },
   {
     "id": "2024-nextcloud",
     "title": "NextCloud",
     "year": 2024,
     "eventId": "nextcloud-2024",
-    "cover": "assets/img/gallery/2024/NextCloud/node_2024 (1).webp",
+    "cover": "img/gallery/2024-nextcloud/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2024/NextCloud/node_2024 (1).webp",
+        "file": "img/gallery/2024-nextcloud/1.webp",
         "alt": "NextCloud, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-nextcloud/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/NextCloud/node_2024 (2).webp",
+        "file": "img/gallery/2024-nextcloud/2.webp",
         "alt": "NextCloud, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-nextcloud/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/NextCloud/node_2024 (3).webp",
+        "file": "img/gallery/2024-nextcloud/3.webp",
         "alt": "NextCloud, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-nextcloud/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/NextCloud/node_2024 (4).webp",
+        "file": "img/gallery/2024-nextcloud/4.webp",
         "alt": "NextCloud, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-nextcloud/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/NextCloud/node_2024 (5).webp",
+        "file": "img/gallery/2024-nextcloud/5.webp",
         "alt": "NextCloud, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-nextcloud/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/NextCloud/node_2024 (6).webp",
+        "file": "img/gallery/2024-nextcloud/6.webp",
         "alt": "NextCloud, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-nextcloud/6-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/NextCloud/node_2024 (7).webp",
+        "file": "img/gallery/2024-nextcloud/7.webp",
         "alt": "NextCloud, photo 7",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-nextcloud/7-thumb.webp"
       }
     ],
     "needsReview": [
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2024-nextcloud/1-thumb.webp"
   },
   {
     "id": "2024-web-development-series",
     "title": "Web Development Series",
     "year": 2024,
     "eventId": "web-development-series-2024",
-    "cover": "assets/img/gallery/2024/WebDev/node_2024 (1).webp",
+    "cover": "img/gallery/2024-web-development-series/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2024/WebDev/node_2024 (1).webp",
+        "file": "img/gallery/2024-web-development-series/1.webp",
         "alt": "Web Development Series, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-web-development-series/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/WebDev/node_2024 (2).webp",
+        "file": "img/gallery/2024-web-development-series/2.webp",
         "alt": "Web Development Series, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-web-development-series/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/WebDev/node_2024 (3).webp",
+        "file": "img/gallery/2024-web-development-series/3.webp",
         "alt": "Web Development Series, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-web-development-series/3-thumb.webp"
       }
     ],
     "needsReview": [
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2024-web-development-series/1-thumb.webp"
   },
   {
     "id": "2024-generative-ai-workshop",
     "title": "Generative AI Workshop",
     "year": 2024,
     "eventId": "generative-ai-2024",
-    "cover": "assets/img/gallery/2024/GenAI/node_2024 (1).gif",
+    "cover": "img/gallery/2024-generative-ai-workshop/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2024/GenAI/node_2024 (1).gif",
+        "file": "img/gallery/2024-generative-ai-workshop/1.webp",
         "alt": "Generative AI Workshop, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-generative-ai-workshop/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GenAI/node_2024 (1).webp",
+        "file": "img/gallery/2024-generative-ai-workshop/2.webp",
         "alt": "Generative AI Workshop, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-generative-ai-workshop/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GenAI/node_2024 (2).webp",
+        "file": "img/gallery/2024-generative-ai-workshop/3.webp",
         "alt": "Generative AI Workshop, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-generative-ai-workshop/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GenAI/node_2024 (3).webp",
+        "file": "img/gallery/2024-generative-ai-workshop/4.webp",
         "alt": "Generative AI Workshop, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-generative-ai-workshop/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GenAI/node_2024 (4).webp",
+        "file": "img/gallery/2024-generative-ai-workshop/5.webp",
         "alt": "Generative AI Workshop, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-generative-ai-workshop/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GenAI/node_2024 (5).webp",
+        "file": "img/gallery/2024-generative-ai-workshop/6.webp",
         "alt": "Generative AI Workshop, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-generative-ai-workshop/6-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GenAI/node_2024 (6).webp",
+        "file": "img/gallery/2024-generative-ai-workshop/7.webp",
         "alt": "Generative AI Workshop, photo 7",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-generative-ai-workshop/7-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2024/GenAI/node_2024 (7).webp",
+        "file": "img/gallery/2024-generative-ai-workshop/8.webp",
         "alt": "Generative AI Workshop, photo 8",
-        "caption": null
-      },
-      {
-        "file": "assets/img/gallery/2024/GenAI/node_2024 (8).webp",
-        "alt": "Generative AI Workshop, photo 9",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2024-generative-ai-workshop/8-thumb.webp"
       }
     ],
     "needsReview": [
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2024-generative-ai-workshop/1-thumb.webp"
   },
   {
     "id": "2023-dall-e-2-workshop",
     "title": "DALL-E 2 Workshop",
     "year": 2023,
     "eventId": "dall-e-2-workshop-2023",
-    "cover": "assets/img/gallery/2023/node1_2023.webp",
+    "cover": "img/gallery/2023-dall-e-2-workshop/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2023/node1_2023.webp",
+        "file": "img/gallery/2023-dall-e-2-workshop/1.webp",
         "alt": "DALL-E 2 Workshop, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-dall-e-2-workshop/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2023/node2_2023.webp",
+        "file": "img/gallery/2023-dall-e-2-workshop/2.webp",
         "alt": "DALL-E 2 Workshop, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-dall-e-2-workshop/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2023/node3_2023.webp",
+        "file": "img/gallery/2023-dall-e-2-workshop/3.webp",
         "alt": "DALL-E 2 Workshop, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-dall-e-2-workshop/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2023/node4_2023.webp",
+        "file": "img/gallery/2023-dall-e-2-workshop/4.webp",
         "alt": "DALL-E 2 Workshop, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-dall-e-2-workshop/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2023/node5_2023.webp",
+        "file": "img/gallery/2023-dall-e-2-workshop/5.webp",
         "alt": "DALL-E 2 Workshop, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-dall-e-2-workshop/5-thumb.webp"
       }
     ],
     "needsReview": [
       "grouped by file name; confirm event",
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2023-dall-e-2-workshop/1-thumb.webp"
   },
   {
     "id": "2023-paging-for-csi",
     "title": "Paging for CSI",
     "year": 2023,
     "eventId": "paging-for-csi-2023",
-    "cover": "assets/img/gallery/2023/Paging1_2023.webp",
+    "cover": "img/gallery/2023-paging-for-csi/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2023/Paging1_2023.webp",
+        "file": "img/gallery/2023-paging-for-csi/1.webp",
         "alt": "Paging for CSI, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-paging-for-csi/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2023/Paging2_2023.webp",
+        "file": "img/gallery/2023-paging-for-csi/2.webp",
         "alt": "Paging for CSI, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-paging-for-csi/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2023/Paging3_2023.webp",
+        "file": "img/gallery/2023-paging-for-csi/3.webp",
         "alt": "Paging for CSI, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-paging-for-csi/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2023/Paging4_2023.webp",
+        "file": "img/gallery/2023-paging-for-csi/4.webp",
         "alt": "Paging for CSI, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-paging-for-csi/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2023/Paging5_2023.webp",
+        "file": "img/gallery/2023-paging-for-csi/5.webp",
         "alt": "Paging for CSI, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-paging-for-csi/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2023/Paging6_2023.webp",
+        "file": "img/gallery/2023-paging-for-csi/6.webp",
         "alt": "Paging for CSI, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-paging-for-csi/6-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2023/Paging7_2023.webp",
+        "file": "img/gallery/2023-paging-for-csi/7.webp",
         "alt": "Paging for CSI, photo 7",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-paging-for-csi/7-thumb.webp"
       }
     ],
     "needsReview": [
       "grouped by file name; confirm event",
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2023-paging-for-csi/1-thumb.webp"
   },
   {
     "id": "2023-spark-ar-workshop",
     "title": "Spark AR Workshop",
     "year": 2023,
     "eventId": "spark-ar-2023",
-    "cover": "assets/img/gallery/2023/sparkAR_2023.webp",
+    "cover": "img/gallery/2023-spark-ar-workshop/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2023/sparkAR_2023.webp",
+        "file": "img/gallery/2023-spark-ar-workshop/1.webp",
         "alt": "Spark AR Workshop, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-spark-ar-workshop/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2023/sparkAR1_2023.webp",
+        "file": "img/gallery/2023-spark-ar-workshop/2.webp",
         "alt": "Spark AR Workshop, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-spark-ar-workshop/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2023/sparkAR2_2023.webp",
+        "file": "img/gallery/2023-spark-ar-workshop/3.webp",
         "alt": "Spark AR Workshop, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2023-spark-ar-workshop/3-thumb.webp"
       }
     ],
     "needsReview": [
       "grouped by file name; confirm event",
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2023-spark-ar-workshop/1-thumb.webp"
   },
   {
     "id": "2022-mic-check",
     "title": "Mic Check",
     "year": 2022,
     "eventId": "mic-check-2022",
-    "cover": "assets/img/gallery/2022/mic-check1_2022.webp",
+    "cover": "img/gallery/2022-mic-check/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2022/mic-check1_2022.webp",
+        "file": "img/gallery/2022-mic-check/1.webp",
         "alt": "Mic Check, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mic-check/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mic-check2_2022.webp",
+        "file": "img/gallery/2022-mic-check/2.webp",
         "alt": "Mic Check, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mic-check/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mic-check3_2022.webp",
+        "file": "img/gallery/2022-mic-check/3.webp",
         "alt": "Mic Check, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mic-check/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mic-check4_2022.webp",
+        "file": "img/gallery/2022-mic-check/4.webp",
         "alt": "Mic Check, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mic-check/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mic-check5_2022.webp",
+        "file": "img/gallery/2022-mic-check/5.webp",
         "alt": "Mic Check, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mic-check/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mic-check6_2022.webp",
+        "file": "img/gallery/2022-mic-check/6.webp",
         "alt": "Mic Check, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mic-check/6-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mic-check7_2022.webp",
+        "file": "img/gallery/2022-mic-check/7.webp",
         "alt": "Mic Check, photo 7",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mic-check/7-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mic-check8_2022.webp",
+        "file": "img/gallery/2022-mic-check/8.webp",
         "alt": "Mic Check, photo 8",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mic-check/8-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mic-check9_2022.webp",
+        "file": "img/gallery/2022-mic-check/9.webp",
         "alt": "Mic Check, photo 9",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mic-check/9-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mic-check10_2022.webp",
+        "file": "img/gallery/2022-mic-check/10.webp",
         "alt": "Mic Check, photo 10",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mic-check/10-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mic-check11_2022.webp",
+        "file": "img/gallery/2022-mic-check/11.webp",
         "alt": "Mic Check, photo 11",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mic-check/11-thumb.webp"
       }
     ],
     "needsReview": [
       "grouped by file name; confirm event",
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2022-mic-check/1-thumb.webp"
   },
   {
     "id": "2022-mumbai-hackathon",
     "title": "Mumbai Hackathon",
     "year": 2022,
     "eventId": null,
-    "cover": "assets/img/gallery/2022/mum-hack1-2022.webp",
+    "cover": "img/gallery/2022-mumbai-hackathon/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/2022/mum-hack1-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/1.webp",
         "alt": "Mumbai Hackathon, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack3-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/2.webp",
         "alt": "Mumbai Hackathon, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack4-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/3.webp",
         "alt": "Mumbai Hackathon, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/3-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack5-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/4.webp",
         "alt": "Mumbai Hackathon, photo 4",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/4-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack6-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/5.webp",
         "alt": "Mumbai Hackathon, photo 5",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/5-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack7-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/6.webp",
         "alt": "Mumbai Hackathon, photo 6",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/6-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack8-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/7.webp",
         "alt": "Mumbai Hackathon, photo 7",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/7-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack11-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/8.webp",
         "alt": "Mumbai Hackathon, photo 8",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/8-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack12-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/9.webp",
         "alt": "Mumbai Hackathon, photo 9",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/9-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack25-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/10.webp",
         "alt": "Mumbai Hackathon, photo 10",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/10-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack26-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/11.webp",
         "alt": "Mumbai Hackathon, photo 11",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/11-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack29-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/12.webp",
         "alt": "Mumbai Hackathon, photo 12",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/12-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack33-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/13.webp",
         "alt": "Mumbai Hackathon, photo 13",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/13-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack36-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/14.webp",
         "alt": "Mumbai Hackathon, photo 14",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/14-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack37-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/15.webp",
         "alt": "Mumbai Hackathon, photo 15",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/15-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/2022/mum-hack38-2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/16.webp",
         "alt": "Mumbai Hackathon, photo 16",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/16-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/hackathon_2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/17.webp",
         "alt": "Mumbai Hackathon, photo 17",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/17-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/hackthon1_2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/18.webp",
         "alt": "Mumbai Hackathon, photo 18",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/18-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/mu_2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/19.webp",
         "alt": "Mumbai Hackathon, photo 19",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/19-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/mumbaihackathon_2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/20.webp",
         "alt": "Mumbai Hackathon, photo 20",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/20-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/hackathon2_2022.webp",
+        "file": "img/gallery/2022-mumbai-hackathon/21.webp",
         "alt": "Mumbai Hackathon, photo 21",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-mumbai-hackathon/21-thumb.webp"
       }
     ],
     "needsReview": [
       "grouped by file name; confirm event",
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2022-mumbai-hackathon/1-thumb.webp"
   },
   {
     "id": "2022-engineer-s-day",
     "title": "Engineer's Day",
     "year": 2022,
     "eventId": "engineers-day-2022",
-    "cover": "assets/img/gallery/engday_2022.webp",
+    "cover": "img/gallery/2022-engineer-s-day/1.webp",
     "images": [
       {
-        "file": "assets/img/gallery/engday_2022.webp",
+        "file": "img/gallery/2022-engineer-s-day/1.webp",
         "alt": "Engineer's Day, photo 1",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-engineer-s-day/1-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/enginnersday1_2022.webp",
+        "file": "img/gallery/2022-engineer-s-day/2.webp",
         "alt": "Engineer's Day, photo 2",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-engineer-s-day/2-thumb.webp"
       },
       {
-        "file": "assets/img/gallery/engineeday_2022.webp",
+        "file": "img/gallery/2022-engineer-s-day/3.webp",
         "alt": "Engineer's Day, photo 3",
-        "caption": null
+        "caption": null,
+        "thumb": "img/gallery/2022-engineer-s-day/3-thumb.webp"
       }
     ],
     "needsReview": [
       "grouped by file name; confirm event",
       "link to an event"
-    ]
+    ],
+    "coverThumb": "img/gallery/2022-engineer-s-day/1-thumb.webp"
   }
 ]
