@@ -136,3 +136,4 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .tape, .tabs a { transition: none; }
 }
+[hidden] { display: none !important; }
