@@ -85,9 +85,6 @@
         "thumb": "img/gallery/2026-agentic-ai-workshop/13-thumb.webp"
       }
     ],
-    "needsReview": [
-      "link to an event"
-    ],
     "coverThumb": "img/gallery/2026-agentic-ai-workshop/1-thumb.webp"
   },
   {
@@ -140,9 +137,6 @@
         "thumb": "img/gallery/2025-git-github-workshop/7-thumb.webp"
       }
     ],
-    "needsReview": [
-      "link to an event"
-    ],
     "coverThumb": "img/gallery/2025-git-github-workshop/1-thumb.webp"
   },
   {
@@ -194,9 +188,6 @@
         "caption": null,
         "thumb": "img/gallery/2025-web-design-hosting-workshop/7-thumb.webp"
       }
-    ],
-    "needsReview": [
-      "link to an event"
     ],
     "coverThumb": "img/gallery/2025-web-design-hosting-workshop/1-thumb.webp"
   },
@@ -256,9 +247,6 @@
         "thumb": "img/gallery/2025-sqlxjdbc-workshop/8-thumb.webp"
       }
     ],
-    "needsReview": [
-      "link to an event"
-    ],
     "coverThumb": "img/gallery/2025-sqlxjdbc-workshop/1-thumb.webp"
   },
   {
@@ -292,10 +280,6 @@
         "caption": null,
         "thumb": "img/gallery/2025-generative-ai-automation-tools/4-thumb.webp"
       }
-    ],
-    "needsReview": [
-      "event not certain; confirm",
-      "link to an event"
     ],
     "coverThumb": "img/gallery/2025-generative-ai-automation-tools/1-thumb.webp"
   },
@@ -348,9 +332,6 @@
         "caption": null,
         "thumb": "img/gallery/2025-brainwave-roulette/7-thumb.webp"
       }
-    ],
-    "needsReview": [
-      "link to an event"
     ],
     "coverThumb": "img/gallery/2025-brainwave-roulette/1-thumb.webp"
   },
@@ -428,9 +409,6 @@
         "thumb": "img/gallery/2025-canva/11-thumb.webp"
       }
     ],
-    "needsReview": [
-      "link to an event"
-    ],
     "coverThumb": "img/gallery/2025-canva/1-thumb.webp"
   },
   {
@@ -476,9 +454,6 @@
         "caption": null,
         "thumb": "img/gallery/2025-prompt-engineering/6-thumb.webp"
       }
-    ],
-    "needsReview": [
-      "link to an event"
     ],
     "coverThumb": "img/gallery/2025-prompt-engineering/1-thumb.webp"
   },
@@ -549,9 +524,6 @@
         "caption": null,
         "thumb": "img/gallery/2025-bootstrap-and-tailwind-workshop/10-thumb.webp"
       }
-    ],
-    "needsReview": [
-      "link to an event"
     ],
     "coverThumb": "img/gallery/2025-bootstrap-and-tailwind-workshop/1-thumb.webp"
   },
@@ -647,9 +619,6 @@
         "thumb": "img/gallery/2024-git-github-workshop/14-thumb.webp"
       }
     ],
-    "needsReview": [
-      "link to an event"
-    ],
     "coverThumb": "img/gallery/2024-git-github-workshop/1-thumb.webp"
   },
   {
@@ -702,9 +671,6 @@
         "thumb": "img/gallery/2024-nextcloud/7-thumb.webp"
       }
     ],
-    "needsReview": [
-      "link to an event"
-    ],
     "coverThumb": "img/gallery/2024-nextcloud/1-thumb.webp"
   },
   {
@@ -732,9 +698,6 @@
         "caption": null,
         "thumb": "img/gallery/2024-web-development-series/3-thumb.webp"
       }
-    ],
-    "needsReview": [
-      "link to an event"
     ],
     "coverThumb": "img/gallery/2024-web-development-series/1-thumb.webp"
   },
@@ -794,9 +757,6 @@
         "thumb": "img/gallery/2024-generative-ai-workshop/8-thumb.webp"
       }
     ],
-    "needsReview": [
-      "link to an event"
-    ],
     "coverThumb": "img/gallery/2024-generative-ai-workshop/1-thumb.webp"
   },
   {
@@ -836,10 +796,6 @@
         "caption": null,
         "thumb": "img/gallery/2023-dall-e-2-workshop/5-thumb.webp"
       }
-    ],
-    "needsReview": [
-      "grouped by file name; confirm event",
-      "link to an event"
     ],
     "coverThumb": "img/gallery/2023-dall-e-2-workshop/1-thumb.webp"
   },
@@ -893,10 +849,6 @@
         "thumb": "img/gallery/2023-paging-for-csi/7-thumb.webp"
       }
     ],
-    "needsReview": [
-      "grouped by file name; confirm event",
-      "link to an event"
-    ],
     "coverThumb": "img/gallery/2023-paging-for-csi/1-thumb.webp"
   },
   {
@@ -924,10 +876,6 @@
         "caption": null,
         "thumb": "img/gallery/2023-spark-ar-workshop/3-thumb.webp"
       }
-    ],
-    "needsReview": [
-      "grouped by file name; confirm event",
-      "link to an event"
     ],
     "coverThumb": "img/gallery/2023-spark-ar-workshop/1-thumb.webp"
   },
@@ -1004,10 +952,6 @@
         "caption": null,
         "thumb": "img/gallery/2022-mic-check/11-thumb.webp"
       }
-    ],
-    "needsReview": [
-      "grouped by file name; confirm event",
-      "link to an event"
     ],
     "coverThumb": "img/gallery/2022-mic-check/1-thumb.webp"
   },
@@ -1145,10 +1089,6 @@
         "thumb": "img/gallery/2022-mumbai-hackathon/21-thumb.webp"
       }
     ],
-    "needsReview": [
-      "grouped by file name; confirm event",
-      "link to an event"
-    ],
     "coverThumb": "img/gallery/2022-mumbai-hackathon/1-thumb.webp"
   },
   {
@@ -1176,10 +1116,6 @@
         "caption": null,
         "thumb": "img/gallery/2022-engineer-s-day/3-thumb.webp"
       }
-    ],
-    "needsReview": [
-      "grouped by file name; confirm event",
-      "link to an event"
     ],
     "coverThumb": "img/gallery/2022-engineer-s-day/1-thumb.webp"
   }

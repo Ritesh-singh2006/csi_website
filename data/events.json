@@ -25,10 +25,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/Version Control System.html",
-    "needsReview": [
-      "speakersText: navigation or label text removed"
-    ]
+    "legacy": "events_pages/Version Control System.html"
   },
   {
     "id": "ai-blockchain-2025",
@@ -55,12 +52,7 @@
     "legacyAlternates": {
       "pageDate": "2020-08-04"
     },
-    "legacy": "events_pages/AI_Blockchain_2025.html",
-    "needsReview": [
-      "venue: navigation or label text removed",
-      "speakers: none found in legacy text",
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/AI_Blockchain_2025.html"
   },
   {
     "id": "agentic-ai-2026",
@@ -87,10 +79,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/AgenticAI26.html",
-    "needsReview": [
-      "speakersText: navigation or label text removed"
-    ]
+    "legacy": "events_pages/AgenticAI26.html"
   },
   {
     "id": "bootstrap-tailwind-2025",
@@ -118,10 +107,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/Bootstrap and Tailwind 2025.html",
-    "needsReview": [
-      "speakersText: navigation or label text removed"
-    ]
+    "legacy": "events_pages/Bootstrap and Tailwind 2025.html"
   },
   {
     "id": "brainwave-roulette-2025",
@@ -146,11 +132,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/Brainwave Roulette.html",
-    "needsReview": [
-      "venue: navigation or label text removed",
-      "speakers: none found in legacy text"
-    ]
+    "legacy": "events_pages/Brainwave Roulette.html"
   },
   {
     "id": "canva-2025",
@@ -177,11 +159,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/Canva_25-26.html",
-    "needsReview": [
-      "venue: set from owner's report details",
-      "speakersText: navigation or label text removed"
-    ]
+    "legacy": "events_pages/Canva_25-26.html"
   },
   {
     "id": "canva-bootcamp-2025",
@@ -208,10 +186,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/Canva_Bootcamp_2025.html",
-    "needsReview": [
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/Canva_Bootcamp_2025.html"
   },
   {
     "id": "generative-ai-2025",
@@ -238,10 +213,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/Gen_AI_2025.html",
-    "needsReview": [
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/Gen_AI_2025.html"
   },
   {
     "id": "generative-ai-automation-tools-2025",
@@ -268,10 +240,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/Gen_AI_25-26.html",
-    "needsReview": [
-      "speakersText: navigation or label text removed"
-    ]
+    "legacy": "events_pages/Gen_AI_25-26.html"
   },
   {
     "id": "prompt-engineering-2025",
@@ -299,10 +268,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/Prompt_Engineering_2025.html",
-    "needsReview": [
-      "speakersText: navigation or label text removed"
-    ]
+    "legacy": "events_pages/Prompt_Engineering_2025.html"
   },
   {
     "id": "code-premier-league-2019",
@@ -327,12 +293,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/codepremier.html",
-    "needsReview": [
-      "time: navigation or label text removed",
-      "speakers: none found in legacy text",
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/codepremier.html"
   },
   {
     "id": "csi-flix-2022",
@@ -358,11 +319,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/csi-flix.html",
-    "needsReview": [
-      "venue: navigation or label text removed",
-      "speakers: none found in legacy text"
-    ]
+    "legacy": "events_pages/csi-flix.html"
   },
   {
     "id": "cyber-security-ethical-hacking-2019",
@@ -391,10 +348,7 @@
     "legacyAlternates": {
       "pageDate": "2018-07-10"
     },
-    "legacy": "events_pages/cyber&hacking.html",
-    "needsReview": [
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/cyber&hacking.html"
   },
   {
     "id": "cyber-security-2018",
@@ -422,11 +376,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/cybersecurity.html",
-    "needsReview": [
-      "speakersText: navigation or label text removed",
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/cybersecurity.html"
   },
   {
     "id": "dall-e-2-workshop-2023",
@@ -451,11 +401,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/dalle2_workshop.html",
-    "needsReview": [
-      "venue: navigation or label text removed",
-      "speakers: none found in legacy text"
-    ]
+    "legacy": "events_pages/dalle2_workshop.html"
   },
   {
     "id": "data-analytics-iot-2020",
@@ -482,10 +428,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/dataanalytics.html",
-    "needsReview": [
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/dataanalytics.html"
   },
   {
     "id": "easycode-2019",
@@ -512,12 +455,7 @@
     "legacyAlternates": {
       "pageDate": "2019-09-09"
     },
-    "legacy": "events_pages/easycode.html",
-    "needsReview": [
-      "time: navigation or label text removed",
-      "speakers: none found in legacy text",
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/easycode.html"
   },
   {
     "id": "engineers-day-2022",
@@ -544,11 +482,7 @@
     "legacyAlternates": {
       "pageDate": "2020-09-15"
     },
-    "legacy": "events_pages/eng-day.html",
-    "needsReview": [
-      "venue: navigation or label text removed",
-      "speakers: none found in legacy text"
-    ]
+    "legacy": "events_pages/eng-day.html"
   },
   {
     "id": "ethical-hacking-2018",
@@ -573,12 +507,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/ethicalhacking.html",
-    "needsReview": [
-      "venue: navigation or label text removed",
-      "speakers: none found in legacy text",
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/ethicalhacking.html"
   },
   {
     "id": "game-development-2018",
@@ -604,11 +533,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/gamedev.html",
-    "needsReview": [
-      "speakers: none found in legacy text",
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/gamedev.html"
   },
   {
     "id": "generative-ai-2024",
@@ -635,10 +560,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/genAI.html",
-    "needsReview": [
-      "venue: set from owner's report details"
-    ]
+    "legacy": "events_pages/genAI.html"
   },
   {
     "id": "git-github-2022",
@@ -665,11 +587,7 @@
     "legacyAlternates": {
       "pageDate": "2020-08-04"
     },
-    "legacy": "events_pages/git.html",
-    "needsReview": [
-      "venue: navigation or label text removed",
-      "speakers: none found in legacy text"
-    ]
+    "legacy": "events_pages/git.html"
   },
   {
     "id": "git-github-2023",
@@ -694,11 +612,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/git23.html",
-    "needsReview": [
-      "venue: navigation or label text removed",
-      "speakers: none found in legacy text"
-    ]
+    "legacy": "events_pages/git23.html"
   },
   {
     "id": "git-github-2024",
@@ -723,11 +637,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/git24.html",
-    "needsReview": [
-      "venue: navigation or label text removed",
-      "speakers: none found in legacy text"
-    ]
+    "legacy": "events_pages/git24.html"
   },
   {
     "id": "git-github-2025",
@@ -755,10 +665,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/git25.html",
-    "needsReview": [
-      "speakersText: navigation or label text removed"
-    ]
+    "legacy": "events_pages/git25.html"
   },
   {
     "id": "joomla-2020",
@@ -785,10 +692,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/joomla.html",
-    "needsReview": [
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/joomla.html"
   },
   {
     "id": "pc-assembly-linux-2019",
@@ -813,11 +717,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/linuxworkshop.html",
-    "needsReview": [
-      "speakers: none found in legacy text",
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/linuxworkshop.html"
   },
   {
     "id": "mathematics-for-ai-2020",
@@ -844,10 +744,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/mathforAI.html",
-    "needsReview": [
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/mathforAI.html"
   },
   {
     "id": "mic-check-2022",
@@ -875,11 +772,7 @@
     "legacyAlternates": {
       "pageDate": "2022-07-22"
     },
-    "legacy": "events_pages/mic-check.html",
-    "needsReview": [
-      "venue: navigation or label text removed",
-      "speakers: none found in legacy text"
-    ]
+    "legacy": "events_pages/mic-check.html"
   },
   {
     "id": "nextcloud-2024",
@@ -904,11 +797,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/nextcloud.html",
-    "needsReview": [
-      "venue: navigation or label text removed",
-      "speakers: none found in legacy text"
-    ]
+    "legacy": "events_pages/nextcloud.html"
   },
   {
     "id": "paging-for-csi-2023",
@@ -934,11 +823,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/paging_for_csi.html",
-    "needsReview": [
-      "venue: navigation or label text removed",
-      "speakers: none found in legacy text"
-    ]
+    "legacy": "events_pages/paging_for_csi.html"
   },
   {
     "id": "photoshop-workshop-battle-2019",
@@ -964,12 +849,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/photoshop.html",
-    "needsReview": [
-      "time: corrected to am (owner confirmed)",
-      "speakers: none found in legacy text",
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/photoshop.html"
   },
   {
     "id": "spark-ar-2023",
@@ -996,8 +876,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/sparkAR.html",
-    "needsReview": []
+    "legacy": "events_pages/sparkAR.html"
   },
   {
     "id": "sql-jdbc-2025",
@@ -1024,10 +903,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/sqlxjdbc.html",
-    "needsReview": [
-      "speakersText: navigation or label text removed"
-    ]
+    "legacy": "events_pages/sqlxjdbc.html"
   },
   {
     "id": "talk-jatin-malhotra-2018",
@@ -1056,10 +932,7 @@
     "legacyAlternates": {
       "pageDate": "2018-09-09"
     },
-    "legacy": "events_pages/talkbyjatin.html",
-    "needsReview": [
-      "report: no matching entry in reports.json"
-    ]
+    "legacy": "events_pages/talkbyjatin.html"
   },
   {
     "id": "web-design-hosting-2025",
@@ -1087,10 +960,7 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/webdesignandhosting25.html",
-    "needsReview": [
-      "speakersText: navigation or label text removed"
-    ]
+    "legacy": "events_pages/webdesignandhosting25.html"
   },
   {
     "id": "web-development-series-2024",
@@ -1115,10 +985,6 @@
     "social": null,
     "dateStatus": "listing",
     "legacyAlternates": {},
-    "legacy": "events_pages/webdev.html",
-    "needsReview": [
-      "venue: navigation or label text removed",
-      "speakers: none found in legacy text"
-    ]
+    "legacy": "events_pages/webdev.html"
   }
 ]

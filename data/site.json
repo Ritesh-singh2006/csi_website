@@ -19,6 +19,5 @@
     { "value": 50, "suffix": "+", "label": "Competitions", "source": "legacy" },
     { "value": 15, "suffix": "+", "label": "Years of Work", "source": "legacy" }
   ],
-  "facultyCoordinator": { "name": "Prof. / Dr. Udaychandra Nayak", "title": "Student Branch Counselor" },
-  "needsReview": ["socials: copy exact URLs from legacy footers", "stats: 'since 2006' vs '15+ years' unresolved (H1)"]
+  "facultyCoordinator": { "name": "Prof. / Dr. Udaychandra Nayak", "title": "Student Branch Counselor" }
 }
