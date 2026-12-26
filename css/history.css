@@ -5,3 +5,11 @@
 .hy li time{font:500 .72rem var(--f-m);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);min-width:8rem}
 .hy .hy-empty{font-style:italic;color:var(--ink2)}
 .hy a{font:500 .72rem var(--f-m);letter-spacing:.1em;text-transform:uppercase}
+.hist-fl-h { margin: 2rem 0 1rem; }
+.hist-fl { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-bottom: 2.5rem; }
+.hist-fl a { display: block; padding: .6rem .6rem .8rem; background: #fff; color: #222; text-decoration: none; box-shadow: 0 6px 18px rgba(0,0,0,.18); transform: rotate(-1deg); transition: transform .2s; }
+.hist-fl a:nth-child(2) { transform: rotate(.8deg); }
+.hist-fl a:nth-child(3) { transform: rotate(-.4deg); }
+.hist-fl a:hover, .hist-fl a:focus-visible { transform: rotate(0) translateY(-4px); }
+.hist-fl img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.hist-fl span { display: block; margin-top: .6rem; font-weight: 700; }
