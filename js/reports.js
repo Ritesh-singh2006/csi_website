@@ -23,7 +23,6 @@ function row(r) {
   const link = el('a', null, r.title);
   link.href = r.file;
   title.append(link);
-  if (r.note) title.append(el('span', null, ' · ' + r.note));
   li.append(title);
   li.append(el('span', 'rp-size', sizeLabel(r.sizeBytes)));
   const dl = el('a', 'rp-dl', 'Open PDF');
