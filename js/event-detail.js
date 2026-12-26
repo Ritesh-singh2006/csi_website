@@ -26,7 +26,9 @@ function fact(dl, label, value) {
   } else {
     dd.textContent = value;
   }
-  dl.append(el('dt', null, label), dd);
+  const row = el('div');
+  row.append(el('dt', null, label), dd);
+  dl.append(row);
 }
 
 function show(ev, events) {
