@@ -2,7 +2,7 @@
   {
     "id": "version-control-system-2026",
     "title": "Version Control System Workshop",
-    "dateText": "14th august 2026",
+    "dateText": "14th August 2026",
     "start": "2026-08-14",
     "end": null,
     "time": "3:00pm to 5:00pm",
@@ -216,7 +216,7 @@
   {
     "id": "generative-ai-2025",
     "title": "Generative AI workshop",
-    "dateText": "12th Feburary 2025",
+    "dateText": "12th February 2025",
     "start": "2025-02-12",
     "end": null,
     "time": "Day 1: 10:45am - 12:00pm",
@@ -230,7 +230,7 @@
     ],
     "year": 2025,
     "summary": "An engaging workshop on Generative AI and Large Language Models (LLMs), exploring the creation of conversational agents like ChatGPT.",
-    "description": "An engaging workshop on Generative AI and Large Language Models (LLMs), exploring the creation of conversational agents like ChatGPT. Organized in collaboration with Colosseum 2024, the annual technical fest of DBIT.",
+    "description": "An engaging workshop on Generative AI and Large Language Models (LLMs), exploring the creation of conversational agents like ChatGPT.",
     "poster": null,
     "report": null,
     "album": null,
@@ -522,7 +522,7 @@
   {
     "id": "engineers-day-2022",
     "title": "Engineer's Day",
-    "dateText": "15th September 2020",
+    "dateText": "15th September 2022",
     "start": "2022-09-15",
     "end": null,
     "time": "10:30am",
@@ -613,7 +613,7 @@
   {
     "id": "generative-ai-2024",
     "title": "Generative AI workshop",
-    "dateText": "27th - 28th Feburary 2024",
+    "dateText": "27th - 28th February 2024",
     "start": "2024-02-27",
     "end": "2024-02-28",
     "time": "Day 1: 12pm - 4pm Day 2: 10am - 3pm",
@@ -643,7 +643,7 @@
   {
     "id": "git-github-2022",
     "title": "Git & Github Workshop",
-    "dateText": "4th August & 5th August 2020",
+    "dateText": "4th August & 5th August 2022",
     "start": "2022-08-04",
     "end": "2022-08-05",
     "time": "3pm",
@@ -1095,7 +1095,7 @@
   {
     "id": "web-development-series-2024",
     "title": "Web Development Series",
-    "dateText": "4h September 2024",
+    "dateText": "4th September 2024",
     "start": "2024-09-04",
     "end": null,
     "time": "11:15am to 1:15pm",
