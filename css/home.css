@@ -81,3 +81,20 @@ html.hero3d main#main > .pg { width: var(--W); --hs: var(--strip); --hp: var(--p
   .hero3d .cover-copy { width: auto; right: var(--pad); bottom: clamp(22px, 5vh, 44px); gap: .85rem; }
   .hero3d .cover .lede, .cover-hint { display: none; }
 }
+
+/* ---------- back cover: the footer is printed on a flat sheet ---------- */
+.hero3d.outro-on #site-footer { height: var(--P); }
+.hero3d.outro-on .colophon {
+  height: var(--P); width: var(--W); margin: 0 auto; background: none; color: var(--k);
+  grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; row-gap: clamp(.6rem, 2vh, 1.3rem);
+  align-content: center; align-items: start;
+  padding: 8% 30% 14% calc(var(--strip) + 5%);
+}
+.hero3d.outro-on .colophon > * { grid-column: 1 / -1; }
+.hero3d.outro-on .colophon address, .hero3d.outro-on .colophon-socials { grid-column: auto; }
+.hero3d.outro-on .colophon address { color: var(--k); }
+.hero3d.outro-on .colophon-socials { flex-direction: column; }
+.hero3d.outro-on .colophon-socials a, .hero3d.outro-on .colophon-fine a { color: var(--k); }
+.hero3d.outro-on .colophon-links { border-block: 2px solid var(--k); padding: .8rem 0; }
+.hero3d.outro-on .colophon-fine { color: var(--k2); }
+.hero3d.outro-on .colophon-hello { font-size: clamp(2.6rem, 10vh, 5.5rem); }

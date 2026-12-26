@@ -69,7 +69,12 @@ async function start() {
     const dive = Math.round(vh * 0.9);
     const dpr = Math.max(1, Math.min(window.devicePixelRatio || 1, vw < 900 ? 1.5 : 2, Math.sqrt(2.4e6 / (vw * vh))));
     for (const [k, v] of Object.entries({ P, W, pitch, strip, holepx: hole, dive })) root.style.setProperty('--' + k, v + 'px');
-    L = { vw, vh, P, W, pitch, strip, hole, dive, out: Math.round(vh * 0.8), dpr };
+    const out = Math.round(vh * 0.8);
+    root.style.setProperty('--out', out + 'px');
+    // the back cover needs room for the footer text; smaller screens keep the plain footer
+    const outro = vw > 900 && vh >= 620;
+    root.classList.toggle('outro-on', outro);
+    L = { vw, vh, P, W, pitch, strip, hole, dive, out, dpr, outro };
   }
 
   layout();
@@ -183,7 +188,10 @@ async function start() {
     S.scrollY = sy;
     S.p = clamp(sy / L.dive, 0, 1);
     S.coverY = -Math.max(0, sy - L.dive);
-    S.outY = 1e9; // the back cover scene is not used here
+    // the footer's slot is where the back cover is printed
+    const foot = L.outro && document.getElementById('site-footer');
+    const top = foot ? foot.getBoundingClientRect().top : 1e9;
+    S.outY = top; // the sheet scrolls in flat, locked to the footer
     S.q = 0;
     if (run) {
       S.edge = [run.E.c, run.E.m, run.E.y, run.E.k];
@@ -203,7 +211,7 @@ async function start() {
 
     // past the cover only the dark surface shows, so half rate is enough while still
     flip = !flip;
-    if (sy < L.dive + L.P || moved || flip) PG.frame(t);
+    if (sy < L.dive + L.P || top < L.vh || moved || flip) PG.frame(t);
     // drop quality a step at a time if the device can't keep up
     if (dtMs && dtMs < 250 && !document.hidden) { gov.ema = gov.ema * 0.93 + dtMs * 0.07; gov.n++; }
     if (gov.n > 36 && gov.ema > 19.5 && PG.level < PG.maxLevel && t - gov.last > 1.5) {
@@ -240,7 +248,9 @@ async function start() {
     lenis.destroy();
     canvas.remove();
     veils.forEach((v) => v.remove());
-    root.classList.remove('hero3d');
+    root.classList.remove('hero3d', 'outro-on');
+    const colophon = document.querySelector('.colophon');
+    if (colophon) colophon.style.opacity = '';
     eyebrow.style.cssText = h1.style.cssText = lede.style.cssText = '';
     h1.classList.remove('reg');
     cover.replaceChildren(...flat);
