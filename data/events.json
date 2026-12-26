@@ -172,7 +172,7 @@
     "description": "The session saw enthusiastic involvement from students keen to explore graphic design. Participants were introduced to core design principles and guided through Canva’s features, combining theory with practical application. The hands-on format enabled students to create designs in real time, helping them gain confidence in using the platform for future academic or creative projects. To reinforce learning, a poster design challenge was conducted, where participants were tasked with creating visually impactful posters using Canva. This activity encouraged creativity, skill application, and healthy competition. The top performers were Shraddha Hebbar (SE-IT) and Raissa D’Souza (SE-COMPS), who were awarded a one-year internship at DBIT as recognition of their outstanding work.",
     "poster": "img/posters/canva-2025.webp",
     "report": "reports/2025/canva-2025.pdf",
-    "album": null,
+    "album": "2025-canva",
     "fee": null,
     "social": null,
     "dateStatus": "listing",
@@ -263,7 +263,7 @@
     "description": "Over the span of two hours, participants engaged in an insightful workshop designed to build their understanding of Generative AI and conversational AI tools. The session introduced the fundamentals of Natural Language Processing (NLP), followed by practical exercises in creating and configuring Dialogflow agents with intents, entities, and contexts to handle user queries effectively. Students also explored the use of AI models like Claude to generate contextually relevant responses and learned how to integrate automation tools into their projects. By the end of the workshop, participants had gained both conceptual clarity and hands-on experience, enabling them to design intelligent conversational flows, experiment with chatbot development, and enhance their mini-projects using Generative AI solutions.",
     "poster": "img/posters/generative-ai-automation-tools-2025.webp",
     "report": "reports/2025/generative-ai-automation-tools-2025.pdf",
-    "album": null,
+    "album": "2025-generative-ai-automation-tools",
     "fee": null,
     "social": null,
     "dateStatus": "listing",
@@ -828,9 +828,9 @@
     "time": "4pm",
     "venue": null,
     "speakers": [
-      "Dr. Revathy Sudhararajan"
+      "Dr. Revathy Sundararajan"
     ],
-    "speakersText": "Dr. Revathy Sudhararajan",
+    "speakersText": "Dr. Revathy Sundararajan",
     "categories": [
       "Talks"
     ],
