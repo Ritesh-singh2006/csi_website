@@ -65,6 +65,12 @@ function show(ev, events) {
     $('#ev-noreport').hidden = false;
   }
 
+  if (ev.album) {
+    const p = $('#ev-photos');
+    p.href = 'album.html?id=' + encodeURIComponent(ev.album);
+    p.hidden = false;
+  }
+
   // Events are ordered newest first, the same order as the listing.
   const sorted = [...events].sort((a, b) => (b.start || '').localeCompare(a.start || ''));
   const i = sorted.findIndex((e) => e.id === ev.id);

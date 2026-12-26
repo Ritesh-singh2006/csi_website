@@ -3,7 +3,7 @@
     "id": "2026-agentic-ai-workshop",
     "title": "Agentic AI Workshop",
     "year": 2026,
-    "eventId": null,
+    "eventId": "agentic-ai-2026",
     "cover": "assets/img/gallery/2026/AgenticAI/1.webp",
     "images": [
       {
@@ -80,7 +80,7 @@
     "id": "2025-git-github-workshop",
     "title": "Git & GitHub Workshop",
     "year": 2025,
-    "eventId": null,
+    "eventId": "git-github-2025",
     "cover": "assets/img/gallery/2025/GitAndGitHub/1.webp",
     "images": [
       {
@@ -127,7 +127,7 @@
     "id": "2025-web-design-hosting-workshop",
     "title": "Web Design & Hosting Workshop",
     "year": 2025,
-    "eventId": null,
+    "eventId": "web-design-hosting-2025",
     "cover": "assets/img/gallery/2025/WebDesignAndHosting/1.webp",
     "images": [
       {
@@ -174,7 +174,7 @@
     "id": "2025-sqlxjdbc-workshop",
     "title": "SQLxJDBC Workshop",
     "year": 2025,
-    "eventId": null,
+    "eventId": "sql-jdbc-2025",
     "cover": "assets/img/gallery/2025/SQLxJDBC/1.webp",
     "images": [
       {
@@ -259,7 +259,7 @@
     "id": "2025-brainwave-roulette",
     "title": "Brainwave Roulette",
     "year": 2025,
-    "eventId": null,
+    "eventId": "brainwave-roulette-2025",
     "cover": "assets/img/gallery/2025/Brainwave Roulette/1.webp",
     "images": [
       {
@@ -373,7 +373,7 @@
     "id": "2025-prompt-engineering",
     "title": "Prompt Engineering",
     "year": 2025,
-    "eventId": null,
+    "eventId": "prompt-engineering-2025",
     "cover": "assets/img/gallery/2025/Prompt Engineering/1.webp",
     "images": [
       {
@@ -415,7 +415,7 @@
     "id": "2025-bootstrap-and-tailwind-workshop",
     "title": "Bootstrap and Tailwind Workshop",
     "year": 2025,
-    "eventId": null,
+    "eventId": "bootstrap-tailwind-2025",
     "cover": "assets/img/gallery/2025/Bootstrap and Tailwind/1.webp",
     "images": [
       {
@@ -477,7 +477,7 @@
     "id": "2024-git-github-workshop",
     "title": "Git & GitHub Workshop",
     "year": 2024,
-    "eventId": null,
+    "eventId": "git-github-2024",
     "cover": "assets/img/gallery/2024/GitandGithub/node_2024 (1).webp",
     "images": [
       {
@@ -559,7 +559,7 @@
     "id": "2024-nextcloud",
     "title": "NextCloud",
     "year": 2024,
-    "eventId": null,
+    "eventId": "nextcloud-2024",
     "cover": "assets/img/gallery/2024/NextCloud/node_2024 (1).webp",
     "images": [
       {
@@ -606,7 +606,7 @@
     "id": "2024-web-development-series",
     "title": "Web Development Series",
     "year": 2024,
-    "eventId": null,
+    "eventId": "web-development-series-2024",
     "cover": "assets/img/gallery/2024/WebDev/node_2024 (1).webp",
     "images": [
       {
@@ -633,7 +633,7 @@
     "id": "2024-generative-ai-workshop",
     "title": "Generative AI Workshop",
     "year": 2024,
-    "eventId": null,
+    "eventId": "generative-ai-2024",
     "cover": "assets/img/gallery/2024/GenAI/node_2024 (1).gif",
     "images": [
       {
@@ -690,7 +690,7 @@
     "id": "2023-dall-e-2-workshop",
     "title": "DALL-E 2 Workshop",
     "year": 2023,
-    "eventId": null,
+    "eventId": "dall-e-2-workshop-2023",
     "cover": "assets/img/gallery/2023/node1_2023.webp",
     "images": [
       {
@@ -728,7 +728,7 @@
     "id": "2023-paging-for-csi",
     "title": "Paging for CSI",
     "year": 2023,
-    "eventId": null,
+    "eventId": "paging-for-csi-2023",
     "cover": "assets/img/gallery/2023/Paging1_2023.webp",
     "images": [
       {
@@ -776,7 +776,7 @@
     "id": "2023-spark-ar-workshop",
     "title": "Spark AR Workshop",
     "year": 2023,
-    "eventId": null,
+    "eventId": "spark-ar-2023",
     "cover": "assets/img/gallery/2023/sparkAR_2023.webp",
     "images": [
       {
@@ -804,7 +804,7 @@
     "id": "2022-mic-check",
     "title": "Mic Check",
     "year": 2022,
-    "eventId": null,
+    "eventId": "mic-check-2022",
     "cover": "assets/img/gallery/2022/mic-check1_2022.webp",
     "images": [
       {
@@ -990,7 +990,7 @@
     "id": "2022-engineer-s-day",
     "title": "Engineer's Day",
     "year": 2022,
-    "eventId": null,
+    "eventId": "engineers-day-2022",
     "cover": "assets/img/gallery/engday_2022.webp",
     "images": [
       {
