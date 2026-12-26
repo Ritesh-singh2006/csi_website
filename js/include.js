@@ -1,6 +1,7 @@
 // Loads the shared header and footer from partials/.
 // Paths resolve from the page URL (document.baseURI), so this works at the
 // domain root, under a GitHub Pages subpath, and on Live Server or python3 http.server.
+import './nav.js';
 const base = new URL('./', document.baseURI);
 
 async function loadPartial(name) {
