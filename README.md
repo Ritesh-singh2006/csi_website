@@ -16,7 +16,6 @@ Then open http://localhost:8000
 - `css/`, `js/`: styles and scripts
 - `data/`: all content as JSON. Edit content here, not in HTML.
 - `img/`, `reports/`, `media/`: assets
-- `events_pages/`: old event URLs (redirect stubs, decided later)
 - `scripts/`: one-time helpers. Not used by the site.
 
 ## Rules

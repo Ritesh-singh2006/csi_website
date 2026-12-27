@@ -7,7 +7,7 @@
   const clamp = PG.clamp, lerp = PG.lerp, sm = PG.smoother;
 
   const S = (PG.S = {
-    p: 0, q: 0, scrollY: 0, coverY: 0, outY: 99999,
+    p: 0, scrollY: 0, coverY: 0,
     edge: [0, 0, 0, 0], wet: [0, 0, 0, 0],
     reg: [[0, 0], [0, 0], [0, 0], [0, 0]],
     roll: 0, rollLift: 1,
@@ -16,7 +16,7 @@
 
   let renderer = null, rt = null, scene = null, camera = null, postScene = null, postCam = null, postMat = null;
   let paper = null, bed = null, press = null, carriage = null, lifter = null, dust = null, B = null;
-  let coverTex = null, backTex = null, fibre = null, LC = null, LB = null;
+  let coverTex = null, fibre = null, LC = null;
   const U = {};
   const v3 = (x, y, z) => new T.Vector3(x, y, z);
 
@@ -41,8 +41,7 @@
     camera = new T.PerspectiveCamera(FOV, 1, 0.5, 400);
 
     const paperU = Object.assign({}, U, {
-      uPlates: { value: null }, uFoldA: { value: 0.15 }, uPageMin: { value: -3 }, uPageMax: { value: 3 }, uGreekAbove: { value: 0 }, uGreekBelow: { value: 1 },
-      uArtMode: { value: 0 }, uBump: { value: 0.0045 }, uDeb: { value: 0.04 },
+      uPlates: { value: null }, uFoldA: { value: 0.15 }, uPageMin: { value: -3 }, uPageMax: { value: 3 }, uGreekAbove: { value: 0 }, uGreekBelow: { value: 1 }, uBump: { value: 0.0045 }, uDeb: { value: 0.04 },
       uEdge: { value: new T.Vector4() }, uWet: { value: new T.Vector4() },
       uRegC: { value: new T.Vector2() }, uRegM: { value: new T.Vector2() }, uRegY: { value: new T.Vector2() }, uRegK: { value: new T.Vector2() },
       uTexel: { value: new T.Vector2(1 / 1400, 1 / 1000) }, uSph: { value: v3(0.7, 0.5, 0.2) }, uDisc: { value: v3(0.7, 0.5, 0.3) }, uRing: { value: 1.2 }
@@ -118,11 +117,10 @@
     paper.geometry.dispose(); paper.geometry = webGeo(SW);
     buildPress(SW);
     const ph = clamp(Math.round(Lay.P*Math.min(Lay.dpr, 1.5)), 640, PG.level >= 2 ? 1000 : 1400), pw = Math.round(ph*A);
-    LC = Object.assign(PG.layout('cover', A), { stripFrac: Lay.strip/Lay.W });
-    LB = Object.assign(PG.layout('back', A), { stripFrac: Lay.strip/Lay.W });
-    if (coverTex) coverTex.dispose(); if (backTex) backTex.dispose();
-    coverTex = PG.makePlates('cover', pw, ph, LC); backTex = PG.makePlates('back', pw, ph, LB);
-    if (!renderer.capabilities.isWebGL2) [coverTex, backTex].forEach((t) => { t.generateMipmaps = false; t.minFilter = T.LinearFilter; t.needsUpdate = true; });
+    LC = Object.assign(PG.layout(A), { stripFrac: Lay.strip/Lay.W });
+    if (coverTex) coverTex.dispose();
+    coverTex = PG.makePlates(pw, ph, LC);
+    if (!renderer.capabilities.isWebGL2) { coverTex.generateMipmaps = false; coverTex.minFilter = T.LinearFilter; coverTex.needsUpdate = true; }
     paper.material.uniforms.uTexel.value.set(1/pw, 1/ph);
     PG.resize(Lay.vw, Lay.vh, Lay.dpr);
     PG.built = true;
@@ -161,17 +159,14 @@
     const { vw, vh, P, k, SW } = B, mobile = vw < 900;
     let mode = 'mid';
     if (S.coverY > -P*0.999) mode = 'cover';
-    if (S.outY < vh) mode = 'outro';
     S.mode = mode;
-    const slotY = mode === 'outro' ? S.outY : S.coverY;
-    const meshZ = (S.scrollY + slotY + P/2)*k;
+    const meshZ = (S.scrollY + S.coverY + P/2)*k;
     const dockZ = (S.scrollY + vh/2)*k;
     const T_d = v3(0, 0, dockZ);
 
     let e = 1;
     let pB;
     if (mode === 'cover') { e = sm(S.p); pB = { phi: (mobile ? 38 : 31)*D2R, psi: -9*D2R, d: mobile ? 25 : 34, T: mobile ? v3(0, 0, meshZ + 3.0) : v3(-4.7, 0, meshZ + 0.8) }; }
-    else if (mode === 'outro') { e = 1 - sm(S.q); pB = { phi: 36*D2R, psi: 11*D2R, d: mobile ? 31 : 36, T: mobile ? v3(0, 0, meshZ - 6.5) : v3(1.6, 0, meshZ - 6.2) }; }
     else pB = { phi: 90*D2R, psi: 0, d: B.hD, T: T_d };
     const w = 1 - e;
     const Tt = v3(lerp(pB.T.x, T_d.x, e), 0, lerp(pB.T.z, T_d.z, e));
@@ -195,23 +190,21 @@
 
     const pu = paper.material.uniforms, bu = bed.material.uniforms;
     paper.visible = mode !== 'mid';
-    const outro = mode === 'outro';
-    pu.uPageMin.value = -3; pu.uPageMax.value = outro ? 0 : 3;
-    pu.uGreekAbove.value = outro ? 1 : 0; pu.uGreekBelow.value = outro ? 0 : 1;
-    pu.uArtMode.value = outro ? 1 : 0;
-    const L = outro ? LB : LC;
+    pu.uPageMin.value = -3; pu.uPageMax.value = 3;
+    pu.uGreekAbove.value = 0; pu.uGreekBelow.value = 1;
+    const L = LC;
     pu.uSph.value.set(L.sph.x, L.sph.y, L.sph.r); pu.uDisc.value.set(L.disc.x, L.disc.y, L.disc.r); pu.uRing.value = L.ring;
-    pu.uPlates.value = outro ? backTex : coverTex;
+    pu.uPlates.value = coverTex;
     paper.position.z = meshZ;
-    const ed = outro ? [1.2, 1.2, 1.2, 1.2] : S.edge;
+    const ed = S.edge;
     pu.uEdge.value.set(ed[0], ed[1], ed[2], ed[3]);
-    const wt = outro ? [0, 0, 0, 0] : S.wet;
+    const wt = S.wet;
     pu.uWet.value.set(wt[0], wt[1], wt[2], wt[3]);
-    const rg = outro ? [[0, 0], [0, 0], [0, 0], [0, 0]] : S.reg;
+    const rg = S.reg;
     pu.uRegC.value.set(rg[0][0], rg[0][1]); pu.uRegM.value.set(rg[1][0], rg[1][1]); pu.uRegY.value.set(rg[2][0], rg[2][1]); pu.uRegK.value.set(rg[3][0], rg[3][1]);
 
-    bu.uShMin.value = mode === 'mid' ? -100 : -3; bu.uShMax.value = mode === 'mid' ? 100 : (outro ? 0 : 3);
-    bu.uWebZ.value = outro ? meshZ : (S.scrollY + S.coverY + P/2)*k;
+    bu.uShMin.value = mode === 'mid' ? -100 : -3; bu.uShMax.value = mode === 'mid' ? 100 : 3;
+    bu.uWebZ.value = meshZ;
     bed.position.z = Tt.z; bed.position.x = 0;
 
     const showPress = mode === 'cover' && S.p < 0.995;
@@ -225,7 +218,7 @@
     dust.material.uniforms.uTime.value = time; dust.material.uniforms.uDust.value = 0.3 + 0.7*w;
 
     const pm = postMat.uniforms;
-    pm.uTime.value = time; pm.uBlur.value = w*(outro ? 0.7 : 1)*LV[PG.level].blur; pm.uFocus.value = 0.46; pm.uBloom.value = 0.5*S.lampI*LV[PG.level].bloom;
+    pm.uTime.value = time; pm.uBlur.value = w*LV[PG.level].blur; pm.uFocus.value = 0.46; pm.uBloom.value = 0.5*S.lampI*LV[PG.level].bloom;
     pm.uFade.value = S.fade; pm.uShake.value = S.shake; pm.uVig.value = lerp(0.22, 0.85, w); pm.uGrade.value = lerp(0.45, 1, w);
 
     renderer.setRenderTarget(rt); renderer.render(scene, camera);

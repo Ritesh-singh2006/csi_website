@@ -30,9 +30,9 @@
   {
     "id": "ai-blockchain-2025",
     "title": "AI x Blockchain Workshop",
-    "dateText": "4th August & 5th August 2020",
+    "dateText": "4th March & 5th March 2025",
     "start": "2025-03-04",
-    "end": null,
+    "end": "2025-03-05",
     "time": "3pm",
     "venue": "IT lab 6 and 7, A wing",
     "speakers": [],
@@ -433,7 +433,7 @@
   {
     "id": "easycode-2019",
     "title": "EasyCode",
-    "dateText": "9th September 2019",
+    "dateText": "September 2019",
     "start": "2019-09-11",
     "end": null,
     "time": "12pm",
@@ -670,9 +670,9 @@
   {
     "id": "joomla-2020",
     "title": "Joomla! Workshop and Competition",
-    "dateText": "30th August & 31st August 2020",
-    "start": "2020-08-30",
-    "end": "2020-08-31",
+    "dateText": "30th August & 31st August 2019",
+    "start": "2019-08-30",
+    "end": "2019-08-31",
     "time": "3-5pm & 9-11am",
     "venue": null,
     "speakers": [
@@ -682,7 +682,7 @@
     "categories": [
       "Workshop"
     ],
-    "year": 2020,
+    "year": 2019,
     "summary": "A workshop and competition on the free and open source Joomla! content management system.",
     "description": "Joomla! is a collective workshop and competition held by CSI on 30th and 31st of August, 2019. With Sarah Solkar as the speaker, this event focused on teaching participants the very popular, free and open source content management system along with its various web content applications. Winners of the competition i.e the best designers were awarded with internship offers as the prizes.",
     "poster": "img/posters/joomla-2020.webp",
@@ -749,7 +749,7 @@
   {
     "id": "mic-check-2022",
     "title": "Mic Check",
-    "dateText": "22nd July 2022",
+    "dateText": "29th July 2022",
     "start": "2022-07-29",
     "end": null,
     "time": "3pm",
@@ -908,7 +908,7 @@
   {
     "id": "talk-jatin-malhotra-2018",
     "title": "Talk by Jatin Malhotra",
-    "dateText": "9th September 2018",
+    "dateText": "5th July 2018",
     "start": "2018-07-05",
     "end": null,
     "time": "12pm",

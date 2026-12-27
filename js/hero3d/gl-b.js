@@ -46,7 +46,7 @@ void main(){
   SH_.PAPER_F = SH_.COMMON + `
 uniform sampler2D uPlates; uniform sampler2D uFibre;
 uniform float uSH, uSW, uPitch, uStripW, uHoleR, uFoldA;
-uniform float uPageMin, uPageMax, uGreekAbove, uGreekBelow, uArtMode, uBump, uDeb;
+uniform float uPageMin, uPageMax, uGreekAbove, uGreekBelow, uBump, uDeb;
 uniform vec4 uEdge, uWet;
 uniform vec2 uRegC, uRegM, uRegY, uRegK, uTexel;
 uniform vec3 uSph, uDisc; uniform float uRing;
@@ -80,14 +80,6 @@ vec4 rampCover(float t){
   c = mix(c, vec4(0.00, 0.00, 0.20, 0.00), sstep(0.88, 1.00, t));
   return c;
 }
-vec4 rampBack(float t){
-  vec4 c = vec4(0.90, 0.75, 0.10, 0.82);
-  c = mix(c, vec4(1.00, 0.60, 0.00, 0.10), sstep(0.00, 0.30, t));
-  c = mix(c, vec4(0.70, 0.00, 0.15, 0.00), sstep(0.30, 0.62, t));
-  c = mix(c, vec4(0.10, 0.00, 0.80, 0.00), sstep(0.62, 0.86, t));
-  c = mix(c, vec4(0.00, 0.00, 0.15, 0.00), sstep(0.86, 1.00, t));
-  return c;
-}
 
 vec4 art(vec2 q, float A){
   float cell = 0.0086;
@@ -109,7 +101,7 @@ vec4 art(vec2 q, float A){
   float z = sqrt(max(1.0 - rr*rr, 0.0));
   vec3 n = vec3(d.x, -d.y, z);
   float tone = clamp(dot(n, normalize(vec3(-0.52, 0.60, 0.60)))*0.64 + 0.42 + (1.0 - z)*0.08, 0.0, 1.0);
-  vec4 cm = uArtMode > 0.5 ? rampBack(tone) : rampCover(tone);
+  vec4 cm = rampCover(tone);
   float rnd = sstep(-0.9, 0.9, d.x);
   vec4 sph = vec4(htDot(q + uRegC, cm.x, 0.2618, cell, rnd), htDot(q + uRegM, cm.y, 1.309, cell, rnd),
                   htDot(q + uRegY, cm.z, 0.0, cell, rnd),    htDot(q + uRegK, cm.w, 0.7854, cell, rnd));

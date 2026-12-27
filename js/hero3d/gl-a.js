@@ -77,8 +77,7 @@
   };
 
   /* page layout shared by the 2D plates and the tone-art in the shader (fractions of page height; y measured from the top) */
-  PG.layout = function (kind, a) {
-    if (kind === 'back') return a >= 1 ? { sph: { x: 1.0, y: 1.0, r: 0.36 }, disc: { x: 0.985, y: 1.04, r: 0.46 }, ring: 1.16 } : { sph: { x: 1.0, y: 1.0, r: 0.2 }, disc: { x: 1.0, y: 1.03, r: 0.26 }, ring: 1.16 };
+  PG.layout = function (a) {
     return a >= 1 ? { sph: { x: 0.715, y: 0.5, r: 0.215 }, disc: { x: 0.675, y: 0.54, r: 0.29 }, ring: 1.2 } : { sph: { x: 0.54, y: 0.3, r: 0.112 }, disc: { x: 0.5, y: 0.31, r: 0.15 }, ring: 1.2 };
   };
 
@@ -119,28 +118,11 @@
     if (has('m')) stamp(ctx, w * (land ? 0.8 : 0.72), h * (land ? 0.79 : 0.6), h * (land ? 0.1 : 0.062), -0.24, 'FILED');
   }
 
-  function paintBack(ctx, plate, w, h, L) {
-    const has = (s) => s.includes(plate); const land = w >= h * 0.95;
-    const m = Math.min(h * 0.055, w * 0.09), sf = L.stripFrac * w, x0 = sf + m * 0.9, x1 = w - sf - m * 0.9, y0 = m * 1.1, y1 = h - m * 1.1;
-    ctx.fillStyle = '#fff'; ctx.strokeStyle = '#fff';
-    marks(ctx, w, h, m, x0, x1, y0, y1); colourBar(ctx, plate, land ? w * 0.56 : w * 0.42, x1, h - m * 0.58, m * 0.34);
-    const sz = m * 0.2; ctx.font = `500 ${sz}px ${F_M}`;
-    if (has('k')) tracked(ctx, land ? 'CSI-DBIT / BACK COVER / EDITION 2026-27 / 4-COLOUR PROCESS' : 'CSI-DBIT / BACK COVER', x0, m * 0.64, sz * 0.14, 'left');
-    [['y', 'YELLOW'], ['c', 'CYAN'], ['m', 'MAGENTA'], ['k', 'KEY']].forEach(([p, t], i) => { if (p === plate) tracked(ctx, t, (land ? w * 0.6 : w * 0.46) + i * (land ? w * 0.095 : w * 0.13), m * 0.64, sz * 0.14, 'left'); });
-    if (has('k')) { // barcode-style bars, a printer's imprint
-      const bx = x0, by = y1 - h * 0.1, bw = land ? w * 0.17 : w * 0.46, bh = h * 0.07, r = rng(9); let x = bx; ctx.fillStyle = '#fff';
-      while (x < bx + bw) { const wd = (1 + Math.floor(r() * 3)) * (bw / 120); if (r() > 0.35) ctx.fillRect(x, by, wd, bh); x += wd + bw / 120; }
-      ctx.font = `500 ${h * 0.0105}px ${F_M}`; tracked(ctx, 'CSI-DBIT-2026-27', bx, by + bh + h * 0.017, h * 0.0014, 'left');
-      ctx.font = `500 ${h * 0.0105}px ${F_M}`; tracked(ctx, 'END OF RUN', x1, y0 + h * 0.012, h * 0.0014, 'right');
-    }
-    if (has('c')) { ctx.font = `900 ${h * (land ? 0.2 : 0.11)}px ${F_D}`; ctx.textAlign = 'right'; ctx.lineWidth = h * 0.0022; ctx.strokeText('CSI', x1, y0 + h * (land ? 0.3 : 0.2)); ctx.textAlign = 'left'; }
-  }
-
-  PG.makePlates = function (kind, w, h, L) {
+  PG.makePlates = function (w, h, L) {
     const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const ctx = cv.getContext('2d', { willReadFrequently: true }); const out = new Uint8Array(w * h * 4);
     ['c', 'm', 'y', 'k'].forEach((pl, ci) => {
       ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.fillStyle = '#000'; ctx.fillRect(0, 0, w, h); ctx.fillStyle = '#fff'; ctx.strokeStyle = '#fff';
-      (kind === 'back' ? paintBack : paintCover)(ctx, pl, w, h, L);
+      paintCover(ctx, pl, w, h, L);
       const id = ctx.getImageData(0, 0, w, h).data;
       for (let y = 0; y < h; y++) { const sy = h - 1 - y; for (let x = 0; x < w; x++) out[(y * w + x) * 4 + ci] = id[(sy * w + x) * 4]; }
     });
