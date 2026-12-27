@@ -51,6 +51,8 @@ async function include(site) {
     if (headerEl && !headerEl.innerHTML) headerEl.innerHTML = fallback.replace('<nav ', '<nav style="position:fixed;top:12px;left:12px;z-index:30;color:#f2f0e9;display:flex;gap:12px" ');
     console.error('[include]', err);
   }
+  const page = /(events|gallery|reports|team|csi-membership|contact|history)(\.html)?$/.exec(location.pathname);
+  if (page) (document.querySelector('main .pg') || document.querySelector('main'))?.classList.add('inked', 'inked-' + page[1]);
   document.dispatchEvent(new CustomEvent('partials:ready'));
 }
 

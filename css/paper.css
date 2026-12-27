@@ -170,3 +170,21 @@ main#main .pg+.pg{padding-top:56px;border-top:1px dashed rgba(40,28,14,.35)}
 
 /* ---------- fill: greenbar bands ---------- */
 .print-sheet .pg,body>main.web .pg{background-image:repeating-linear-gradient(to bottom,rgba(0,150,110,.06) 0 72px,transparent 72px 144px)}
+
+/* ---------- Home's print style on the other pages ---------- */
+.inked{position:relative;isolation:isolate}
+.inked h1{text-shadow:5px 4px 0 var(--c)}
+.inked::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:20px;right:0;width:170px;height:340px;
+  background:radial-gradient(circle 170px at 100% 50%,#ffb000 0 30%,#ec008c 50%,#2b1a8f 68%,#1ca51c 78%,#ffe500 88% 99%,transparent 100%);
+  -webkit-mask:radial-gradient(#000 58%,transparent 64%) 0 0/8px 8px;mask:radial-gradient(#000 58%,transparent 64%) 0 0/8px 8px}
+main#main:not(.web)>.pg.inked::before{right:var(--hs)}
+.inked-reports h1,.inked-contact h1{text-shadow:5px 4px 0 var(--y)}
+.inked-team h1,.inked-csi-membership h1{text-shadow:5px 4px 0 var(--m)}
+.inked-history::before{display:none}
+@media (max-width:800px){.inked::before{display:none}}
+
+/* gallery: small years share a row instead of leaving it half empty */
+:has(>section>.gl-albums){display:flex;flex-wrap:wrap;column-gap:2rem;align-items:flex-start}
+section:has(>.gl-albums){flex:1 1 100%}
+section:has(>.gl-albums>.gl-album:only-child){flex:0 1 240px}
+section:has(>.gl-albums>.gl-album:nth-child(2):last-child){flex:0 1 480px}
