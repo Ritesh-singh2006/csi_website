@@ -3,3 +3,4 @@
 .lt-links{display:grid;gap:.8rem}
 .lt-link{display:block;padding:.95rem;background:var(--paper2);border:2px solid var(--ink);text-decoration:none;font:800 .95rem var(--f-d);letter-spacing:.06em;text-transform:uppercase}
 .lt-link:hover{background:var(--yellow)}
+:where(h1.lt-brand){font-size:inherit;font-weight:inherit}

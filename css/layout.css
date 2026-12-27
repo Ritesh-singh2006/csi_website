@@ -11,7 +11,7 @@
   padding: clamp(96px, 16vh, 150px) var(--pad) clamp(56px, 10vh, 120px);
   background-color: var(--stock);
   color: var(--k);
-  min-height: 100svh;
+
 }
 
 .slug {

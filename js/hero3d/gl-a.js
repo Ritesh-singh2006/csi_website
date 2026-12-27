@@ -111,7 +111,7 @@
     // sub lines
     const s1 = land ? h * 0.022 : Math.min(h * 0.014, w * 0.03);
     if (has('k')) {
-      ctx.font = `700 ${s1}px ${F_D}`; tracked(ctx, land ? 'LARGEST STUDENT CHAPTER IN DBIT' : 'LARGEST STUDENT CHAPTER', x0, base + s1 * 2.5, s1 * 0.16, 'left');
+      ctx.font = `700 ${s1}px ${F_D}`; tracked(ctx, land ? 'RUN BY STUDENTS OF DBIT' : 'RUN BY STUDENTS', x0, base + s1 * 2.5, s1 * 0.16, 'left');
       ctx.font = `italic 400 ${s1 * 1.55}px ${F_T}`; ctx.fillText('Culture. Support. Integration.', x0, base + s1 * 5.2);
       ctx.font = `500 ${s1 * 0.62}px ${F_M}`; tracked(ctx, land ? 'INSIDE  EVENTS · FLAGSHIPS · REPORTS · TEAM · GALLERY · JOIN' : 'INSIDE  EVENTS · TEAM · JOIN', x0, y1 - s1 * 0.2, s1 * 0.1, 'left');
       ctx.save(); ctx.translate(x1 + (land ? m * 0.5 : m * 0.45), y1 - 0.02 * h); ctx.rotate(-Math.PI / 2); ctx.font = `500 ${s1 * 0.62}px ${F_M}`; tracked(ctx, 'PRINTED IN FOUR PASSES · Y C M K · CSI DBIT', 0, 0, s1 * 0.1, 'left'); ctx.restore();

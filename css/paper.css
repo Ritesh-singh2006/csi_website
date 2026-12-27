@@ -3,11 +3,12 @@
 
 .print-sheet,
 body > main.web,
-main#main:not(.web) > .pg {
+main#main:not(.web) > .pg,
+.colophon {
   --hp: 36px;    /* distance between holes */
   --hs: 36px;    /* width of the punched strip */
   --hr: 6px;     /* hole radius */
-  --fold: 1000px;
+  --fold: 999999px;
 
   --hole: radial-gradient(circle at 50% 50%,
     #090604 0 calc(var(--hr) * .75),
@@ -92,7 +93,8 @@ body::before {
 @media (max-width: 600px) {
   .print-sheet,
   body > main.web,
-  main#main:not(.web) > .pg { --hp: 24px; --hs: 18px; --hr: 4px; }
+  main#main:not(.web) > .pg,
+  .colophon { --hp: 24px; --hs: 18px; --hr: 4px; }
 }
 
 /* ================= hover, focus and press states ================= */
@@ -147,3 +149,24 @@ body::before {
 }
 
 .hy li, .mem-index li { padding-inline: .5rem; }
+/* ---------- back sheet: the footer is the last sheet of the same paper ---------- */
+.colophon{position:relative;color:var(--k);padding:56px calc(var(--hs) + var(--pad)) 96px;border-top:2px dashed rgba(40,28,14,.45);grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:3rem;align-items:start}
+.colophon>*{grid-column:1}
+.colophon .colophon-socials{grid-column:2;grid-row:2}
+.colophon .colophon-links{grid-column:2;grid-row:3/span 2;border-block:2px solid var(--k);padding:.8rem 0}
+.colophon .colophon-fine{grid-column:1/-1}
+.colophon address,.colophon-socials a,.colophon-fine a{color:var(--k)}
+.colophon-fine{color:var(--k2)}
+.colophon::before{content:"";position:absolute;left:calc(var(--hs) + var(--pad));bottom:28px;width:130px;height:34px;background:repeating-linear-gradient(90deg,var(--k) 0 2px,transparent 2px 5px,var(--k) 5px 9px,transparent 9px 11px)}
+.colophon::after{content:"";position:absolute;right:calc(var(--hs) + var(--pad));bottom:36px;width:220px;height:16px;background:linear-gradient(90deg,var(--c) 0 25%,var(--m) 0 50%,var(--y) 0 75%,var(--k) 0)}
+.col-art{position:absolute;right:calc(var(--hs) + var(--pad));top:22px;font:900 clamp(3rem,7vw,6rem)/1 var(--f-d);color:transparent;-webkit-text-stroke:2px var(--c);pointer-events:none}
+body:has(.con-form) .colophon-hello{display:none}
+@media (max-width:800px){.colophon{grid-template-columns:minmax(0,1fr)}.colophon .colophon-socials,.colophon .colophon-links{grid-column:1;grid-row:auto}.col-art{display:none}.colophon::after{width:90px}}
+
+/* ---------- flow between sheets ---------- */
+main#main .pg+.pg{padding-top:56px;border-top:1px dashed rgba(40,28,14,.35)}
+.hint+.events-list{margin-top:1.4rem}
+.all-events+.hint{margin-top:.9rem}
+
+/* ---------- fill: greenbar bands ---------- */
+.print-sheet .pg,body>main.web .pg{background-image:repeating-linear-gradient(to bottom,rgba(0,150,110,.06) 0 72px,transparent 72px 144px)}

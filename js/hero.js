@@ -72,7 +72,7 @@ async function start() {
     const out = Math.round(vh * 0.8);
     root.style.setProperty('--out', out + 'px');
     // the back cover needs room for the footer text; smaller screens keep the plain footer
-    const outro = vw > 900 && vh >= 620;
+    const outro = false; // the footer is a normal paper sheet now (css/paper.css)
     root.classList.toggle('outro-on', outro);
     L = { vw, vh, P, W, pitch, strip, hole, dive, out, dpr, outro };
   }

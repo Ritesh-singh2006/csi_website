@@ -101,6 +101,7 @@ function select(key, data) {
     t.tabIndex = on ? 0 : -1;
   });
   renderYear(key, data);
+  $('#tm-panel').setAttribute('aria-labelledby', 'tab-' + key);
   if (location.hash.slice(1) !== key) history.replaceState(null, '', '#' + key);
 }
 

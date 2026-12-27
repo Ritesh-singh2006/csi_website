@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>CSI DBIT | Computer Society of India, DBIT</title>
-  <meta name="description" content="The largest student chapter in DBIT: workshops, contests and the people who run them.">
+  <meta name="description" content="Workshops, contests and the people who run them at CSI DBIT.">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/print.css">
@@ -16,7 +16,7 @@
   <link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="CSI DBIT | Computer Society of India, DBIT">
-  <meta property="og:description" content="The largest student chapter in DBIT: workshops, contests and the people who run them.">
+  <meta property="og:description" content="Workshops, contests and the people who run them at CSI DBIT.">
   <meta property="og:image" content="https://csi.dbit.in/img/icons/android-chrome-512x512.png">
 </head>
 <body>
@@ -27,16 +27,41 @@
     <section class="cover" aria-labelledby="h1">
       <p class="eyebrow">Edition 2026–27 · Kurla, Mumbai</p>
       <h1 id="h1">Computer Society of India</h1>
-      <p class="lede">The largest student chapter in DBIT. Workshops, contests and the people who run them.</p>
+      <p class="lede">Workshops, contests and the people who run them.</p>
       <a class="btn" href="csi-membership.html">Join the chapter <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="pg creed" id="about" aria-label="Culture, support and integration">
+      <div class="creed-ink" aria-hidden="true"><i></i></div>
+      <ul class="creed-list">
+        <li data-ink="m"><h3>Culture</h3><p>At our technical club, we foster a culture of continuous learning, providing opportunities for members to expand their knowledge and skills in various technical domains.</p></li>
+        <li data-ink="y"><h3>Support</h3><p>We strive to create a welcoming and inclusive environment within our club, ensuring that all members feel supported and valued in their pursuit of technical excellence.</p></li>
+        <li data-ink="c"><h3>Integration</h3><p>Integration is not just a buzzword for us—it's a core value. We embrace integration as a driving force behind our club's success, as we believe that diverse and integrated teams are capable of achieving remarkable things.</p></li>
+      </ul>
+    </section>
+
+    <section class="pg creed flip" id="vision" aria-label="Vision, mission and values">
+      <div class="creed-ink" aria-hidden="true"><i></i></div>
+      <ul class="creed-list">
+        <li data-ink="c"><h3>Vision</h3><p>Innovate ideas and to facilitate OpenSource culture along with research attitude</p></li>
+        <li data-ink="m"><h3>Mission</h3><p>DBIT-CSI is to facilitate Research, knowledge Sharing, learning and Career Enhancement for all categories of IT Professional.</p></li>
+        <li data-ink="y"><h3>Values</h3><p>To serve the student Community by bridging the gap between Academics and Industry Outcomes.</p></li>
+      </ul>
     </section>
 
     <section class="pg" id="events" aria-labelledby="e-h">
       <p class="slug" data-ink="c">Recent events</p>
       <h2 class="h2" id="e-h">Latest first</h2>
-      <p class="hint">Every event here has a report on file.</p>
+      
       <ol class="events-list" id="events-list"></ol>
       <p class="all-events"><a href="events.html">All events →</a></p>
+    </section>
+    <section class="pg creed low" id="team" aria-label="Team and joining">
+      <div class="creed-ink" aria-hidden="true"><i></i></div>
+      <ul class="creed-list">
+        <li data-ink="y"><h3>Team</h3><p><a href="team.html">Meet the current team →</a></p></li>
+        <li data-ink="m"><h3>Join</h3><p>People join by contacting the team. <a href="csi-membership.html">See membership details</a>, or write to <a href="mailto:csidbit@gmail.com">csidbit@gmail.com</a>.</p></li>
+      </ul>
     </section>
   </main>
 
@@ -75,5 +100,6 @@
       showDataError('events.json', err);
     }
   </script>
+  <script type="module" src="js/home-about.js"></script>
 </body>
 </html>

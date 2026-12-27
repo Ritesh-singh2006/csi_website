@@ -75,26 +75,52 @@
 .reg { --mis: 0; text-shadow: calc(var(--mis) * -1px) calc(var(--mis) * -.4px) 0 var(--c), calc(var(--mis) * 1px) calc(var(--mis) * .45px) 0 var(--m), calc(var(--mis) * .25px) calc(var(--mis) * 1.1px) 0 var(--y); }
 
 /* the paper below matches the 3D sheet, so the dive lands on it */
-html.hero3d main#main > .pg { width: var(--W); --hs: var(--strip); --hp: var(--pitch); --hr: calc(var(--holepx) / 2); }
+html.hero3d main#main > .pg, html.hero3d .colophon { width: var(--W); --hs: var(--strip); --hp: var(--pitch); --hr: calc(var(--holepx) / 2); }
 
 @media (max-width: 900px) {
   .hero3d .cover-copy { width: auto; right: var(--pad); bottom: clamp(22px, 5vh, 44px); gap: .85rem; }
   .hero3d .cover .lede, .cover-hint { display: none; }
 }
 
-/* ---------- back cover: the footer is printed on a flat sheet ---------- */
-.hero3d.outro-on #site-footer { height: var(--P); }
-.hero3d.outro-on .colophon {
-  height: var(--P); width: var(--W); margin: 0 auto; background: none; color: var(--k);
-  grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; row-gap: clamp(.6rem, 2vh, 1.3rem);
-  align-content: center; align-items: start;
-  padding: 8% 30% 14% calc(var(--strip) + 5%);
-}
-.hero3d.outro-on .colophon > * { grid-column: 1 / -1; }
-.hero3d.outro-on .colophon address, .hero3d.outro-on .colophon-socials { grid-column: auto; }
-.hero3d.outro-on .colophon address { color: var(--k); }
-.hero3d.outro-on .colophon-socials { flex-direction: column; }
-.hero3d.outro-on .colophon-socials a, .hero3d.outro-on .colophon-fine a { color: var(--k); }
-.hero3d.outro-on .colophon-links { border-block: 2px solid var(--k); padding: .8rem 0; }
-.hero3d.outro-on .colophon-fine { color: var(--k2); }
-.hero3d.outro-on .colophon-hello { font-size: clamp(2.6rem, 10vh, 5.5rem); }
+
+/* ---------- creed: the cover's ink carries on down the sheet ---------- */
+.creed-ink{position:absolute;inset:0 var(--hs,36px);overflow:hidden;pointer-events:none}
+.creed-ink i{position:absolute;width:min(74%,720px);aspect-ratio:1;right:-24%;top:8%;border-radius:50%;mix-blend-mode:multiply;
+  background:radial-gradient(circle at 38% 34%,#fff6c8 0 6%,#ffb000 24%,#ec008c 42%,#2b1a8f 54%,#1ca51c 62%,#ffe500 70% 100%);
+  -webkit-mask:radial-gradient(#000 58%,transparent 64%) 0 0/8px 8px;mask:radial-gradient(#000 58%,transparent 64%) 0 0/8px 8px}
+.creed-ink::after{content:"";position:absolute;width:min(74%,720px);aspect-ratio:1;right:calc(-24% + 9px);top:calc(8% - 7px);border-radius:50%;border:2px solid var(--c);mix-blend-mode:multiply}
+.creed-list{position:relative;list-style:none;margin:0;padding:0;display:grid;gap:clamp(3rem,9vh,6rem)}
+.creed-list li{max-width:27rem}
+.creed-list li:nth-child(2){margin-left:24%}
+.creed-list li:nth-child(3){margin-left:8%}
+.creed-list h3{margin:0 0 .6rem;font:900 clamp(2.6rem,7vw,5.5rem)/.95 var(--f-d);letter-spacing:-.03em;color:var(--k);text-shadow:4px 3px 0 var(--c)}
+.creed-list li[data-ink="m"] h3{text-shadow:4px 3px 0 var(--m)}
+.creed-list li[data-ink="y"] h3{text-shadow:4px 3px 0 var(--y)}
+.creed-list p{margin:0;font:1.05rem/1.55 var(--f-t)}
+@media (max-width:800px){.creed-list li:nth-child(n){margin-left:0}.creed-ink i,.creed-ink::after{opacity:.3}}
+
+/* ---------- more sheets in the same print style ---------- */
+.flip .creed-ink i{right:auto;left:-30%;top:18%;background:radial-gradient(circle at 62% 34%,#eafcff 0 6%,#00aeef 30%,#2b1a8f 52%,#ec008c 66%,#ffe500 76% 100%)}
+.flip .creed-ink::after{right:auto;left:calc(-30% - 9px);top:calc(18% - 7px);border-color:var(--m)}
+.flip .creed-list li{margin-left:auto}
+.flip .creed-list li:nth-child(2){margin-left:auto;margin-right:22%}
+.flip .creed-list li:nth-child(3){margin-left:auto;margin-right:6%}
+.low .creed-ink i{width:min(56%,520px);top:42%;right:-18%}
+.low .creed-ink::after{width:min(56%,520px);top:calc(42% - 7px);right:calc(-18% + 9px);border-color:var(--y)}
+.creed-list .big{font:800 1.6rem/1.2 var(--f-d);margin:.4rem 0 0}
+.creed-list a{color:var(--k)}
+#events .h2{text-shadow:4px 3px 0 var(--c)}
+#events .events-list li:nth-child(n+4){display:none}
+@media (max-width:800px){.flip .creed-list li:nth-child(n){margin:0}}
+/* the ink stays off the text: smaller, further out, words in their own column */
+.creed .creed-ink i,.creed .creed-ink::after{width:min(58%,600px)}
+.creed .creed-ink i{right:-24%}
+.creed .creed-ink::after{right:calc(-24% + 9px)}
+.creed .creed-list li:nth-child(2){margin-left:12%}
+.creed .creed-list li:nth-child(3){margin-left:4%}
+.creed.flip .creed-ink i{right:auto;left:-24%}
+.creed.flip .creed-ink::after{right:auto;left:calc(-24% - 9px)}
+.creed.flip .creed-list li{margin-left:auto;margin-right:0}
+.creed.flip .creed-list li:nth-child(2){margin-left:auto;margin-right:8%}
+.creed.flip .creed-list li:nth-child(3){margin-left:auto;margin-right:3%}
+@media (max-width:800px){.creed .creed-list li:nth-child(n){margin:0}.creed .creed-ink i,.creed .creed-ink::after{opacity:.18}}
