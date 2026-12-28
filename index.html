@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <!-- Home always opens at the top, so the 3D cover also runs after a reload -->
+  <script>history.scrollRestoration = 'manual'; if (location.hash) history.replaceState(null, '', location.pathname + location.search);</script>
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>CSI DBIT | Computer Society of India, DBIT</title>
   <meta name="description" content="Workshops, contests and the people who run them at CSI DBIT.">
@@ -100,6 +102,5 @@
       showDataError('events.json', err);
     }
   </script>
-  <script type="module" src="js/home-about.js"></script>
 </body>
 </html>

@@ -23,6 +23,7 @@ const sstep = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t 
 const load = (src) => new Promise((ok, fail) => {
   const s = document.createElement('script');
   s.src = src;
+  s.async = false; // download together, run in this order
   s.onload = ok;
   s.onerror = () => fail(new Error('could not load ' + src));
   document.head.append(s);
@@ -41,7 +42,7 @@ const busy = () => window.scrollY > 40 || location.hash;
 if (cover && !calm && !busy()) start().catch((err) => console.warn('3D cover off:', err));
 
 async function start() {
-  for (const src of LIBS) await load(src);
+  await Promise.all(LIBS.map(load));
   await Promise.race([
     Promise.all(['900 80px "Libre Franklin"', '800 40px "Libre Franklin"', '700 40px "Libre Franklin"',
       'italic 400 40px "Newsreader"', '500 20px "IBM Plex Mono"'].map((f) => document.fonts.load(f))),
@@ -214,6 +215,8 @@ async function start() {
   gsap.ticker.add(tick);
 
   const tl = buildRun();
+  // draw once now, so the flat cover stays on screen until the 3D one is ready
+  tick(0, 16);
   setTimeout(() => tl.timeScale(1.6).play(0), 450);
   addEventListener('scroll', () => { if (tl.progress() < 1 && window.scrollY > 40) tl.timeScale(6); }, { passive: true });
   hint.querySelector('button').addEventListener('click', () => {
