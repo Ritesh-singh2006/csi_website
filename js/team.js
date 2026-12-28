@@ -76,6 +76,15 @@ function list(members) {
   return ul;
 }
 
+// One page of the album: handwritten heading, then the photos (or the typed list).
+function albumPage(title, year, members) {
+  const page = el('section', 'tm-page');
+  const h = el('h2', 'tm-sub', title);
+  h.dataset.year = year.replace('-', '\u2013');
+  page.append(h, list(members));
+  return page;
+}
+
 function renderYear(key, data) {
   const panel = $('#tm-panel');
   const y = data[key];
@@ -83,12 +92,9 @@ function renderYear(key, data) {
   if (y.note && !(y.core || []).length && !(y.junior || []).length) {
     kids.push(el('p', 'tm-note', y.note));
   } else {
-    if ((y.core || []).length) {
-      kids.push(el('h2', 'tm-sub', 'Core team'), list(y.core));
-    }
-    if ((y.junior || []).length) {
-      kids.push(el('h2', 'tm-sub', 'Junior core team'), list(y.junior));
-    }
+    const year = y.label || key;
+    if ((y.core || []).length) kids.push(albumPage('Core team', year, y.core));
+    if ((y.junior || []).length) kids.push(albumPage('Junior core team', year, y.junior));
     if (!kids.length) kids.push(el('p', 'tm-note', 'No members listed for this year.'));
   }
   panel.replaceChildren(...kids);

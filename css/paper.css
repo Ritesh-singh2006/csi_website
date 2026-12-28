@@ -125,10 +125,6 @@ body::before {
 .lt-link:active, .ev-badge:active, .rp-dl:active, .tm-tab:active, .lb-btn:active { transform: translateY(2px); box-shadow: none; }
 .cover .btn { align-self: flex-start; }
 
-/* albums and photos: a print picked up off the desk */
-.gl-album a, .al-grid button { transition: transform .3s cubic-bezier(.3,1.4,.5,1), filter .3s ease; }
-.gl-album a:focus-visible, .al-grid button:focus-visible { transform: translateY(-6px) rotate(-1deg); }
-
 @media (hover: hover) {
   .event-row:hover, .ev-row:hover, .rp-row:hover, .hy li:hover, .mem-index li:hover { transform: translateX(6px); }
   .event-row:hover::before, .ev-row:hover::before, .rp-row:hover::before,
@@ -136,16 +132,12 @@ body::before {
 
   .btn:hover, .ev-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 0 #b8a200, 0 14px 22px rgba(0,0,0,.25); }
   .lt-link:hover, .tm-tab:hover { transform: translateY(-2px); box-shadow: 0 4px 0 var(--k); }
-
-  .gl-album a:hover, .al-grid button:hover { transform: translateY(-6px) rotate(-1deg); filter: drop-shadow(0 10px 10px rgba(0,0,0,.28)); }
-  .gl-album:nth-child(even) a:hover, .al-grid li:nth-child(even) button:hover { transform: translateY(-6px) rotate(1deg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .event-row, .ev-row, .rp-row, .hy li, .mem-index li,
   .event-row::before, .ev-row::before, .rp-row::before, .hy li::before, .mem-index li::before,
-  .btn, .ev-btn, .lt-link, .ev-badge, .rp-dl, .tm-tab, .lb-btn,
-  .gl-album a, .al-grid button { transition: none; }
+  .btn, .ev-btn, .lt-link, .ev-badge, .rp-dl, .tm-tab, .lb-btn { transition: none; }
 }
 
 .hy li, .mem-index li { padding-inline: .5rem; }
@@ -188,3 +180,5 @@ main#main:not(.web)>.pg.inked::before{right:var(--hs)}
 section:has(>.gl-albums){flex:1 1 100%}
 section:has(>.gl-albums>.gl-album:only-child){flex:0 1 240px}
 section:has(>.gl-albums>.gl-album:nth-child(2):last-child){flex:0 1 480px}
+/* phones: every year takes the full width */
+@media (max-width:600px){section:has(>.gl-albums>.gl-album:nth-child(n)){flex:1 1 100%}}

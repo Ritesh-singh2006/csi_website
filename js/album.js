@@ -46,21 +46,28 @@ function renderAlbum(a) {
   $('#al-title').textContent = a.title;
   $('#al-count').textContent = `${photos.length} photo${photos.length === 1 ? '' : 's'}`;
 
+  // Negatives are cut into strips of four frames.
   const grid = $('#al-grid');
-  photos.forEach((p, i) => {
-    const li = el('li');
-    const btn = el('button');
-    btn.type = 'button';
-    btn.setAttribute('aria-label', `Open photo ${i + 1}`);
-    const img = el('img');
-    img.src = p.thumb || p.file;
-    img.alt = p.alt || '';
-    img.loading = 'lazy';
-    btn.append(img);
-    btn.addEventListener('click', () => openAt(i));
-    li.append(btn);
-    grid.append(li);
-  });
+  for (let start = 0; start < photos.length; start += 4) {
+    const frames = photos.slice(start, start + 4);
+    const strip = el('li', 'al-strip');
+    strip.style.setProperty('--n', frames.length);
+    frames.forEach((p, k) => {
+      const i = start + k;
+      const btn = el('button', 'al-frame');
+      btn.type = 'button';
+      btn.dataset.n = `▸ ${i + 1}A`;
+      btn.setAttribute('aria-label', `Open photo ${i + 1}`);
+      const img = el('img');
+      img.src = p.thumb || p.file;
+      img.alt = p.alt || '';
+      img.loading = 'lazy';
+      btn.append(img);
+      btn.addEventListener('click', () => openAt(i));
+      strip.append(btn);
+    });
+    grid.append(strip);
+  }
   $('#al-root').hidden = false;
 }
 

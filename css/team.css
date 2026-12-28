@@ -10,36 +10,112 @@
 .tm-tab[aria-selected="true"] { background: var(--k); color: var(--stock); }
 .tm-tab:focus-visible { outline: 3px solid var(--c); outline-offset: 3px; }
 
-.tm-sub {
-  margin: clamp(32px, 5vh, 56px) 0 1rem; padding-top: .8rem; border-top: 3px solid var(--k);
-  font: 500 .68rem/1 var(--f-m); letter-spacing: .2em; text-transform: uppercase; color: var(--k2);
-}
 .tm-note {
   margin: clamp(32px, 5vh, 56px) 0 0; font: 400 1.2rem/1.4 var(--f-t); color: var(--k2);
 }
-.tm-grid {
-  list-style: none; margin: 0; padding: 0;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 1.4rem 1.2rem;
+
+/* ---------- family album: each group is one dark album page laid on the sheet ---------- */
+.tm-page {
+  --f-hand: "Caveat", "Segoe Print", "Bradley Hand", cursive;
+  position: relative; margin: clamp(30px, 5vh, 54px) 0 0;
+  padding: clamp(26px, 3.4vw, 40px) clamp(16px, 3.4vw, 40px) clamp(30px, 4vw, 46px);
+  color: #f7f2e4;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(255,240,214,.035) .8px, transparent 1.3px) 0 0 / 5px 5px,
+    radial-gradient(circle at 3px 4px, rgba(0,0,0,.28) .8px, transparent 1.3px) 0 0 / 7px 7px,
+    linear-gradient(160deg, #2c2824, #201d1a 55%, #272320);
+  box-shadow: 0 16px 30px rgba(0,0,0,.34), inset 0 1px 0 rgba(255,255,255,.08);
 }
-.tm-card { margin: 0; }
+.tm-page::before { /* the ruled frame printed on album paper */
+  content: ""; position: absolute; inset: 8px; pointer-events: none;
+  border: 1px solid rgba(247,242,228,.15);
+}
+.tm-sub {
+  position: relative; margin: 0 0 clamp(22px, 3vw, 34px); text-align: center;
+  font: 600 clamp(2.1rem, 4.6vw, 2.8rem)/1 var(--f-hand); color: #f7f2e4;
+}
+.tm-sub::after { content: ", " attr(data-year); color: #c9bda2; }
+
+.tm-grid {
+  list-style: none; margin: 0; padding: 0; position: relative;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: 2rem 1.6rem;
+}
+.tm-card { margin: 0; text-align: center; }
+/* the mount: tilted a little, with four paper corners holding the print */
+.tm-card figure { position: relative; rotate: -1.3deg; filter: drop-shadow(0 5px 6px rgba(0,0,0,.5)); }
+.tm-card:nth-child(3n+2) figure { rotate: 1.2deg; }
+.tm-card:nth-child(3n) figure { rotate: -.4deg; }
+.tm-card figure::after {
+  content: ""; position: absolute; inset: -3px; pointer-events: none;
+  background:
+    linear-gradient(135deg, #0b0a09 46%, #8a7d6c 48.5%, transparent 51%) top left,
+    linear-gradient(225deg, #0b0a09 46%, #8a7d6c 48.5%, transparent 51%) top right,
+    linear-gradient(45deg, #0b0a09 46%, #8a7d6c 48.5%, transparent 51%) bottom left,
+    linear-gradient(315deg, #0b0a09 46%, #8a7d6c 48.5%, transparent 51%) bottom right;
+  background-size: 26px 26px; background-repeat: no-repeat;
+}
 .tm-photo {
   width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block;
-  background: var(--stock2); border: 1px solid rgba(23,22,26,.35);
+  padding: 9px; background: #fbf7ec;
+  /* deckled edge of an old print */
+  -webkit-mask: linear-gradient(#000 0 0) center / calc(100% - 7px) calc(100% - 7px) no-repeat,
+    radial-gradient(circle, #000 3.7px, transparent 4.2px) 0 0 / 7px 7px round;
+  mask: linear-gradient(#000 0 0) center / calc(100% - 7px) calc(100% - 7px) no-repeat,
+    radial-gradient(circle, #000 3.7px, transparent 4.2px) 0 0 / 7px 7px round;
+  transition: transform .35s cubic-bezier(.3,1.4,.5,1);
 }
+.tm-card:focus-within .tm-photo { transform: translateY(-7px) rotate(1.8deg); }
+@media (hover: hover) {
+  .tm-card:hover .tm-photo { transform: translateY(-7px) rotate(1.8deg); }
+}
+/* no photo yet: an empty slot waiting between its corners */
 .tm-ph {
-  display: grid; place-items: center; width: 100%; aspect-ratio: 4 / 5;
-  background: repeating-linear-gradient(135deg, var(--stock2) 0 10px, var(--stock) 10px 20px);
-  border: 1px dashed rgba(23,22,26,.5);
-  font: 500 .6rem var(--f-m); letter-spacing: .14em; text-transform: uppercase; color: var(--k3);
+  display: grid; place-items: center; width: 100%; aspect-ratio: 4 / 5; padding: 14px;
+  background: rgba(255,255,255,.035); border: 1px dashed rgba(247,242,228,.3);
+  font: 600 1.3rem/1.15 var(--f-hand); color: #b3a892;
 }
-.tm-name { margin: .6rem 0 0; font: 800 1.05rem/1.2 var(--f-d); letter-spacing: -.01em; }
-.tm-role { margin: .2rem 0 0; font: 500 .66rem/1.4 var(--f-m); letter-spacing: .1em; text-transform: uppercase; color: var(--k2); }
-.tm-links { display: flex; gap: .8rem; margin: .4rem 0 0; font: 500 .62rem var(--f-m); letter-spacing: .12em; text-transform: uppercase; }
-.tm-links a { color: var(--cd); }
-/* masthead list: role, dotted leader, name */
-.tm-mast { margin: 0; }
+.tm-name { margin: .85rem 0 0; font: 600 1.55rem/1.05 var(--f-hand); overflow-wrap: anywhere; }
+.tm-role { margin: .3rem 0 0; font: 500 .62rem/1.5 var(--f-m); letter-spacing: .09em; text-transform: uppercase; color: #c9bda2; }
+.tm-links { display: flex; flex-wrap: wrap; gap: 0 .9rem; margin: .25rem 0 0; font: 500 .62rem var(--f-m); letter-spacing: .12em; text-transform: uppercase; }
+.tm-links a { color: var(--cd); padding: .3rem 0; }
+.tm-card .tm-links { justify-content: center; }
+.tm-card .tm-links a { color: #8fdcf7; }
+
+/* a group with no photos yet: a typed list taped into the album */
+.tm-mast {
+  position: relative; max-width: 40rem; margin: 0 auto; rotate: -.35deg;
+  padding: clamp(16px, 2.6vw, 28px) clamp(16px, 3vw, 34px);
+  background: #f6f1e2; color: var(--k); box-shadow: 0 8px 16px rgba(0,0,0,.4);
+}
+.tm-mast::before, .tm-mast::after {
+  content: ""; position: absolute; top: -9px; width: 74px; height: 22px;
+  background: rgba(214,196,150,.8);
+}
+.tm-mast::before { left: -22px; rotate: -38deg; }
+.tm-mast::after { right: -22px; rotate: 38deg; }
 .tm-ent { display: flex; align-items: baseline; gap: .7rem; padding: .55rem 0; }
 .tm-ent::before { content: ""; order: 2; flex: 1; min-width: 1rem; border-bottom: 2px dotted rgba(23,22,26,.4); }
 .tm-ent dt { order: 1; max-width: 45%; font: 500 .66rem/1.4 var(--f-m); letter-spacing: .14em; text-transform: uppercase; color: var(--k2); }
 .tm-ent dd { order: 3; margin: 0; max-width: 55%; text-align: right; font: 800 clamp(1.05rem, 1.8vw, 1.5rem)/1.15 var(--f-d); letter-spacing: -.02em; }
 .tm-ent .tm-links { justify-content: flex-end; margin-top: .25rem; }
+.tm-mast .tm-ent dt { max-width: 54%; }
+
+@media (max-width: 600px) {
+  .tm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.7rem 1.1rem; }
+  .tm-photo { padding: 6px; }
+  .tm-card figure::after { background-size: 19px 19px; }
+  .tm-name { font-size: 1.35rem; }
+  /* the typed list: name first, role under it */
+  .tm-mast .tm-ent { flex-direction: column; align-items: flex-start; gap: .15rem; }
+  .tm-mast .tm-ent + .tm-ent { border-top: 1px dotted rgba(23,22,26,.35); }
+  .tm-mast .tm-ent::before { display: none; }
+  .tm-mast .tm-ent dt { order: 2; max-width: none; }
+  .tm-mast .tm-ent dd { order: 1; max-width: none; text-align: left; }
+  .tm-mast .tm-ent .tm-links { justify-content: flex-start; }
+}
+@media (max-width: 340px) {
+  .tm-grid { grid-template-columns: minmax(0, 13rem); justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tm-photo { transition: none; }
+}

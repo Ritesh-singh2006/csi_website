@@ -10,6 +10,46 @@ function el(tag, cls, text) {
   return n;
 }
 
+// The prints in the envelope. Only the cover is downloaded with the page; the two
+// behind it are fetched the first time a mouse or the keyboard reaches the album.
+function prints(album) {
+  const fan = el('div', 'gl-fan');
+  fan.setAttribute('aria-hidden', 'true');
+  const backs = [el('div', 'gl-print'), el('div', 'gl-print')];
+  const cover = el('img', 'gl-print gl-cover');
+  cover.alt = '';
+  cover.loading = 'lazy';
+  if (album.cover) cover.src = album.coverThumb || album.cover;
+  fan.append(...backs, cover);
+
+  const behind = album.images.filter((p) => p.file !== album.cover).slice(0, backs.length);
+  let done = false;
+  const fill = () => {
+    if (done) return;
+    done = true;
+    behind.forEach((p, i) => {
+      const img = el('img');
+      img.alt = '';
+      img.onload = () => img.classList.add('is-in');
+      img.src = p.thumb || p.file;
+      backs[i].append(img);
+    });
+  };
+  return { fan, fill };
+}
+
+// The paper wallet in front of the prints.
+function wallet(album, year) {
+  const pocket = el('div', 'gl-pocket');
+  const front = el('div', 'gl-wallet');
+  const meta = el('p', 'gl-meta');
+  const n = album.images.length;
+  meta.append(el('span', null, `${n} photo${n === 1 ? '' : 's'}`), el('span', null, String(year)));
+  front.append(el('p', 'gl-title', album.title), meta);
+  pocket.append(front);
+  return pocket;
+}
+
 function render(albums, year) {
   const groups = $('#gl-groups');
   const shown = albums.filter((a) => year === 'all' || String(a.year) === year);
@@ -27,15 +67,10 @@ function render(albums, year) {
       const li = el('li', 'gl-album');
       const link = el('a');
       link.href = 'album.html?id=' + encodeURIComponent(a.id);
-      if (a.cover) {
-        const img = el('img', 'gl-cover');
-        img.src = a.coverThumb || a.cover;
-        img.alt = '';
-        img.loading = 'lazy';
-        link.append(img);
-      }
-      link.append(el('p', 'gl-title', a.title));
-      link.append(el('p', 'gl-meta', `${a.images.length} photo${a.images.length === 1 ? '' : 's'}`));
+      const { fan, fill } = prints(a);
+      link.append(fan, wallet(a, y));
+      link.addEventListener('pointerenter', (e) => { if (e.pointerType !== 'touch') fill(); });
+      link.addEventListener('focus', () => { if (link.matches(':focus-visible')) fill(); });
       li.append(link);
       ul.append(li);
     });
