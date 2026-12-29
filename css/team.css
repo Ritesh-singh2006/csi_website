@@ -56,7 +56,7 @@
 }
 .tm-photo {
   width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block;
-  padding: 9px; background: #fbf7ec;
+  padding: 9px; background: #fff;
   /* deckled edge of an old print */
   -webkit-mask: linear-gradient(#000 0 0) center / calc(100% - 7px) calc(100% - 7px) no-repeat,
     radial-gradient(circle, #000 3.7px, transparent 4.2px) 0 0 / 7px 7px round;

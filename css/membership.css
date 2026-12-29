@@ -17,8 +17,64 @@
 .mem-card-org{margin:0;font:800 .8rem var(--f-d);letter-spacing:.12em;text-transform:uppercase}
 .mem-card-name{margin:.4rem 0 0;font:900 1.7rem/1 var(--f-d)}
 .mem-card-status{margin:.5rem 0 0;font:500 .7rem var(--f-m);letter-spacing:.1em;text-transform:uppercase}
-.mem-plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin:1.5rem 0 0}
-.mem-plan{border:2px dashed var(--ink);padding:1.5rem;display:grid;gap:.4rem;background:var(--paper2)}
+/* ---------- the two plans are ticket stubs ---------- */
+.mem-plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.4rem;max-width:46rem;margin:1.5rem 0 0;filter:drop-shadow(0 6px 6px rgba(0,0,0,.2))}
+.mem-plan{
+  --stub:4rem;
+  position:relative;display:grid;align-content:start;gap:.3rem;
+  padding:1.1rem calc(var(--stub) + 1.1rem) 1.4rem 1.4rem;background:#fbfaf3;
+  /* a half circle bitten out of the top and bottom, where the stub tears off */
+  -webkit-mask:
+    radial-gradient(circle at calc(100% - var(--stub)) 0,#0000 11px,#000 11.6px) top/100% 51% no-repeat,
+    radial-gradient(circle at calc(100% - var(--stub)) 100%,#0000 11px,#000 11.6px) bottom/100% 51% no-repeat;
+  mask:
+    radial-gradient(circle at calc(100% - var(--stub)) 0,#0000 11px,#000 11.6px) top/100% 51% no-repeat,
+    radial-gradient(circle at calc(100% - var(--stub)) 100%,#0000 11px,#000 11.6px) bottom/100% 51% no-repeat;
+}
 .mem-plan--alt{background:var(--yellow)}
+.mem-plan::before{
+  content:"CSI DBIT · Membership";content:"CSI DBIT · Membership" / "";
+  margin-bottom:.6rem;padding-bottom:.5rem;border-bottom:2px solid var(--ink);
+  font:600 .6rem/1.5 var(--f-m);letter-spacing:.16em;text-transform:uppercase;
+}
+.mem-plan::after{
+  content:attr(data-stub);content:attr(data-stub) / "";
+  position:absolute;top:0;bottom:0;right:0;width:var(--stub);
+  display:grid;place-content:center;border-left:3px dotted var(--ink);
+  writing-mode:vertical-rl;white-space:nowrap;
+  font:800 .74rem var(--f-d);letter-spacing:.22em;text-transform:uppercase;
+}
 .mem-amt{margin:0;font:900 clamp(2.6rem,6vw,4rem)/1 var(--f-d)}
 .mem-term{margin:0;font:800 1.15rem var(--f-d)}
+.mem-plan .mono{margin:.2rem 0 0}
+
+/* ---------- the five perks are file dividers, each with its own tab ---------- */
+.perk{
+  --tab:var(--magenta);
+  position:relative;margin:0 0 52px;padding:28px clamp(16px,4vw,36px) 28px;
+  background:#fbfaf3;border-top:6px solid var(--tab);
+  box-shadow:0 -4px 14px rgba(0,0,0,.14),0 8px 18px rgba(0,0,0,.12);
+  scroll-margin-top:calc(84px + var(--i) * 34px);
+}
+.perk:first-child{margin-top:34px}
+.perk:last-child{margin-bottom:0}
+#p2,#p5{--tab:var(--cyan)}
+#p3{--tab:var(--yellow)}
+.perk::before{
+  content:attr(data-tab);content:attr(data-tab) / "";
+  position:absolute;bottom:100%;margin-bottom:6px;left:calc(var(--i) * 20%);width:20%;height:28px;
+  overflow:hidden;white-space:nowrap;text-align:center;border-radius:9px 9px 0 0;
+  background:var(--tab);color:var(--ink);
+  font:600 clamp(.5rem,2.5vw,.66rem)/30px var(--f-m);letter-spacing:.04em;text-transform:uppercase;
+}
+.perks--stack .perk{position:sticky;top:calc(84px + var(--i) * 34px)}
+.perk .slug{margin-bottom:.9rem}
+.perk .mem-h{font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.05;letter-spacing:-.03em}
+.perk .mem-tag{margin-bottom:.8rem}
+.perk .mem-body,.perk .mem-tags{margin-bottom:1rem}
+.perk .mem-tags:last-child{margin-bottom:0}
+@media (max-width:600px){
+  .perk{margin-bottom:40px}
+  .perk .mem-tags li{padding:.3rem .5rem;font-size:.7rem}
+  .mem-plan{--stub:3.4rem}
+}

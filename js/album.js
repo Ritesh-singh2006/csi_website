@@ -46,28 +46,46 @@ function renderAlbum(a) {
   $('#al-title').textContent = a.title;
   $('#al-count').textContent = `${photos.length} photo${photos.length === 1 ? '' : 's'}`;
 
-  // Negatives are cut into strips of four frames.
+  // Frames keep each photo's own shape, so nothing is cropped. Strips are filled until
+  // the shapes add up to about STRIP, which keeps every strip close to the same height.
+  const STRIP = 4.8;
+  const shape = (p) => (p.w && p.h ? p.w / p.h : 1.5);
+  const strips = [[]];
+  let sum = 0;
+  photos.forEach((p, i) => {
+    const r = shape(p);
+    if (sum && Math.abs(sum + r - STRIP) > Math.abs(sum - STRIP)) { strips.push([]); sum = 0; }
+    strips[strips.length - 1].push(i);
+    sum += r;
+  });
+
   const grid = $('#al-grid');
-  for (let start = 0; start < photos.length; start += 4) {
-    const frames = photos.slice(start, start + 4);
+  strips.forEach((frames) => {
     const strip = el('li', 'al-strip');
-    strip.style.setProperty('--n', frames.length);
-    frames.forEach((p, k) => {
-      const i = start + k;
+    const total = frames.reduce((t, i) => t + shape(photos[i]), 0);
+    if (total < STRIP * 0.85) { // a short last strip is cut shorter, not stretched
+      strip.classList.add('al-strip--cut');
+      strip.style.setProperty('--fill', (total / STRIP).toFixed(3));
+      strip.style.setProperty('--n', frames.length);
+    }
+    frames.forEach((i) => {
+      const p = photos[i];
       const btn = el('button', 'al-frame');
       btn.type = 'button';
+      btn.style.setProperty('--ar', shape(p).toFixed(3));
       btn.dataset.n = `▸ ${i + 1}A`;
       btn.setAttribute('aria-label', `Open photo ${i + 1}`);
       const img = el('img');
       img.src = p.thumb || p.file;
       img.alt = p.alt || '';
       img.loading = 'lazy';
+      if (p.w && p.h) { img.width = p.w; img.height = p.h; }
       btn.append(img);
       btn.addEventListener('click', () => openAt(i));
       strip.append(btn);
     });
     grid.append(strip);
-  }
+  });
   $('#al-root').hidden = false;
 }
 

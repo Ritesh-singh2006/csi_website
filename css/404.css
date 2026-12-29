@@ -1,0 +1,35 @@
+/* Not-found page only: the sheet is jammed in the printer. All text stays on the flat part. */
+.printer{max-width:34rem;margin:0 auto}
+.pr-head{
+  position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:18px 22px 34px;border-radius:16px 16px 7px 7px;
+  background:linear-gradient(#4a4750,#1c1a1f);box-shadow:0 12px 20px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.28);
+}
+.pr-head::after{ /* the slot */
+  content:"";position:absolute;left:5%;right:5%;bottom:9px;height:10px;border-radius:5px;background:#000;
+  box-shadow:0 1px rgba(255,255,255,.18);
+}
+.pr-lcd{
+  padding:.5rem .75rem;border-radius:3px;background:#0f1a0f;color:#9dff8a;white-space:nowrap;
+  font:500 clamp(.68rem,3vw,.8rem) var(--f-m);letter-spacing:.08em;box-shadow:inset 0 0 8px #000;
+}
+.pr-keys{display:flex;align-items:center;gap:.55rem}
+.pr-keys i{width:18px;height:18px;border-radius:50%;background:linear-gradient(#77737f,#36333c);box-shadow:0 2px 0 #0d0c0f}
+.pr-keys b{width:11px;height:11px;border-radius:50%;background:#ff4b3e;box-shadow:0 0 9px 3px rgba(255,75,62,.55)}
+/* paper coming out of the slot */
+.pr-feed{margin-top:-20px;padding:0 6% 14px;overflow:hidden}
+.pr-out{transform:rotate(1.2deg);transform-origin:50% 0;filter:drop-shadow(0 7px 7px rgba(0,0,0,.26));animation:pr-print 1.1s steps(11) both}
+.pr-page{padding:44px clamp(18px,5vw,34px) 18px;background:#fbfaf5}
+.pr-page .slug{margin-bottom:1rem}
+.pr-page .h2{font-size:clamp(1.9rem,8vw,3rem);line-height:1;letter-spacing:-.03em;text-wrap:balance}
+.pr-page .hint{margin:.9rem 0 1.2rem}
+.pr-go{display:flex;flex-wrap:wrap;gap:.8rem;margin:0}
+/* the crumpled end */
+.pr-jam{
+  height:92px;
+  background:repeating-linear-gradient(#fbfaf5 0,#d9d4c5 14px,#aaa493 16px,#fff 17px,#fbfaf5 23px);
+  clip-path:polygon(0 0,100% 0,95% 17%,100% 34%,93% 50%,99% 67%,91% 84%,96% 100%,88% 89%,74% 100%,60% 87%,45% 100%,30% 86%,16% 100%,5% 85%,9% 67%,1% 50%,7% 34%,0 17%);
+}
+@media (max-width:380px){.pr-head{padding-inline:14px}.pr-keys i{display:none}}
+@keyframes pr-print{from{transform:translateY(-86%)}}
+@media (prefers-reduced-motion:reduce){.pr-out{animation:none}}

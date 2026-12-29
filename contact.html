@@ -32,11 +32,14 @@
         <p><a href="https://maps.google.com/?q=Don+Bosco+Institute+of+Technology+Kurla" rel="noopener">Open in Google Maps</a></p>
 
         <form class="con-form" action="https://formsubmit.co/csidbit@gmail.com" method="POST" id="conForm">
-          <label>Name <input name="name" required autocomplete="name"></label>
-          <label>Email <input name="email" type="email" required autocomplete="email"></label>
-          <label>Message <textarea name="message" rows="5" required></textarea></label>
+          <div class="letter">
+            <p class="letter-to">To: csidbit@gmail.com</p>
+            <p class="letter-dear">Dear CSI DBIT,</p>
+            <p class="letter-line">My name is <input name="name" required autocomplete="name" aria-label="Your name" placeholder="your name"> and you can write back to me at <span class="letter-end"><input name="email" type="email" required autocomplete="email" aria-label="Your email" placeholder="your email">.</span></p>
+            <textarea name="message" rows="5" required aria-label="Message" placeholder="Write your message here"></textarea>
+          </div>
           <input type="hidden" name="_next" id="conNext" value="">
-          <button class="btn" type="submit">Send message</button>
+          <div class="envelope"><button class="btn" type="submit">Send message</button></div>
         </form>
       </section>
     </main>

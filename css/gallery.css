@@ -25,7 +25,7 @@
 .gl-album { --ink: var(--c); }
 .gl-album:nth-child(3n+2) { --ink: var(--m); }
 .gl-album:nth-child(3n) { --ink: var(--y); }
-.gl-album a { display: block; position: relative; padding-top: 40%; color: inherit; text-decoration: none; }
+.gl-album a { display: block; position: relative; padding-top: 48%; color: inherit; text-decoration: none; }
 .gl-album a:hover .gl-title { text-decoration: underline; }
 .gl-album a:focus-visible { outline: 0; }
 .gl-album a:focus-visible .gl-pocket { outline: 3px solid var(--c); outline-offset: 4px; }
@@ -38,9 +38,9 @@
 }
 .gl-print:nth-child(1) { transform: rotate(-4.5deg); }
 .gl-print:nth-child(2) { transform: rotate(3.5deg); }
-.gl-print img { display: block; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .25s; }
+.gl-print img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; opacity: 0; transition: opacity .25s; }
 .gl-print img.is-in { opacity: 1; }
-.gl-cover { display: block; object-fit: cover; object-position: 50% 30%; }
+.gl-cover { display: block; object-fit: cover; object-position: 50% 62%; }
 
 .gl-pocket { position: relative; filter: drop-shadow(0 6px 7px rgba(0,0,0,.28)); }
 .gl-wallet {
@@ -91,9 +91,7 @@
   box-shadow: 0 18px 32px rgba(0,0,0,.3), inset 0 0 34px rgba(120,96,48,.24);
 }
 .al-strip {
-  position: relative; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: var(--g);
-  /* the last strip is cut shorter when it holds fewer than four frames */
-  width: calc(2 * var(--p) - var(--g) + var(--n) * (100% - 2 * var(--p) + var(--g)) / 4);
+  position: relative; display: flex; align-items: center; gap: var(--g);
   padding: var(--edge) var(--p); border-radius: 3px; rotate: -.45deg;
   background:
     var(--perf) 0 11px / 17px 13px repeat-x,
@@ -101,6 +99,7 @@
     linear-gradient(#2b231c, #17120e 24% 76%, #261f18);
   box-shadow: 0 8px 14px rgba(52,36,10,.36);
 }
+.al-strip--cut { width: calc((100% - 2 * var(--p) - 3 * var(--g)) * var(--fill) + (var(--n) - 1) * var(--g) + 2 * var(--p)); }
 .al-strip + .al-strip { margin-top: clamp(16px, 2.4vw, 24px); }
 .al-strip:nth-child(even) { rotate: .4deg; margin-left: 5px; }
 .al-strip::before { /* edge printing */
@@ -109,9 +108,9 @@
   position: absolute; left: var(--p); right: var(--p); top: 1px; overflow: hidden; white-space: pre;
   font: 600 8px/10px var(--f-m); letter-spacing: .24em; color: #e79f41;
 }
-.al-frame { position: relative; display: block; min-width: 0; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.al-frame { position: relative; display: block; flex: calc(var(--ar) * 100) 1 0; min-width: 0; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .al-frame img {
-  display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 35%;
+  display: block; width: 100%; height: auto; aspect-ratio: var(--ar); object-fit: cover;
   border-radius: 3px; background: #3a322a; transition: filter .2s;
 }
 .al-frame::after { /* frame number */
@@ -133,18 +132,20 @@
 
 /* phones: the strips hang top to bottom so each frame stays big */
 @media (max-width: 600px) {
-  .al-grid { padding-inline: 14px; }
+  .al-grid { padding-inline: 10px; border-width: 7px; }
   .al-strip, .al-strip:nth-child(even) {
-    width: auto; margin-left: 0; grid-template-columns: minmax(0, 1fr);
-    padding: var(--p) var(--edge); rotate: -.25deg;
+    flex-direction: column; align-items: stretch; width: auto; margin-left: 0;
+    padding: var(--p) 26px; rotate: -.25deg;
     background:
-      var(--perf-v) 11px 0 / 13px 17px repeat-y,
-      var(--perf-v) calc(100% - 11px) 0 / 13px 17px repeat-y,
+      var(--perf-v) 9px 0 / 13px 17px repeat-y,
+      var(--perf-v) calc(100% - 9px) 0 / 13px 17px repeat-y,
       linear-gradient(90deg, #2b231c, #17120e 24% 76%, #261f18);
   }
   .al-strip:nth-child(even) { rotate: .25deg; }
-  .al-strip::before { writing-mode: vertical-rl; top: var(--p); bottom: var(--p); left: 1px; right: auto; }
-  .al-frame::after { writing-mode: vertical-rl; left: auto; right: -29px; bottom: auto; top: 4px; }
+  .al-frame { flex: none; }
+  .al-frame img { width: min(100%, calc(var(--ar) * 21rem)); margin-inline: auto; }
+  .al-strip::before { writing-mode: vertical-rl; top: var(--p); bottom: var(--p); left: 0; right: auto; }
+  .al-frame::after { writing-mode: vertical-rl; left: auto; right: -25px; bottom: auto; top: 4px; }
 }
 @media (prefers-reduced-motion: reduce) { .al-frame img, .al-frame::before { transition: none; } }
 

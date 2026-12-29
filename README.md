@@ -31,7 +31,7 @@ Then open <http://localhost:8000>. On some systems the command is `python3`.
 | `css/`, `js/` | Styles and scripts |
 | `data/` | Site content as JSON |
 | `img/`, `reports/` | Images, videos and event report PDFs |
-| `assets/` | Older media. The Team page still uses `assets/img/team/` |
+| `assets/` | Older media, not used by the site |
 | `scripts/` | Maintenance checks, not used by the site |
 
 ## Updating content

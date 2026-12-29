@@ -12,25 +12,59 @@
 .rp-year span {
   font: 500 .68rem var(--f-m); letter-spacing: .14em; text-transform: uppercase; color: var(--k2);
 }
-.rp-list { list-style: none; margin: 0; padding: 0; }
-.rp-row {
-  display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 1.2rem; align-items: center;
-  padding: .9rem .6rem; border-bottom: 1px solid rgba(23,22,26,.35);
+.rp-list {
+  list-style: none; margin: 1rem 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 1.6rem 1.4rem;
 }
-.rp-row:nth-child(odd) { background: rgba(0,174,239,.075); }
-.rp-title { margin: 0; font: 800 1.1rem/1.25 var(--f-d); letter-spacing: -.01em; }
+
+/* each report is a bound cover with a folded corner */
+.rp-row {
+  --ink: var(--cd);
+  position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: flex-start; gap: .6rem;
+  aspect-ratio: 3 / 4; padding: .85rem .9rem 1rem 1.35rem; color: var(--k); border-top: 9px solid var(--ink);
+  background:
+    /* bound edge */
+    linear-gradient(90deg, var(--ink) 0 .42rem, rgba(0,0,0,.1) .42rem .52rem, transparent .52rem),
+    /* lines of the first page showing through */
+    repeating-linear-gradient(transparent 0 9px, rgba(23,22,26,.09) 9px 10px) 1.35rem 68% / calc(100% - 2.25rem) 40px no-repeat,
+    #fdfcf7;
+  box-shadow: 0 8px 18px rgba(0,0,0,.2), 0 1px 3px rgba(0,0,0,.2);
+  transition: transform .25s cubic-bezier(.2,.85,.2,1), box-shadow .25s;
+}
+.rp-row:nth-child(3n+2) { --ink: var(--m); }
+.rp-row:nth-child(3n) { --ink: var(--y); }
+.rp-row::before {
+  content: "CSI DBIT · Report"; content: "CSI DBIT · Report" / "";
+  font: 600 .54rem/1.5 var(--f-m); letter-spacing: .14em; text-transform: uppercase; color: var(--k2);
+}
+.rp-row::after {
+  content: ""; position: absolute; right: 0; bottom: 0; width: 20px; height: 20px; pointer-events: none;
+  background: linear-gradient(315deg, var(--stock) 50%, #d6d0bd 50%); box-shadow: -3px -3px 6px rgba(0,0,0,.13);
+  transition: width .25s, height .25s;
+}
+.rp-title { margin: 0; font: 900 1.08rem/1.16 var(--f-d); letter-spacing: -.01em; }
 .rp-title a { color: inherit; text-decoration: none; }
-.rp-title a:hover { text-decoration: underline; }
 .rp-size {
-  font: 500 .66rem var(--f-m); letter-spacing: .12em; text-transform: uppercase; color: var(--k2); white-space: nowrap;
+  margin-top: auto; font: 500 .64rem var(--f-m); letter-spacing: .12em; text-transform: uppercase; color: var(--k2); white-space: nowrap;
 }
 .rp-dl {
-  font: 700 .66rem/1 var(--f-d); letter-spacing: .16em; text-transform: uppercase; color: var(--cd);
-  border: 2px solid var(--cd); padding: .35rem .6rem .3rem; text-decoration: none; white-space: nowrap;
+  font: 700 .64rem/1 var(--f-d); letter-spacing: .14em; text-transform: uppercase; color: var(--cd);
+  border: 2px solid var(--cd); padding: .35rem .55rem .3rem; text-decoration: none; white-space: nowrap;
 }
 .rp-dl:hover { background: var(--cd); color: var(--stock); }
+.rp-row:has(:focus-visible) { transform: translateY(-6px); }
+@media (hover: hover) {
+  .rp-row:hover { transform: translateY(-6px) rotate(-1deg); box-shadow: 0 16px 28px rgba(0,0,0,.24), 0 2px 4px rgba(0,0,0,.2); }
+  .rp-row:hover::after { width: 36px; height: 36px; }
+}
+@media (prefers-reduced-motion: reduce) { .rp-row, .rp-row::after { transition: none; } }
 
-@media (max-width: 700px) {
-  .rp-row { grid-template-columns: 1fr; gap: .4rem; }
-  .rp-dl { justify-self: start; }
+@media (max-width: 600px) {
+  .rp-list { grid-template-columns: repeat(auto-fill, minmax(min(7.4rem, 100%), 1fr)); gap: 1.1rem .8rem; }
+  .rp-row {
+    padding: .65rem .55rem .8rem 1rem; gap: .45rem;
+    background: linear-gradient(90deg, var(--ink) 0 .42rem, rgba(0,0,0,.1) .42rem .52rem, transparent .52rem), #fdfcf7;
+  }
+  .rp-row::before { content: "Report"; content: "Report" / ""; }
+  .rp-title { font-size: .9rem; }
 }

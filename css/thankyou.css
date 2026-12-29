@@ -1,0 +1,32 @@
+/* Thank-you page only: the letter's envelope closes and is sealed. */
+.ty{text-align:center}
+.ty .slug{justify-content:center}
+.ty .hint{margin-inline:auto}
+.sealed{
+  position:relative;z-index:1;width:min(100%,23rem);aspect-ratio:8/5;margin:5.5rem auto 2rem;perspective:900px;
+  background:
+    linear-gradient(to top right,#d9d0b4 50%,transparent 50.2%) left/50% 100% no-repeat,
+    linear-gradient(to top left,#d1c7a7 50%,transparent 50.2%) right/50% 100% no-repeat,
+    #e8e1cb;
+  box-shadow:0 12px 24px rgba(0,0,0,.24);
+}
+/* airmail edging, as on the contact page */
+.sealed::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:11px;
+  background:repeating-linear-gradient(135deg,var(--magenta) 0 11px,transparent 11px 19px,var(--cyan) 19px 30px,transparent 30px 38px);
+}
+.flap{
+  position:absolute;left:0;right:0;top:0;height:60%;transform-origin:50% 0;
+  background:linear-gradient(#c3b793,#d5caa9);clip-path:polygon(0 0,100% 0,50% 100%);
+  animation:flap-shut .9s cubic-bezier(.5,.1,.3,1) .35s both;
+}
+.seal{
+  position:absolute;left:calc(50% - 33px);top:calc(60% - 38px);width:66px;height:66px;border-radius:50%;
+  display:grid;place-items:center;color:#fff;font:900 .95rem var(--f-d);letter-spacing:.08em;
+  background:radial-gradient(circle at 35% 30%,#ff4fb0,#8d004d 74%);
+  box-shadow:0 4px 8px rgba(0,0,0,.4),inset 0 0 0 5px rgba(255,255,255,.14);
+  animation:seal-press .35s ease-out 1.25s both;
+}
+@keyframes flap-shut{from{transform:rotateX(180deg)}}
+@keyframes seal-press{from{opacity:0;transform:scale(1.8)}}
+@media (prefers-reduced-motion:reduce){.flap,.seal{animation:none}}

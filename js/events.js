@@ -54,6 +54,33 @@ function compare(a, b) {
   return state.sort === 'old' ? ta - tb : tb - ta;
 }
 
+// a look at the poster while the mouse rests on a row; the picture is fetched only then
+const canPeek = matchMedia('(hover: hover) and (min-width: 900px)');
+function addPeek(li, src) {
+  let img = null;
+  const show = () => {
+    if (img || !canPeek.matches) return;
+    img = el('img', 'ev-peek');
+    img.alt = '';
+    img.addEventListener('load', () => img.classList.add('is-in'));
+    img.src = src;
+    li.append(img);
+  };
+  li.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') show(); });
+  li.addEventListener('focusin', show);
+}
+
+function yearOf(ev) {
+  return ev.year || (ev.start ? Number(ev.start.slice(0, 4)) : 'Undated');
+}
+
+function yearBreak(year, n) {
+  const li = el('li', 'ev-break');
+  li.setAttribute('aria-hidden', 'true');   // every row already says its own year
+  li.append(el('b', null, String(year)), el('span', null, `${n} event${n === 1 ? '' : 's'}`));
+  return li;
+}
+
 function renderRow(ev) {
   const li = el('li', 'ev-row');
 
@@ -76,12 +103,24 @@ function renderRow(ev) {
     badge.href = ev.report;
     li.append(badge);
   }
+  if (ev.posterThumb) addPeek(li, ev.posterThumb);
   return li;
 }
 
 function render() {
   const list = all.filter(matches).sort(compare);
-  els.list.replaceChildren(...list.map(renderRow));
+  // sorted by date, the list is split by year; A to Z stays one run
+  const rows = [];
+  let last = null;
+  list.forEach((ev) => {
+    const year = yearOf(ev);
+    if (state.sort !== 'az' && year !== last) {
+      rows.push(yearBreak(year, list.filter((other) => yearOf(other) === year).length));
+      last = year;
+    }
+    rows.push(renderRow(ev));
+  });
+  els.list.replaceChildren(...rows);
   els.count.textContent = `${list.length} event${list.length === 1 ? '' : 's'}`;
   els.empty.hidden = list.length > 0;
 }

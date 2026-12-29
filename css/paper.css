@@ -100,17 +100,17 @@ body::before {
 /* ================= hover, focus and press states ================= */
 
 /* list rows: a highlighter stroke runs across */
-.event-row, .ev-row, .rp-row, .hy li, .mem-index li {
+.event-row, .ev-row, .hy li, .mem-index li {
   position: relative; isolation: isolate;
   transition: transform .35s cubic-bezier(.2,.85,.2,1);
 }
-.event-row::before, .ev-row::before, .rp-row::before, .hy li::before, .mem-index li::before {
+.event-row::before, .ev-row::before, .hy li::before, .mem-index li::before {
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background: var(--y); opacity: .75;
   transform: scaleX(0); transform-origin: left center;
   transition: transform .45s cubic-bezier(.2,.85,.2,1);
 }
-.event-row:focus-within::before, .ev-row:focus-within::before, .rp-row:focus-within::before,
+.event-row:focus-within::before, .ev-row:focus-within::before,
 .hy li:focus-within::before, .mem-index li:focus-within::before { transform: scaleX(1); }
 
 /* the whole row is clickable; buttons inside stay on top */
@@ -118,26 +118,26 @@ body::before {
 .ev-badge, .rp-dl { position: relative; z-index: 1; }
 
 /* buttons: lift on hover, sink when pressed */
-.btn, .ev-btn, .lt-link, .ev-badge, .rp-dl, .tm-tab, .lb-btn {
+.btn, .ev-btn, .ev-badge, .rp-dl, .tm-tab, .lb-btn {
   transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease, color .18s ease;
 }
 .btn:active, .ev-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #b8a200; }
-.lt-link:active, .ev-badge:active, .rp-dl:active, .tm-tab:active, .lb-btn:active { transform: translateY(2px); box-shadow: none; }
+.ev-badge:active, .rp-dl:active, .tm-tab:active, .lb-btn:active { transform: translateY(2px); box-shadow: none; }
 .cover .btn { align-self: flex-start; }
 
 @media (hover: hover) {
-  .event-row:hover, .ev-row:hover, .rp-row:hover, .hy li:hover, .mem-index li:hover { transform: translateX(6px); }
-  .event-row:hover::before, .ev-row:hover::before, .rp-row:hover::before,
+  .event-row:hover, .ev-row:hover, .hy li:hover, .mem-index li:hover { transform: translateX(6px); }
+  .event-row:hover::before, .ev-row:hover::before,
   .hy li:hover::before, .mem-index li:hover::before { transform: scaleX(1); }
 
   .btn:hover, .ev-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 0 #b8a200, 0 14px 22px rgba(0,0,0,.25); }
-  .lt-link:hover, .tm-tab:hover { transform: translateY(-2px); box-shadow: 0 4px 0 var(--k); }
+  .tm-tab:hover { transform: translateY(-2px); box-shadow: 0 4px 0 var(--k); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .event-row, .ev-row, .rp-row, .hy li, .mem-index li,
-  .event-row::before, .ev-row::before, .rp-row::before, .hy li::before, .mem-index li::before,
-  .btn, .ev-btn, .lt-link, .ev-badge, .rp-dl, .tm-tab, .lb-btn { transition: none; }
+  .event-row, .ev-row, .hy li, .mem-index li,
+  .event-row::before, .ev-row::before, .hy li::before, .mem-index li::before,
+  .btn, .ev-btn, .ev-badge, .rp-dl, .tm-tab, .lb-btn { transition: none; }
 }
 
 .hy li, .mem-index li { padding-inline: .5rem; }

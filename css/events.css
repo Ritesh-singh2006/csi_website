@@ -54,6 +54,38 @@
   font: 500 .72rem var(--f-m); letter-spacing: .14em; text-transform: uppercase; cursor: pointer; color: inherit;
 }
 
+/* each year opens with its number, like a divider in a ledger */
+.ev-list:has(.ev-break) { border-top: 0; }
+.ev-break {
+  display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem;
+  padding: 2.4rem .9rem .45rem; border-bottom: 5px solid var(--k);
+}
+.ev-break:first-child { padding-top: .6rem; }
+.ev-break b {
+  font: 900 clamp(2.8rem, 7vw, 4.6rem)/.82 var(--f-d); letter-spacing: -.02em;
+  text-shadow: 4px 3px 0 var(--c);
+}
+.ev-break span {
+  font: 500 .66rem var(--f-m); letter-spacing: .14em; text-transform: uppercase; color: var(--k2);
+}
+
+/* the poster that shows while the mouse rests on a row (laptops only, see events.js) */
+.ev-peek { display: none; }
+@media (hover: hover) and (min-width: 900px) {
+  .ev-row:hover, .ev-row:has(:focus-visible) { z-index: 3; }
+  .ev-peek {
+    display: block; position: absolute; z-index: 2; right: 6.6rem; top: 50%;
+    box-sizing: content-box; width: auto; height: auto; max-width: 184px; max-height: 214px;
+    border: 6px solid #fbfaf3; box-shadow: 0 12px 26px rgba(0,0,0,.42); pointer-events: none;
+    rotate: 3deg; translate: 0 -46%; opacity: 0; visibility: hidden;
+    transition: opacity .18s ease, translate .25s ease, visibility 0s .18s;
+  }
+  .ev-row:hover .ev-peek.is-in, .ev-row:has(:focus-visible) .ev-peek.is-in {
+    opacity: 1; visibility: visible; translate: 0 -50%; transition-delay: 0s;
+  }
+}
+@media (prefers-reduced-motion: reduce) { .ev-peek { transition: none; } }
+
 @media (max-width: 900px) {
   .ev-tools { grid-template-columns: 1fr 1fr; }
   .ev-tools label:first-child { grid-column: 1 / -1; }

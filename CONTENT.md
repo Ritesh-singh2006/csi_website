@@ -8,7 +8,7 @@ All content is in `data/*.json`. Edit those files, not the HTML. Pictures and PD
 - Check your work with the local server (see `README.md`), then run `python scripts/qa-check.py`.
 
 ## New event: `data/events.json`
-1. Put the poster in `img/posters/`.
+1. Put the poster in `img/posters/`. Also save a small copy (about 400px wide) as `<name>-thumb.webp` and set `posterThumb` to it. It shows when the mouse rests on the event in the list; without it there is simply no preview.
 2. Add a record at the top of the list.
 
 | Field | What to write |
@@ -34,11 +34,11 @@ All content is in `data/*.json`. Edit those files, not the HTML. Pictures and PD
 
 ## New album: `data/albums.json`
 1. Put the photos in `img/gallery/<album-id>/`: `1.webp` and a small `1-thumb.webp`, then 2, 3 and so on.
-2. Add a record with `id`, `title`, `year`, `eventId`, `cover`, `coverThumb` and `images`. Each image needs `file`, `thumb`, `alt` and `caption`.
+2. Add a record with `id`, `title`, `year`, `eventId`, `cover`, `coverThumb` and `images`. Each image needs `file`, `thumb`, `alt` and `caption`. `w` and `h` (the small picture's width and height in pixels) are optional; with them the page doesn't jump while photos load.
 3. Set `album` on the event to the album `id`.
 
 ## New member: `data/teams.json`
-1. Put the photo in `img/team/<yyyy>/`. Older photos are still in `assets/img/team/`, so don't delete that folder.
+1. Put the photo in `img/team/<yyyy>/`.
 2. Under the year, add to `core` (`name`, `role`, `photo`, `linkedin`, `github`) or `junior` (also `class`).
 
 For a new year, add a block like `"2027-28": { "label": "2027-28", "core": [], "junior": [] }` at the top.

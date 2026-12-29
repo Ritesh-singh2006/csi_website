@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/print.css">
   <link rel="stylesheet" href="css/paper.css">
+  <link rel="stylesheet" href="css/404.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Libre+Franklin:wght@400..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap">
   <link rel="icon" type="image/png" href="img/icons/favicon-32x32.png">
   <link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
@@ -25,10 +26,23 @@
   <div class="print-sheet">
     <main id="main" class="web">
       <section class="pg">
-        <p class="slug slug--m">Error 404</p>
-        <h1 class="h2">This page is not on file.</h1>
-        <p class="hint">The address may be old or mistyped. Try the events index or the home page.</p>
-        <p><a class="btn" href="index.html">Home</a> <a class="btn" href="events.html">Events</a></p>
+        <div class="printer">
+          <div class="pr-head" aria-hidden="true">
+            <span class="pr-lcd">PAPER JAM · 404</span>
+            <span class="pr-keys"><i></i><i></i><b></b></span>
+          </div>
+          <div class="pr-feed">
+            <div class="pr-out">
+              <div class="pr-page">
+                <p class="slug slug--m">Error 404</p>
+                <h1 class="h2">This page is not on file.</h1>
+                <p class="hint">The address may be old or mistyped. Try the events index or the home page.</p>
+                <p class="pr-go"><a class="btn" href="index.html">Home</a> <a class="btn" href="events.html">Events</a></p>
+              </div>
+              <div class="pr-jam" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
   </div>

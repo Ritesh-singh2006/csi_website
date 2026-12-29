@@ -1,6 +1,36 @@
-.lt{max-width:420px;margin:0 auto;padding:48px 20px;text-align:center}
-.lt-brand{font:900 2rem/1 var(--f-d);letter-spacing:-.03em;margin:0 0 1.6rem}
-.lt-links{display:grid;gap:.8rem}
-.lt-link{display:block;padding:.95rem;background:var(--paper2);border:2px solid var(--ink);text-decoration:none;font:800 .95rem var(--f-d);letter-spacing:.06em;text-transform:uppercase}
-.lt-link:hover{background:var(--yellow)}
+.lt{margin:0 auto;padding:48px 16px;text-align:center}
+.print-sheet > main.lt{max-width:640px}   /* beats the wider default in paper.css */
+.lt-brand{font:900 2rem/1 var(--f-d);letter-spacing:-.03em;margin:0 0 1.8rem}
+/* the shadow sits on the row so the cut corner of each disk is kept */
+.lt-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem;filter:drop-shadow(0 5px 5px rgba(0,0,0,.3))}
+.lt-link{
+  --disk:#2b2830;
+  position:relative;aspect-ratio:1;display:flex;align-items:flex-end;justify-content:center;padding-bottom:13%;
+  border-radius:5px;clip-path:polygon(0 0,86% 0,100% 14%,100% 100%,0 100%);
+  color:var(--ink);text-decoration:none;font:900 clamp(.86rem,3.6vw,1rem)/1.1 var(--f-d);letter-spacing:-.01em;
+  background:
+    linear-gradient(var(--magenta),var(--magenta)) 50% 57%/84% 5px no-repeat,
+    linear-gradient(#f8f5ea,#f8f5ea) 50% 100%/84% 46% no-repeat,
+    var(--disk);
+  transition:transform .2s cubic-bezier(.2,.85,.2,1);
+}
+.lt-link:nth-child(4n+2){--disk:#00648c}
+.lt-link:nth-child(4n+3){--disk:#a30059}
+.lt-link:nth-child(4n){--disk:#8f6a08}
+/* the metal shutter */
+.lt-link::before{
+  content:"";position:absolute;top:0;left:25%;width:50%;height:33%;border-radius:0 0 3px 3px;
+  background:
+    linear-gradient(90deg,transparent 60%,#26242a 60% 80%,transparent 80%) 0 50%/100% 66% no-repeat,
+    linear-gradient(#dfe3e6,#8d9399);
+  transition:left .25s;
+}
+/* write-protect hole */
+.lt-link::after{content:"";position:absolute;left:3%;bottom:6%;width:4%;height:8%;border-radius:1px;background:rgba(0,0,0,.55)}
+.lt-link:focus-visible{outline:3px solid var(--cyan);outline-offset:-6px}
+.lt-link:hover,.lt-link:focus-visible{transform:translateY(-6px) rotate(-2deg)}
+.lt-link:hover::before,.lt-link:focus-visible::before{left:16%}
+.lt-link:active{transform:translateY(-2px)}
+@media (max-width:560px){.lt-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.lt-link,.lt-link::before{transition:none}}
 :where(h1.lt-brand){font-size:inherit;font-weight:inherit}
